@@ -18,7 +18,7 @@ _Video sẽ có sớm._
 
 1. Nhấn `Alt + X` để bật chế độ Free Draw.
 2. Bấm và kéo trên trang để vẽ một hình chữ nhật, thả chuột để đặt marker.
-3. Tuỳ chọn, khi cần hộp thật chính xác: đưa con trỏ tới góc thứ nhất rồi nhấn `Shift + X` - điểm đó được ghim lại. Sau đó click góc đối diện. Đặt xong marker đó thì chế độ quay về kéo thả; nhấn `Shift + X` lần nữa cho hộp hai góc tiếp theo.
+3. Tuỳ chọn, khi cần hộp thật chính xác: đưa con trỏ tới góc thứ nhất rồi nhấn `Shift + X` - điểm đó được ghim lại. Sau đó click góc đối diện. Đặt xong marker đó thì chế độ quay về kéo thả; nhấn `Shift + X` lần nữa cho hộp hai góc tiếp theo. `Shift + X` chỉ có tác dụng khi chế độ Free Draw đang bật; nếu không, phím được nhường cho trang.
 4. Lặp lại để vẽ thêm marker.
 5. Nhấn `Esc` để thoát khi xong.
 
@@ -35,6 +35,7 @@ _Video sẽ có sớm._
 - `Ctrl + Z` hoàn tác marker vừa đặt, `Ctrl + Y` làm lại.
 - `Ctrl + Shift + X`, rồi bấm vào một marker để xoá riêng nó. Nhấn `Ctrl + Shift + X` lần nữa, hoặc `Esc`, để thoát chế độ xoá.
 - `Ctrl + Shift + Alt + X` xoá mọi marker Free Draw cùng lúc.
+- Khi trên trang không có marker Free Draw nào, hai phím này không làm gì và được nhường cho trang như bình thường.
 
 ## Lưu lại
 

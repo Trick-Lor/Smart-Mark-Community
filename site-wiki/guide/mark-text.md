@@ -36,6 +36,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 - A highlight is one marker however many lines it covers: one `Ctrl + Z` removes it, and a slot saves it whole.
 - The box style uses your current shape, fit, offset, and `Marker` color. The highlight uses `Text highlight` (Options > `Colors & Style`), yellow by default.
 - Text inside an input or a text area cannot be marked; select text on the page itself.
+- A selection of more than about 2 000 lines is not marked; a toast says Region too detailed to keep - mark a smaller part.
 
 ## Shortcuts used here
 

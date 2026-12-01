@@ -26,6 +26,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 - `Ctrl + Z` và `Ctrl + Y` chỉ bị giữ lại khi có lịch sử marker để hoàn tác hoặc làm lại.
 - Các phím xoá tất cả chỉ bị giữ lại khi trang có marker tương ứng.
+- Các phím vào chế độ xoá (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xoá đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh như vậy bị làm xám kèm lý do.
 - Ngoài ra trang nhận phím như bình thường và không có toast nào hiện lên.
 
 ## Tắt Smart Mark trên một site

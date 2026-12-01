@@ -2,7 +2,7 @@
  * @file ./site/i18n/vi.mjs
  * @description Vietnamese copy for the docs site, keyed by feature id. Read by .agents/scripts/gen-feature-guides.mjs and gen-landing.mjs; a missing field falls back to English and is printed as a gap, a toneless string aborts the run (lib/toneless-check.mjs). Full diacritics only. Product words stay in English like the extension's own vi locale: Smart Mark, marker, Element / Free Draw / Merge, Image, Options, Oval, Inscribe / Median / Circumscribe, toast; Rectangle is "Chu nhat" and Diamond is "Thoi" there too.
  * @scope project
- * @updated-at 2026-11-24
+ * @updated-at 2026-12-01
  */
 
 "use strict";
@@ -10,7 +10,7 @@
 /** Site-level strings (hero text = tagline, hero tagline = description). */
 export const SITE_VI = {
     tagline: "Đánh dấu và làm nổi bật mọi trang web bằng phím tắt.",
-    description: "Smart Mark giúp bạn đánh dấu và làm nổi bật mọi phần tử hoặc vùng trên trang web bằng phím tắt: viền phần tử, vẽ vùng tự do và lưu bố cục. Trỏ bằng chuột, ra lệnh bằng phím: không thanh công cụ, không menu. Không thu thập dữ liệu; mọi thứ nằm trên máy bạn."
+    description: "Smart Mark giúp bạn đánh dấu và làm nổi bật mọi trang web bằng phím tắt: viền phần tử, vẽ vùng tự do, gộp phần tử, đánh dấu văn bản đã chọn, nhận diện khối ảnh bằng OpenCV, ẩn lớp, thêm nhãn, ghi chú và số bước, vẽ mũi tên và che thông tin, di chuyển và đổi cỡ marker, cắt hoặc chép ảnh chụp, xuất hướng dẫn từng bước, chép locator và ghi lại các bước cho bài test, so sánh một vùng với ảnh chuẩn, lưu bố cục vào 10 ô và xuất ảnh chụp màn hình. Có 12 ngôn ngữ và sáu giao diện; không thu thập dữ liệu, mọi thứ nằm trên máy bạn."
 };
 
 /** Fixed page labels used by the generators. */
@@ -122,7 +122,7 @@ export const FEATURES_VI = {
                 ]
             },
             shapeSection("chế độ Element"),
-            undoSection("Ctrl + Shift + Z", "Ctrl + Shift + Alt + Z", "xoá mọi marker Element cùng lúc", ["- Marker tạo bằng chế độ Merge cũng tính là marker Element, nên hai phím này xoá cả chúng."]),
+            undoSection("Ctrl + Shift + Z", "Ctrl + Shift + Alt + Z", "xoá mọi marker Element cùng lúc", ["- Marker tạo bằng chế độ Merge cũng tính là marker Element, nên hai phím này xoá cả chúng.", "- Khi trên trang không có marker Element nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
             SAVE_SECTION,
             {
                 heading: "Mẹo",
@@ -144,13 +144,13 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Nhấn `Alt + X` để bật chế độ Free Draw.",
                     "2. Bấm và kéo trên trang để vẽ một hình chữ nhật, thả chuột để đặt marker.",
-                    "3. Tuỳ chọn, khi cần hộp thật chính xác: đưa con trỏ tới góc thứ nhất rồi nhấn `Shift + X` - điểm đó được ghim lại. Sau đó click góc đối diện. Đặt xong marker đó thì chế độ quay về kéo thả; nhấn `Shift + X` lần nữa cho hộp hai góc tiếp theo.",
+                    "3. Tuỳ chọn, khi cần hộp thật chính xác: đưa con trỏ tới góc thứ nhất rồi nhấn `Shift + X` - điểm đó được ghim lại. Sau đó click góc đối diện. Đặt xong marker đó thì chế độ quay về kéo thả; nhấn `Shift + X` lần nữa cho hộp hai góc tiếp theo. `Shift + X` chỉ có tác dụng khi chế độ Free Draw đang bật; nếu không, phím được nhường cho trang.",
                     "4. Lặp lại để vẽ thêm marker.",
                     "5. Nhấn `Esc` để thoát khi xong."
                 ]
             },
             shapeSection("Free Draw"),
-            undoSection("Ctrl + Shift + X", "Ctrl + Shift + Alt + X", "xoá mọi marker Free Draw cùng lúc"),
+            undoSection("Ctrl + Shift + X", "Ctrl + Shift + Alt + X", "xoá mọi marker Free Draw cùng lúc", ["- Khi trên trang không có marker Free Draw nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
             SAVE_SECTION,
             {
                 heading: "Mẹo",
@@ -185,7 +185,7 @@ export const FEATURES_VI = {
                     "- Mở trang Options để đặt màu cho Merge."
                 ]
             },
-            undoSection("Ctrl + Shift + D", "Ctrl + Shift + Alt + D", "xoá mọi marker trên trang"),
+            undoSection("Ctrl + Shift + D", "Ctrl + Shift + Alt + D", "xoá mọi marker trên trang", ["- Khi trên trang không có marker nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
             SAVE_SECTION,
             {
                 heading: "Mẹo",
@@ -227,7 +227,7 @@ export const FEATURES_VI = {
     },
     "save-and-load": {
         title  : "Lưu và nạp bố cục",
-        summary: "Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tối đa 10 ô cho mỗi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.",
+        summary: "Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.",
         before : ["Đặt vài marker lên trang trước."],
         sections: [
             {
@@ -235,8 +235,9 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Nhấn `Ctrl + Shift + Alt + 0-9` để lưu các marker hiện tại vào ô 0 tới 9.",
                     "2. Tải lại trang hoặc quay lại sau.",
-                    "3. Nhấn `Alt + 0-9` để nạp lại marker từ ô đó (thay thế các marker hiện có).",
-                    "4. Popup tô sáng những ô đang có dữ liệu."
+                    "3. Nhấn `Alt + 0-9` để nạp lại marker từ ô đó (thay thế các marker hiện có). Việc nạp là một bước hoàn tác: `Ctrl + Z` gỡ các marker vừa nạp, và `Ctrl + Z` lần thứ hai đưa lại các marker mà chúng đã thay thế.",
+                    "4. Popup tô sáng những ô đang có dữ liệu.",
+                    "5. Khi trên trang chưa có marker nào, việc lưu không làm gì: một toast báo trang chưa có marker, và ô giữ nguyên dữ liệu cũ."
                 ]
             },
             {
@@ -304,6 +305,7 @@ export const FEATURES_VI = {
             {
                 heading: "Mẹo",
                 lines: [
+                    "- Khi trên trang không có marker nào, `Ctrl + Shift + D` và `Ctrl + Shift + Alt + D` không làm gì và được nhường cho trang như bình thường; trong bảng lệnh chúng bị làm xám.",
                     "- Mỗi chế độ đánh dấu còn có phím xoá riêng: xem Chế độ Element và Chế độ Free Draw.",
                     "- Xoá marker không làm hiện lại các lớp bạn đã ẩn; dùng `Ctrl + Shift + Alt + A` cho việc đó (xem Chế độ Hide Layer)."
                 ]
@@ -379,11 +381,508 @@ export const FEATURES_VI = {
                 lines: [
                     "- Một lần tô là một marker dù dài bao nhiêu dòng: một lần `Ctrl + Z` là mất cả đoạn, và ô lưu lưu nguyên đoạn.",
                     "- Kiểu khung bao dùng hình dạng, cách ôm, lề và {{ui:UI_COLOR_MARKER}} hiện tại. Kiểu tô dùng {{ui:UI_COLOR_TEXT}} (Options > {{ui:UI_SECTION_COLORS}}), mặc định vàng.",
-                    "- Chữ trong ô nhập hay vùng văn bản không đánh dấu được; hãy bôi đen chữ trên chính trang."
+                    "- Chữ trong ô nhập hay vùng văn bản không đánh dấu được; hãy bôi đen chữ trên chính trang.",
+                    "- Vùng bôi đen dài hơn khoảng 2 000 dòng thì không được đánh dấu; một toast báo vùng quá chi tiết để giữ, hãy đánh dấu phần nhỏ hơn."
                 ]
             }
         ],
         shortcutDescs: ["hoàn tác lần đánh dấu vừa rồi, kể cả cả một đoạn tô", "mở trang Options để gán phím"]
+    },
+    "labels-notes-steps": {
+        title  : "Nhãn, ghi chú và số bước",
+        summary: "Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đánh số marker 1, 2, 3 để trang đọc như một danh sách các bước. Rất tiện cho báo lỗi và bài hướng dẫn.",
+        before : ["Đã cài Smart Mark.", "Trên trang có ít nhất một marker, ví dụ tạo bằng chế độ Element (`Alt + Z`)."],
+        sections: [
+            {
+                heading: "Viết nhãn",
+                lines: [
+                    "1. Rê chuột lên một marker rồi nhấn `Alt + L`. Nếu con trỏ không nằm trên marker nào, Smart Mark dùng marker mới nhất. Một ô nhập một dòng hiện ra ở chỗ nhãn sẽ nằm.",
+                    "2. Gõ tối đa 80 ký tự.",
+                    "3. Nhấn `Enter` hoặc click ra ngoài trang, kể cả khi một chế độ đánh dấu đang bật, để giữ chữ. `Esc` bỏ phần đang sửa. Giữ lại một nhãn rỗng thì nhãn bị xoá.",
+                    "4. Khi ô nhập đang có focus, không phím tắt Smart Mark nào chạy và trang không nhận phím nào của bạn.",
+                    "5. Khi trên trang chưa có marker nào, `Alt + L` vẫn dành cho trang như bình thường."
+                ]
+            },
+            {
+                heading: "Thêm ghi chú",
+                lines: [
+                    "1. Rê chuột lên một marker rồi nhấn `Alt + M`. Một ô văn bản mở ra dưới góc trên bên phải của marker.",
+                    "2. Gõ tối đa 500 ký tự. `Enter` xuống dòng; `Ctrl + Enter` hoặc click ra ngoài để giữ ghi chú; `Esc` bỏ phần đang sửa. Giữ lại một ghi chú rỗng thì ghi chú bị xoá.",
+                    "3. Marker có ghi chú hiện một huy hiệu tròn nhỏ ở góc trên bên phải. Rê chuột lên huy hiệu để đọc ghi chú, click để sửa.",
+                    "4. Ghi chú không được vẽ vào ảnh chụp màn hình; nó đi vào bản xuất hướng dẫn (xem Xuất hướng dẫn từng bước)."
+                ]
+            },
+            {
+                heading: "Đánh số marker thành các bước",
+                lines: [
+                    "1. Nhấn `Alt + N` để bật đánh số bước. Một toast báo đã bật. Việc này chỉ có hiệu lực trong lần tải trang này.",
+                    "2. Đặt marker bằng bất kỳ chế độ nào. Mỗi marker mới nhận số kế tiếp trong một huy hiệu tròn ở góc trên bên trái.",
+                    "3. Xoá một marker có số thì các số khép khoảng trống lại; hoàn tác thì mở khoảng trống ra.",
+                    "4. Nhấn `Alt + N` lần nữa để tắt đánh số. Marker nạp từ một ô giữ nguyên số cũ và không được đánh số thêm khi nạp. Mũi tên và vùng Redact không bao giờ nhận số."
+                ]
+            },
+            {
+                heading: "Hình dạng và cỡ",
+                lines: [
+                    "- Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_ANNOTATE}}: {{ui:UI_LABEL_PLACE_LABEL}} ({{ui:UI_LABEL_PLACE_ABOVE}}, {{ui:UI_LABEL_PLACE_BELOW}} hoặc {{ui:UI_LABEL_PLACE_INSIDE}}), {{ui:UI_LABEL_FONT_LABEL}} (10-32 px) và {{ui:UI_STEP_BADGE_LABEL}} (16-40 px).",
+                    "- Nhãn giữ nguyên vị trí và cỡ chữ lúc nó được viết.",
+                    "- Hộp nhãn dùng màu của chính marker, chữ đen hoặc trắng cho dễ đọc."
+                ]
+            },
+            {
+                heading: "Mẹo",
+                lines: [
+                    "- Nhãn, ghi chú và số thuộc về marker: chúng được lưu trong ô và profile, và hoàn tác, làm lại, xoá tác động lên chúng cùng marker. Sửa một nhãn là một bước hoàn tác.",
+                    "- Nhãn và số được vẽ vào ảnh chụp màn hình; ghi chú thì không.",
+                    "- Đổi màu marker bằng `Alt + P` (xem Bảng màu marker): nhãn và huy hiệu bước mới sẽ lấy màu đó."
+                ]
+            }
+        ],
+        shortcutDescs: ["viết nhãn lên marker đang trỏ (hoặc marker mới nhất)", "viết ghi chú lên marker đang trỏ (hoặc marker mới nhất)", "bật / tắt đánh số bước", "bỏ nhãn hoặc ghi chú đang sửa"]
+    },
+    "arrow-redact": {
+        title  : "Chế độ Arrow và Redact",
+        summary: "Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ hay hộp đặc. Cả hai vẽ bằng một lần kéo và là marker bình thường: hoàn tác, ô lưu và ảnh chụp màn hình đối xử với chúng như mọi marker khác.",
+        before : BEFORE_COMMON,
+        sections: [
+            {
+                heading: "Vẽ mũi tên",
+                lines: [
+                    "1. Nhấn `Alt + R` để bật chế độ Arrow. Một toast báo chế độ đã bật.",
+                    "2. Nhấn chuột ở điểm mũi tên bắt đầu, kéo, rồi thả ở nơi đầu mũi tên cần tới. Lúc kéo bạn thấy mũi tên đúng như sẽ vẽ.",
+                    "3. Kéo ngắn hơn 8 px thì không vẽ gì. `Esc` giữa lúc kéo bỏ nét đang kéo và thoát chế độ.",
+                    "4. Trang không nhận các lần nhấn chuột này khi chế độ đang bật.",
+                    "5. Mũi tên lấy màu, độ dày và kiểu nét hiện tại của marker. {{ui:UI_ARROW_HEAD_LABEL}} trong Options > {{ui:UI_SECTION_MARKER_CONFIG}} quyết định đầu mũi tên: {{ui:UI_ARROW_HEAD_END}} (mặc định), {{ui:UI_ARROW_HEAD_BOTH}} hoặc {{ui:UI_ARROW_HEAD_NONE}}. Mũi tên giữ nguyên kiểu lúc nó được vẽ."
+                ]
+            },
+            {
+                heading: "Che bằng Redact",
+                lines: [
+                    "1. Nhấn `Alt + B` để bật chế độ Redact. Một toast báo chế độ đã bật.",
+                    "2. Kéo một hộp lên thứ cần che rồi thả. Kéo ngắn hơn 6 px thì không vẽ gì; `Esc` giữa lúc kéo bỏ nét đang kéo và thoát chế độ.",
+                    "3. {{ui:UI_REDACT_STYLE_LABEL}} trong Options > {{ui:UI_SECTION_MARKER_CONFIG}}: {{ui:UI_REDACT_STYLE_BLUR}} (mặc định) hoặc {{ui:UI_REDACT_STYLE_SOLID}}. Vùng Redact giữ nguyên kiểu lúc nó được vẽ.",
+                    "4. Trong mọi ảnh Smart Mark tạo ra (tải ảnh chụp, chép vào clipboard, Crop, xuất hướng dẫn), vùng Redact luôn được che, dù đang ở chế độ nào: vùng làm mờ được biến thành các khối thô rồi làm mờ, còn hộp đặc được tô phủ lên; cả hai được áp dụng trước khi vẽ khung marker, nhãn và huy hiệu."
+                ]
+            },
+            {
+                heading: "Redact không làm được gì",
+                lines: [
+                    "- Redact che những gì được nhìn thấy trên trang và trong ảnh xuất. Chữ gốc của trang vẫn nằm trong trang, bên dưới.",
+                    "- Vì vậy hãy dùng nó để giữ một cái tên hay một con số khỏi lọt vào ảnh chụp, đừng coi nó là cách bảo vệ thông tin."
+                ]
+            },
+            {
+                heading: "Dùng như mọi marker",
+                lines: [
+                    "- `Ctrl + Z` hoàn tác, `Ctrl + Y` làm lại. `Ctrl + Shift + X`, rồi click, xoá một cái; `Ctrl + Shift + Alt + X` xoá mọi marker Free Draw, kể cả mũi tên và vùng Redact; `Ctrl + Shift + Alt + D` dọn sạch trang. Khi trên trang không có marker Free Draw, mũi tên hay vùng Redact nào, `Ctrl + Shift + X` và `Ctrl + Shift + Alt + X` không làm gì và được nhường cho trang.",
+                    "- Ô lưu, profile và ảnh chụp màn hình đều có chúng.",
+                    "- Mũi tên có thể mang nhãn (`Alt + L`); mũi tên và vùng Redact đều không nhận số bước.",
+                    "- Di chuyển, đổi cỡ hoặc chỉnh hướng chúng trong chế độ Edit (xem Chế độ Edit: di chuyển và đổi cỡ)."
+                ]
+            }
+        ],
+        shortcutDescs: ["bật / tắt chế độ Arrow (kéo để vẽ)", "bật / tắt chế độ Redact (kéo để che)", "bấm để xoá một mũi tên hay một vùng Redact", "bỏ nét đang kéo và thoát chế độ"]
+    },
+    "edit-mode": {
+        title  : "Chế độ Edit: di chuyển và đổi cỡ",
+        summary: "Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xoá rồi vẽ lại.",
+        before : ["Đã cài Smart Mark.", "Trên trang có ít nhất một marker."],
+        sections: [
+            {
+                heading: "Từng bước",
+                lines: [
+                    "1. Nhấn `Alt + J` để bật chế độ Edit. Một toast báo chế độ đã bật. Khi trên trang chưa có marker, phím này dành cho trang.",
+                    "2. Rê chuột lên một marker. Marker nhỏ nhất dưới con trỏ hiện khung nét đứt và các tay nắm.",
+                    "3. Kéo thân marker để di chuyển.",
+                    "4. Kéo một tay nắm để đổi cỡ. Hộp hoặc vùng Redact có 8 tay nắm; cạnh đối diện đứng yên, và một cạnh không thể ngắn hơn 12 px.",
+                    "5. Mũi tên có một tay nắm tròn ở mỗi đầu: kéo một đầu để chỉnh hướng mũi tên (dài ít nhất 8 px). Rê sát đường mũi tên để chọn nó.",
+                    "6. Nhấn `Esc` hoặc `Alt + J` để thoát chế độ."
+                ]
+            },
+            {
+                heading: "Cần biết",
+                lines: [
+                    "- Vùng tô chữ tạo bằng Mark Selected Text (một dải cho mỗi dòng) không có tay nắm; nó chỉ di chuyển được.",
+                    "- Nhãn, huy hiệu bước và ghi chú đi theo marker, và marker được vẽ lại ở cỡ mới theo đúng hình dạng và kiểu của nó.",
+                    "- Trang không nhận các lần nhấn chuột khi chế độ Edit đang bật.",
+                    "- Nếu bạn nhấn `Esc` khi đang kéo, nét kéo bị bỏ và marker quay về chỗ cũ."
+                ]
+            },
+            {
+                heading: "Mẹo",
+                lines: [
+                    "- Mỗi lần kéo xong là một bước hoàn tác: `Ctrl + Z` đưa marker về chỗ cũ.",
+                    "- Ô lưu, profile và ảnh chụp màn hình dùng vị trí và cỡ mới của marker.",
+                    "- Khi {{ui:UI_FOLLOW_ELEMENT_LABEL}} đang bật (xem Bám theo, giữ lại và tự đánh dấu), một lần di chuyển trong chế độ Edit được tính: marker giữ đúng chỗ bạn đặt."
+                ]
+            }
+        ],
+        shortcutDescs: ["bật / tắt chế độ Edit", "hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi", "thoát chế độ Edit"]
+    },
+    "marker-palette": {
+        title  : "Bảng màu marker",
+        summary: "Đổi màu các marker kế tiếp bằng một phím hoặc một cú click: tám màu có sẵn có tên, cùng những màu tự chọn bạn dùng gần đây.",
+        before : ["Đã cài Smart Mark."],
+        sections: [
+            {
+                heading: "Từng bước",
+                lines: [
+                    "1. Nhấn `Alt + P`. Màu marker chuyển sang màu có sẵn kế tiếp: {{ui:UI_PALETTE_RED}} (mặc định), {{ui:UI_PALETTE_ORANGE}}, {{ui:UI_PALETTE_YELLOW}}, {{ui:UI_PALETTE_GREEN}}, {{ui:UI_PALETTE_BLUE}}, {{ui:UI_PALETTE_PURPLE}}, {{ui:UI_PALETTE_PINK}}, {{ui:UI_PALETTE_BLACK}}, rồi quay lại màu đầu. Một toast cho biết tên màu.",
+                    "2. Một màu không có trong bảng (màu tự chọn) sẽ chuyển về {{ui:UI_PALETTE_RED}} ở lần nhấn kế tiếp.",
+                    "3. Đặt marker. Marker, nhãn, mũi tên và huy hiệu bước mới lấy màu này; marker đang có trên trang giữ màu cũ.",
+                    "4. Thích dùng chuột? Options > {{ui:UI_SECTION_COLORS}} > {{ui:UI_COLOR_MARKER}} có một hàng ô màu dưới bộ chọn màu, và popup có hàng giống vậy ở {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_MARKER_COLOR_LABEL}}. Ô màu của màu hiện tại được làm nổi."
+                ]
+            },
+            {
+                heading: "Màu gần đây",
+                lines: [
+                    "- Khi bạn chốt một màu tự chọn trong bộ chọn màu ở Options, nó được thêm vào đầu một danh sách ngắn các màu gần đây (tối đa 5, không bao giờ là màu có sẵn).",
+                    "- Màu gần đây hiện sau một vạch ngăn ở cả hai hàng ô màu, nên một cú click là lấy lại được."
+                ]
+            },
+            {
+                heading: "Mẹo",
+                lines: [
+                    "- Bảng màu đặt cùng thiết lập {{ui:UI_MARKER_COLOR_LABEL}} với bộ chọn màu, nên Options, popup và profile của bạn luôn khớp nhau.",
+                    "- Mỗi chế độ đánh dấu vẫn có thể có màu riêng: xem Màu marker."
+                ]
+            }
+        ],
+        shortcutDescs: ["đổi sang màu marker có sẵn kế tiếp"]
+    },
+    "crop-clipboard": {
+        title  : "Crop, clipboard và độ trễ khi chụp",
+        summary: "Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, cắt riêng một vùng, hoặc chờ vài giây trước để kịp mở một menu.",
+        before : ["Đã cài Smart Mark.", "Trang có ít nhất một marker."],
+        sections: [
+            {
+                heading: "Chép vào clipboard",
+                lines: [
+                    "1. Đánh dấu những gì bạn muốn chỉ ra.",
+                    "2. Nhấn `Ctrl + Shift + Alt + C`. Một toast báo đang dựng trang, rồi báo đã chép ảnh.",
+                    "3. Dán ảnh vào chat, tài liệu hoặc báo lỗi.",
+                    "4. `Ctrl + Shift + Alt + S` thì tải chính bức ảnh đó về thành file (xem Chụp màn hình kèm marker)."
+                ]
+            },
+            {
+                heading: "Khi clipboard từ chối",
+                lines: [
+                    "- Trang hoặc trình duyệt có thể từ chối clipboard: trang không an toàn, chính sách của trang chặn nó, cửa sổ vừa mất focus, hoặc ảnh dựng quá lâu sau lần bạn nhấn phím.",
+                    "- Khi đó Smart Mark lưu ảnh thành file và toast báo không chép được ở đây, đã lưu thành file. Hãy tìm trong thư mục tải về."
+                ]
+            },
+            {
+                heading: "Cắt một vùng với Crop",
+                lines: [
+                    "1. Nhấn `Alt + C` để bật chế độ Crop. Một toast báo chế độ đã bật.",
+                    "2. Kéo một hộp lên phần bạn muốn rồi thả. Chỉ vùng đó được xuất, cắt từ cùng một lần dựng, kèm các marker của bạn.",
+                    "3. Hộp nhỏ hơn 8 px ở một cạnh thì không xuất gì. Sau một lần chụp, chế độ tự tắt.",
+                    "4. Ảnh đi đâu: Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_EXPORT_REGION_TARGET_LABEL}}: {{ui:UI_EXPORT_TARGET_FILE}} (mặc định, tải về một file `...-region.png`) hoặc {{ui:UI_EXPORT_TARGET_CLIPBOARD}}."
+                ]
+            },
+            {
+                heading: "Chờ rồi mới chụp",
+                lines: [
+                    "- Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_EXPORT}} > {{ui:UI_CAPTURE_DELAY_LABEL}}: {{ui:UI_CAPTURE_DELAY_OFF}} (mặc định), {{ui:UI_CAPTURE_DELAY_3}}, {{ui:UI_CAPTURE_DELAY_5}} hoặc {{ui:UI_CAPTURE_DELAY_10}}.",
+                    "- Độ trễ áp dụng cho việc tải ảnh về và chép vào clipboard. Chế độ Crop và xuất hướng dẫn không chờ.",
+                    "- Một toast đếm ngược 3, 2, 1 rồi mới dựng ảnh. Dùng thời gian đó để mở một menu hoặc rê chuột lên thứ gì đó. `Esc` huỷ (toast báo đã huỷ chụp) và không lưu gì; tắt Smart Mark cho site đó cũng huỷ lần đếm. Nhấn phím lần nữa trong lúc đếm chỉ hiện lại số đếm.",
+                    "- Chép vào clipboard chạy được với độ trễ khoảng 3 giây. Từ 5 giây trở lên trình duyệt từ chối và ảnh được lưu thành file, trừ khi bạn click hoặc nhấn một phím trong lúc đếm ngược."
+                ]
+            },
+            {
+                heading: "Mẹo",
+                lines: [
+                    "- Menu chỉ mở khi rê chuột (CSS `:hover`) sẽ không có trong ảnh, vì ảnh được vẽ từ một bản sao của trang không có trạng thái rê chuột. Menu bạn mở bằng click thì có.",
+                    "- Ảnh được tạo ngay trong trình duyệt của bạn và không có gì được tải lên.",
+                    "- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, thì không chụp được: toast báo xuất ảnh chụp thất bại.",
+                    "- Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào."
+                ]
+            }
+        ],
+        shortcutDescs: ["chép ảnh trang kèm marker vào clipboard", "bật / tắt chế độ Crop (kéo một hộp để chụp)", "tải ảnh về thành file PNG", "huỷ lần đếm ngược"]
+    },
+    "guide-export": {
+        title  : "Xuất hướng dẫn từng bước",
+        summary: "Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một phím tải về file ZIP gồm hướng dẫn Markdown, ảnh cả trang và ảnh cận cảnh của từng bước đã đánh số.",
+        before : ["Đã cài Smart Mark.", "Trang có marker, tốt nhất là đã đánh số và có nhãn hoặc ghi chú (xem Nhãn, ghi chú và số bước)."],
+        sections: [
+            {
+                heading: "Từng bước",
+                lines: [
+                    "1. Nhấn `Alt + N` để bật đánh số bước, rồi đánh dấu các thứ theo thứ tự bạn muốn người đọc làm theo.",
+                    "2. Tuỳ chọn: viết một nhãn (`Alt + L`) và một ghi chú (`Alt + M`) lên từng marker.",
+                    "3. Nhấn `Ctrl + Shift + Alt + G`.",
+                    "4. Smart Mark tải về `smart-mark-guide-<site>-<date>.zip` và một toast báo đã lưu hướng dẫn."
+                ]
+            },
+            {
+                heading: "Trong file ZIP có gì",
+                lines: [
+                    "- `guide.md`: tiêu đề, địa chỉ trang bỏ phần query và hash, ngày, ảnh cả trang, các bước đã đánh số theo thứ tự (mỗi bước kèm nhãn, ảnh cận cảnh và ghi chú), rồi đến các marker không đánh số nhưng có nhãn hoặc ghi chú.",
+                    "- `page.png`: trang kèm marker.",
+                    "- `step-1.png`, `step-2.png` và tiếp theo: mỗi bước một ảnh cận cảnh, gồm marker cộng 60 px xung quanh.",
+                    "- Chữ lấy từ trang và chữ bạn gõ được escape, nên không làm hỏng Markdown."
+                ]
+            },
+            {
+                heading: "Mẹo",
+                lines: [
+                    "- Khi trên trang chẳng có gì để viết (không số, không nhãn, không ghi chú), một toast báo cho bạn và không tải gì về.",
+                    "- File ZIP được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên.",
+                    "- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại. Vùng Redact luôn được che trong các ảnh.",
+                    "- Độ trễ khi chụp và chế độ Crop không áp dụng cho việc xuất hướng dẫn."
+                ]
+            }
+        ],
+        shortcutDescs: ["tải hướng dẫn từng bước về thành file ZIP", "bật / tắt đánh số bước"]
+    },
+    "keep-and-auto-mark": {
+        title  : "Bám theo, giữ lại và tự đánh dấu",
+        summary: "Cho marker sống lâu hơn trang: để chúng bám theo phần tử khi bố cục xê dịch, giữ marker của một trang cho lần ghé sau, hoặc lưu một quy tắc đánh dấu lại đúng các phần tử đó mỗi lần trang mở ra.",
+        before : ["Đã cài Smart Mark.", "Marker tạo bằng chế độ Element (`Alt + Z`); ba tính năng dưới đây dùng tốt nhất với loại marker đó."],
+        sections: [
+            {
+                heading: "Bám theo phần tử",
+                lines: [
+                    "1. Mở Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_LAYOUT}} và bật {{ui:UI_FOLLOW_ELEMENT_LABEL}} (mặc định là tắt).",
+                    "2. Marker tạo bằng chế độ Element nhớ nó đã được tạo trên phần tử nào. Sau khi đổi cỡ cửa sổ, một lần cuộn dừng lại, trang thay đổi hoặc một ảnh tải xong, marker chuyển tới hộp mới của phần tử. Nhãn, huy hiệu và ghi chú đi theo.",
+                    "3. Nếu phần tử không còn, marker đứng yên tại chỗ cũ và Smart Mark tìm lại phần tử đó sau 2 đến 16 giây, không phải ngay lập tức. Không có gì bị xoá.",
+                    "4. Marker Free Draw, Merge, Image, vùng tô chữ, mũi tên và Redact không thuộc phần tử nào, nên không bao giờ bám theo.",
+                    "5. Một lần bám theo không phải là một bước hoàn tác."
+                ]
+            },
+            {
+                heading: "Giữ marker theo trang",
+                lines: [
+                    "1. Mở Options > {{ui:UI_SECTION_SLOTS}} > {{ui:UI_GROUP_PAGES}} và bật {{ui:UI_PAGE_AUTOSAVE_LABEL}} (mặc định là tắt).",
+                    "2. Từ lúc đó marker của một trang được lưu sau mỗi thay đổi, chậm khoảng nửa giây, và lưu thêm một lần nữa khi bạn rời trang. Bật thiết lập này lên thì trước hết nó đưa về những gì đã lưu cho trang. Mở lại đúng trang đó thì marker quay về, kèm một toast báo đã khôi phục.",
+                    "3. \"Cùng một trang\" nghĩa là cùng site và cùng đường dẫn; phần query và hash phía sau bị bỏ qua.",
+                    "4. Marker được khôi phục là trạng thái xuất phát của trang: chúng không thêm bước hoàn tác nào, nên `Ctrl + Z` ngay sau khi nạp vẫn đến tay trang. Marker Element đi tới chỗ phần tử của nó hiện giờ.",
+                    "5. Để quên một trang, chạy lệnh Quên marker đã lưu của trang này. Lệnh không có phím mặc định: gán một phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, hoặc chạy từ bảng lệnh (`Alt + Y`). {{ui:UI_PAGES_CLEAR_ALL}} quên mọi trang.",
+                    "6. Giới hạn: một trang cần hơn khoảng 256 000 ký tự dữ liệu marker thì không được lưu (một toast báo); tối đa 200 trang và 2 000 000 ký tự tổng cộng, và các trang được lưu lâu nhất bị bỏ trước. Trang có địa chỉ (site và đường dẫn) dài hơn 1 024 ký tự thì không được giữ.",
+                    "7. Trong cửa sổ ẩn danh (incognito), không có gì được giữ hay khôi phục. Ô lưu và ảnh chuẩn so sánh trực quan do chính bạn lưu vẫn được lưu ở đó như trong cửa sổ thường."
+                ]
+            },
+            {
+                heading: "Quy tắc tự đánh dấu",
+                lines: [
+                    "1. Đánh dấu các phần tử bạn muốn bằng chế độ Element.",
+                    "2. Chạy lệnh Lưu marker Element thành quy tắc tự đánh dấu. Lệnh không có phím mặc định: gán một phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, hoặc chạy từ bảng lệnh (`Alt + Y`).",
+                    "3. Một toast cho biết bao nhiêu marker đã vào quy tắc và bao nhiêu bị bỏ ra ngoài. Hộp vẽ tay, mũi tên, vùng Redact, vùng tô chữ, marker Merge và Image không thuộc phần tử nào nên bị bỏ ra. Một quy tắc chứa tối đa 30 marker.",
+                    "4. Từ giờ, trang nào có địa chỉ khớp quy tắc sẽ có các marker đó trên các phần tử đó mà không cần nhấn phím, kèm một toast báo đã đặt. Phần tử xuất hiện muộn được đánh dấu khi nó xuất hiện (Smart Mark theo dõi khoảng 30 giây).",
+                    "5. Việc đặt marker của quy tắc không tạo bước hoàn tác. Marker bạn xoá sẽ vắng mặt cho tới khi trang được tải lại.",
+                    "6. Quản lý quy tắc trong Options > {{ui:UI_SECTION_SITES}} > {{ui:UI_GROUP_AUTO_MARK}}: mỗi quy tắc một hàng với tên, mẫu địa chỉ và số marker, một công tắc ({{ui:LABEL_RULE_ON}}), {{ui:LABEL_RULE_EDIT}} và {{ui:LABEL_RULE_DELETE}}, cùng nút {{ui:UI_RULES_DELETE_ALL}}, nút này cũng xoá cả những mục quy tắc mà phiên bản này không đọc được (nếu không thì chúng được giữ nguyên)."
+                ]
+            },
+            {
+                heading: "Mẫu địa chỉ",
+                lines: [
+                    "- Mẫu là một địa chỉ không có `?` hay `#`, ví dụ `https://example.com/docs/*`.",
+                    "- Một `*` đứng một mình trong đường dẫn khớp một đoạn; `*` ở cuối khớp phần còn lại; `*.` trước tên miền khớp site đó và các subdomain của nó. Không có biểu thức chính quy.",
+                    "- Mẫu được chuẩn hoá khi lưu: cổng mặc định như `:443` bị bỏ và đường dẫn có ký tự không phải ASCII được viết theo cách trình duyệt viết. Đường dẫn có đoạn `..` bị từ chối.",
+                    "- Site bạn đã tắt trong Quyền theo trang vẫn tắt, quy tắc cũng vậy."
+                ]
+            },
+            {
+                heading: "Những gì được lưu",
+                lines: [
+                    "- Marker tạo bằng chế độ Element nhớ cách tìm lại phần tử của nó. Việc đó có thể gồm những mẩu ngắn chữ của chính phần tử (tối đa 40 ký tự), vai trò và tên của nó, hoặc một test id. Quy tắc lưu những thứ này cùng mẫu địa chỉ và các nhãn, ghi chú bạn đã viết.",
+                    "- Quy tắc nằm trong bộ nhớ đồng bộ của Chrome (khoảng 8 KB cho mọi quy tắc, tối đa 20 quy tắc), nên khi đồng bộ Chrome bật, chính Chrome sao chép chúng sang các trình duyệt khác bạn đã đăng nhập. Smart Mark không gửi gì đi đâu.",
+                    "- Giữ marker theo trang lưu các địa chỉ trang (site và đường dẫn) cùng marker trong bộ nhớ của Chrome, chỉ trên máy này. Xoá chúng bằng các lệnh ở trên bất cứ lúc nào.",
+                    "- Giữ marker theo trang không bao giờ giữ marker của quy tắc, nên chúng không quay về hai lần."
+                ]
+            }
+        ],
+        shortcutDescs: ["chế độ Element, nơi tạo các marker để bám theo phần tử, giữ theo trang hoặc thành quy tắc", "mở bảng lệnh để chạy Quên marker đã lưu của trang này hoặc Lưu thành quy tắc tự đánh dấu (hai lệnh này không có phím mặc định)"]
+    },
+    "copy-locator": {
+        title  : "Chép locator",
+        summary: "Trỏ vào một marker hoặc một phần tử và chép một dòng để bài test dùng tìm lại nó: Playwright assertion, Playwright locator, CSS selector hoặc XPath.",
+        before : ["Đã cài Smart Mark.", "Một trang có phần tử bạn muốn tìm lại từ bài test."],
+        sections: [
+            {
+                heading: "Từng bước",
+                lines: [
+                    "1. Rê chuột lên một marker hoặc một phần tử trên trang.",
+                    "2. Nhấn `Ctrl + Shift + Alt + L`.",
+                    "3. Một dòng được chép vào clipboard và một toast hiện nó (cắt ở 80 ký tự).",
+                    "4. Dán vào bài test của bạn."
+                ]
+            },
+            {
+                heading: "Nó trỏ vào đâu",
+                lines: [
+                    "- Marker nhỏ nhất dưới con trỏ được tạo bằng chế độ Element, dùng các locator đã lưu lúc marker được tạo.",
+                    "- Nếu không, là phần tử trang đang nằm dưới con trỏ.",
+                    "- Không có gì để trỏ: một toast báo không tìm thấy locator."
+                ]
+            },
+            {
+                heading: "Chọn định dạng",
+                lines: [
+                    "- Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_LOCATORS}} > {{ui:UI_LOCATOR_FORMAT_LABEL}}: {{ui:UI_LOCATOR_FORMAT_ASSERT}} (mặc định), {{ui:UI_LOCATOR_FORMAT_PLAYWRIGHT}}, {{ui:UI_LOCATOR_FORMAT_CSS}} hoặc {{ui:UI_LOCATOR_FORMAT_XPATH}}.",
+                    "- Dòng mặc định trông như `await expect(page.getByRole('button', { name: 'Save', exact: true })).toBeVisible();`. Định dạng locator bỏ phần `await expect(...)`.",
+                    "- Smart Mark chọn cách đầu tiên chỉ khớp đúng phần tử đó: thuộc tính test id (như `data-testid`), vai trò kèm tên, label, placeholder, alt text, title, chữ ngắn của chính phần tử (tối đa 40 ký tự), rồi đến đường dẫn CSS. Cách nào không khớp gì hoặc khớp nhiều phần tử thì bị bỏ qua.",
+                    "- Dấu nháy và dấu gạch chéo ngược được escape cho đúng định dạng bạn chọn."
+                ]
+            },
+            {
+                heading: "Giới hạn",
+                lines: [
+                    "- CSS selector không có dạng cho vai trò hay label, và XPath không có dạng cho vai trò. Dạng chữ của CSS `tag:text-is(\"x\")` chỉ chạy trong Playwright.",
+                    "- Phần tử nằm trong shadow root không có XPath: một toast báo vậy và không chép gì.",
+                    "- Nếu trang hoặc trình duyệt từ chối clipboard, toast hiện dòng đó (cắt ở 240 ký tự) để bạn tự bôi đen và chép.",
+                    "- Dòng nào có chứa ký tự xuống dòng hoặc ký tự điều khiển khác thì không bao giờ được chép: Smart Mark dùng dạng kế tiếp mà nó viết được, và khi không còn dạng nào thì toast báo không tìm thấy locator."
+                ]
+            }
+        ],
+        shortcutDescs: ["chép locator của marker hoặc phần tử dưới con trỏ"]
+    },
+    "record-mode": {
+        title  : "Chế độ Record và file ghi lại",
+        summary: "Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thành marker đánh số và các bước test. Xuất chúng ra file cho bài test, hoặc nhập một file ghi lại và xem các bước của nó thành marker trên trang.",
+        before : [
+            "Đã cài Smart Mark.",
+            "Một trang web bình thường. Tải một trang mới sẽ kết thúc bản ghi, nên hãy xuất trước khi rời trang."
+        ],
+        sections: [
+            {
+                heading: "Ghi lại",
+                lines: [
+                    "1. Nhấn `Alt + U` để bật chế độ Record. Một toast cảnh báo rằng tải trang mới sẽ kết thúc bản ghi, và một huy hiệu \"đang ghi - số bước\" kèm chấm đỏ nằm ở góc trên bên phải. Huy hiệu không có trong ảnh chụp màn hình và chuột đi xuyên qua nó.",
+                    "2. Dùng trang như bình thường. Smart Mark chỉ quan sát; trang vẫn nhận mọi sự kiện nguyên vẹn.",
+                    "3. Nó ghi những gì bạn thật sự làm: click, chữ trong một ô nhập sau khi đã ổn định, lựa chọn trong danh sách, checkbox và radio, `Enter` trong ô nhập một dòng (giữ phím `Enter` chỉ ghi một bước), và các thay đổi địa chỉ xảy ra tại chỗ (kể cả quay lại và tiến tới).",
+                    "4. Mỗi bước nhận một marker Element có đánh số trên phần tử của nó. Nhiều bước liên tiếp trên cùng một phần tử dùng chung một marker. Xoá marker thì bước của nó rời khỏi bản xuất; hoàn tác thì đưa nó trở lại.",
+                    "5. `Alt + U` lần nữa, `Esc`, hoặc bật một chế độ khác sẽ dừng ghi. Khi dừng hoặc xuất, ô bạn đang gõ dở cũng được ghi lại. Một bản ghi chứa tối đa 200 bước và chỉ ghi trong khung (frame) nơi bạn đã nhấn phím."
+                ]
+            },
+            {
+                heading: "Xuất",
+                lines: [
+                    "1. Nhấn `Ctrl + Shift + Alt + R`, trong lúc đang ghi hoặc sau khi đã dừng.",
+                    "2. Smart Mark tải về `smart-mark-recording-<site>-<date>.zip` gồm hai file: `recording.json`, viết theo định dạng @puppeteer/replay (setViewport, navigate, click, change và các lần nhấn phím, với selector ARIA, CSS và XPath), và `recording.spec.ts`, một bài test Playwright (goto, click, fill, selectOption, check, uncheck và press, kèm bước kiểm tra địa chỉ sau một lần đổi địa chỉ tại chỗ). Tiêu đề của bản ghi, và tên bài test, là `Smart Mark recording - ` cộng với tên miền (host) của site.",
+                    "3. Chưa ghi bước nào thì chỉ có một toast hiện ra.",
+                    "4. Việc xuất không chạy gì và không gửi gì. Các file xuất ra chưa được kiểm tra với DevTools Recorder của Chrome, nên đừng chắc chắn là chúng mở được ở đó; chúng được viết theo định dạng @puppeteer/replay.",
+                    "5. Muốn bỏ một bản ghi, chạy lệnh Bỏ các bước đã ghi (không có phím mặc định; gán một phím trong Options > {{ui:UI_SECTION_SHORTCUTS}} hoặc dùng bảng lệnh, `Alt + Y`). Lệnh dừng ghi, quên các bước và gỡ marker của chúng."
+                ]
+            },
+            {
+                heading: "Những gì không bao giờ được ghi",
+                lines: [
+                    "- Ô mật khẩu, và các ô đánh dấu là số thẻ, mã dùng một lần, mật khẩu hiện tại hoặc mật khẩu mới, hay có tên, id, nhãn hoặc placeholder trông như bí mật, hoặc có chữ được vẽ thành chấm tròn, không bao giờ được ghi: bước chỉ có `<secret>`.",
+                    "- Chữ gõ ở các ô khác được ghi thành `<value>`, trừ khi bạn bật {{ui:UI_RECORD_TYPED_VALUES_LABEL}} trong Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_RECORD}} (mặc định là tắt). Lựa chọn trong danh sách và trạng thái checkbox được giữ nguyên.",
+                    "- Khi chưa bật {{ui:UI_RECORD_TYPED_VALUES_LABEL}}, chữ đã gõ cũng không xuất hiện trong phần mô tả phần tử và địa chỉ trang của các bước sau. Một bước mà mọi cách tìm phần tử của nó đều trích dẫn chữ đã gõ sẽ bị bỏ qua, và một toast báo bước không được ghi vì không có cách nào tìm lại phần tử đó.",
+                    "- Ô chọn file và ô ẩn không bao giờ được ghi. Địa chỉ chỉ giữ site và đường dẫn.",
+                    "- Các bước nằm trong bộ nhớ tạm, chỉ trong lần tải trang này. Chuyển sang trang khác hoàn toàn thì bản ghi kết thúc và mất, nên hãy xuất trước."
+                ]
+            },
+            {
+                heading: "Xuất từ Chrome DevTools Recorder",
+                lines: [
+                    "1. Ghi một luồng thao tác trong bảng Recorder của Chrome DevTools như bình thường.",
+                    "2. Smart Mark thêm một mục xuất vào bảng Recorder: mở menu Export của bản ghi và chọn Smart Mark walkthrough. Mục này lưu `<tên bản ghi>.json`. Không có phím và không có cài đặt cho nó.",
+                    "3. Mọi giá trị đã gõ trong file được thay bằng `<value>` (hoặc `<secret>` khi selector của ô trông như ô mật khẩu, mã hoặc thẻ). Các ký tự đã gõ, bước chứa mã và bước giả lập mạng bị bỏ đi, và địa chỉ chỉ giữ site và đường dẫn.",
+                    "4. Trên trang, nhấn `Ctrl + Shift + Alt + I` và chọn file: các bước của nó thành marker đánh số, như ở phần Nhập một file ghi lại. Chức năng Import của chính Recorder cũng mở được file này.",
+                    "5. Bản xuất chỉ biết selector của một ô, nên ô mật khẩu chỉ có selector thường sẽ được che thành `<value>`. Giá trị của nó vẫn không bao giờ được ghi."
+                ]
+            },
+            {
+                heading: "Nhập một file ghi lại",
+                lines: [
+                    "1. Nhấn `Ctrl + Shift + Alt + I`. Một hộp chọn file mở ra cho một file `.json` trên máy: bản xuất từ Chrome DevTools Recorder, một user flow @puppeteer/replay, hoặc `recording.json` trong file ZIP của chính Smart Mark. Nếu trình duyệt không cho mở hộp chọn, một toast nhắc bạn nhấn phím lần nữa.",
+                    "2. Mỗi bước trỏ vào một phần tử và tìm thấy đúng một kết quả khớp trên trang này sẽ nhận một marker đánh số và một nhãn ghi hành động (Click, Type, Select, Check, Press Enter). Chữ đã gõ trong file không bao giờ được hiện.",
+                    "3. Các bước không đặt được nằm trong một bảng ở góc trên bên phải, kèm vị trí trong file, hành động và lý do. `Esc` hoặc nút đóng sẽ đóng bảng. Một toast cho biết các con số.",
+                    "4. Một lần `Ctrl + Z` gỡ mọi marker của lần nhập; `Ctrl + Y` đưa chúng trở lại."
+                ]
+            },
+            {
+                heading: "Giới hạn khi nhập",
+                lines: [
+                    "- File được coi là không đáng tin: tối đa 1 MB và 300 bước, và mục nào không phải loại bước đã biết thì bị bỏ qua.",
+                    "- Bước navigate và viewport không làm gì. Bước ở khung hoặc tab khác, và bước có phần tử không tìm thấy hoặc tìm thấy hai lần, được đưa vào bảng.",
+                    "- Trong các selector XPath, chỉ dạng đường dẫn thuần mà DevTools Recorder viết (ví dụ `//*[@id=\"main\"]/div/a` hoặc `/html/body/div[2]`) được đọc; selector ARIA, CSS và text của một bước vẫn dùng như trước.",
+                    "- Một file không thể trỏ vào các bảng của chính Smart Mark: phần tử nằm trong đó không bao giờ được tìm thấy.",
+                    "- Không có gì từ file được lưu lại và không có gì được gửi đi."
+                ]
+            }
+        ],
+        shortcutDescs: ["bật / tắt chế độ Record", "xuất bản ghi thành file ZIP (recording.json và recording.spec.ts)", "nhập một file ghi lại; các bước của nó thành marker đánh số", "dừng ghi"]
+    },
+    "visual-compare": {
+        title  : "So sánh trực quan",
+        summary: "Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn. Về sau, so vùng đó với ảnh chuẩn: Smart Mark cho biết nó có đổi không và đổi ở đâu.",
+        before : ["Đã cài Smart Mark.", "Một marker trên vùng bạn muốn theo dõi, tốt nhất là marker Element."],
+        sections: [
+            {
+                heading: "Từng bước",
+                lines: [
+                    "1. Rê chuột lên marker (khi con trỏ không nằm trên marker nào, marker mới nhất được dùng) rồi nhấn `Ctrl + Shift + Alt + B`. Một toast báo đã lưu ảnh chuẩn.",
+                    "2. Về sau, trên cùng trang đó, rê chuột lên marker rồi nhấn `Ctrl + Shift + Alt + V`.",
+                    "3. Một toast cho kết quả: không thay đổi; thay đổi kèm tỉ lệ vùng và số khu vực đã đổi; kích thước đã đổi kèm kích thước cũ và mới; hoặc marker chưa có ảnh chuẩn, hãy lưu một ảnh trước.",
+                    "4. Khi có thay đổi, một lớp cho chuột đi xuyên qua tô màu các điểm ảnh đã đổi và vẽ một khung quanh mỗi khu vực đã đổi. Nhấn `Esc` để gỡ lớp này; xoá một marker hoặc xoá tất cả marker cũng gỡ lớp này."
+                ]
+            },
+            {
+                heading: "Vùng nào",
+                lines: [
+                    "- Với marker Element có phần tử tìm thấy, vùng là hộp của phần tử đó. Nếu không, vùng là hình chữ nhật của chính marker.",
+                    "- Ảnh chuẩn tìm lại vùng của nó qua phần tử: sau khi tải lại, trên một marker mới, vẫn tìm ra. Không có phần tử thì nó khớp theo cùng hình chữ nhật marker trên cùng trang (site và đường dẫn).",
+                    "- Vùng nằm một phần ngoài màn hình được cuộn vào tầm nhìn rồi trang được cuộn lại. Toàn bộ vùng phải nằm trong cửa sổ: vùng lớn hơn bị từ chối với toast báo vùng quá lớn, phải vừa trong cửa sổ."
+                ]
+            },
+            {
+                heading: "Đọc kỹ trước khi tin",
+                lines: [
+                    "- Ảnh chuẩn chỉ có giá trị trên cùng một máy, cùng phông chữ, cùng mức zoom và cùng cỡ cửa sổ. So sánh trên máy khác hoặc ở mức zoom khác, bạn sẽ thấy những khác biệt không phải thay đổi thật; Smart Mark báo khi mức zoom khác với lúc lưu ảnh chuẩn hoặc kích thước đã đổi.",
+                    "- Phép so sánh là từng điểm ảnh một: một kênh màu lệch quá 16 trên 255 thì tính là đổi. Bất cứ gì làm điểm ảnh dịch đi đều bị tính, kể cả cách dựng phông chữ khác.",
+                    "- Ảnh là ảnh Chrome chụp tab đang hiện. Hãy để tab đó ở phía trước. Marker của chính Smart Mark được ẩn khi chụp; vùng Redact vẫn còn, và vùng nằm dưới Redact làm mờ được lưu với độ mờ mạnh giống ảnh chụp màn hình xuất ra. Ảnh chuẩn của vùng có Redact làm mờ bên trong, lưu trên màn hình có tỉ lệ hiển thị trên 100%, có thể báo thay đổi một lần; hãy lưu lại ảnh chuẩn. Tính năng chạy trên trang http:// và https://, không chạy trong các khung (frame)."
+                ]
+            },
+            {
+                heading: "Ảnh chuẩn được giữ ở đâu",
+                lines: [
+                    "- Trong bộ nhớ của Chrome, chỉ trên máy này, kèm địa chỉ trang và phần tử của vùng. Tối đa 50 ảnh chuẩn, 1 MB mỗi ảnh và 4 MB tổng cộng; ảnh cũ nhất bị bỏ trước. Lưu lại thì thay ảnh chuẩn của vùng đó. Trang có địa chỉ (site và đường dẫn) dài hơn 1 024 ký tự bị từ chối.",
+                    "- Ảnh chuẩn không nằm trong profile và không được gửi đi đâu.",
+                    "- Xoá ảnh chuẩn của trang hiện tại bằng lệnh Xoá các ảnh chuẩn của trang này (không có phím mặc định; gán một phím trong Options > {{ui:UI_SECTION_SHORTCUTS}} hoặc dùng bảng lệnh, `Alt + Y`), hoặc xoá tất cả bằng Options > {{ui:UI_SECTION_SLOTS}} > {{ui:UI_GROUP_PAGES}} > {{ui:UI_BASELINES_DELETE_ALL}}."
+                ]
+            }
+        ],
+        shortcutDescs: ["lưu ảnh chuẩn của vùng marker", "so vùng với ảnh chuẩn của nó", "gỡ lớp tô màu của một lần so sánh"]
+    },
+    "command-palette": {
+        title  : "Bảng lệnh",
+        summary: "Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nhấn Enter. Mọi lệnh của Smart Mark nằm trong một danh sách tìm kiếm được, kể cả những lệnh không có phím tắt.",
+        before : ["Đã cài Smart Mark.", "Mở một trang web bình thường."],
+        sections: [
+            {
+                heading: "Từng bước",
+                lines: [
+                    "1. Nhấn `Alt + Y`. Một ô tìm kiếm mở ra gần đầu trang.",
+                    "2. Gõ một phần tên hoặc nhóm của lệnh, hoặc một tổ hợp phím như `alt+z`. Tên lệnh hiện theo ngôn ngữ Smart Mark của bạn.",
+                    "3. Di chuyển bằng phím mũi tên và nhấn `Enter` để chạy lệnh, hoặc click vào một hàng. Hộp tự đóng.",
+                    "4. `Esc`, click ra ngoài hộp, hoặc `Alt + Y` lần nữa sẽ đóng hộp mà không chạy gì. Khi không có gì khớp, hộp báo không có lệnh nào khớp."
+                ]
+            },
+            {
+                heading: "Danh sách hiện gì",
+                lines: [
+                    "- Mọi lệnh dùng được trên trang, kèm nhóm và phím hiện tại của nó. Lệnh không có phím cũng nằm trong danh sách; đây là cách dễ nhất để chạy Lưu thành quy tắc tự đánh dấu, Quên marker đã lưu và Bỏ các bước đã ghi.",
+                    "- Lệnh chưa chạy được lúc này bị làm xám kèm lý do (chưa có gì để hoàn tác, trang chưa có marker, chưa ghi bước nào, và tương tự). Phím mũi tên bỏ qua nó.",
+                    "- 20 hàng của ô lưu chỉ hiện khi chữ bạn gõ khớp với chúng.",
+                    "- Không có trong danh sách: phím mở popup (của Chrome), `Esc`, chính bảng lệnh, và những lệnh cần vị trí con trỏ để nhắm, như đánh dấu phần tử đang rê chuột."
+                ]
+            },
+            {
+                heading: "Cần biết",
+                lines: [
+                    "- Khi hộp đang mở, nó nhận mọi phím và click: trang không thấy phím nào bạn gõ, và click vào một hàng, hay cú click thứ hai của một lần double click lên hàng đó, không bao giờ đánh dấu hay ẩn thứ nằm bên dưới. Chế độ hiện tại vẫn bật.",
+                    "- Một lệnh chạy từ bảng lệnh đi qua cùng các bước kiểm tra như phím của nó. Site bạn đã tắt vẫn tắt, nhưng phím tắt bạn đã tắt trong Options vẫn chạy được từ bảng lệnh.",
+                    "- Nhãn, ghi chú, chép locator và ảnh chuẩn dùng vị trí con trỏ từ trước khi hộp mở.",
+                    "- Bảng lệnh theo giao diện sáng hoặc tối của hệ điều hành và không lưu gì."
+                ]
+            }
+        ],
+        shortcutDescs: ["mở hoặc đóng bảng lệnh", "chạy lệnh đang chọn", "đóng bảng lệnh mà không chạy"]
     },
     "colors": {
         title  : "Màu marker",
@@ -539,7 +1038,8 @@ export const FEATURES_VI = {
                 lines: [
                     "- Marker tạo ở đây là marker bình thường: hoàn tác, làm lại, ô lưu và xoá tất cả đều dùng được.",
                     "- Lớp bạn đã ẩn vẫn ẩn khi quét, nên hãy ẩn banner trước nếu nó che chỗ bạn cần (xem Chế độ Hide Layer).",
-                    "- Việc phân tích chạy ngay trong trình duyệt của bạn. Ảnh của trang không bao giờ được tải lên đâu cả."
+                    "- Việc phân tích chạy ngay trong trình duyệt của bạn. Ảnh của trang không bao giờ được tải lên đâu cả.",
+                    "- Rời chế độ Image quá 60 giây thì lần `Alt + I` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn."
                 ]
             }
         ],
@@ -638,13 +1138,15 @@ export const FEATURES_VI = {
                     "- {{ui:LABEL_PROFILE_EXPORT}} tải profile về thành file JSON. {{ui:LABEL_PROFILE_COMMENTS}} ghi file có chú thích; {{ui:LABEL_PROFILE_EXPORT_ALL}} tải mỗi profile một file.",
                     "- {{ui:LABEL_PROFILE_SLOTS}} quyết định các ô lưu marker có đi kèm profile hay không.",
                     "- {{ui:LABEL_PROFILE_IMPORT}} đọc file profile hoặc file preset. File trùng tên sẽ ghi đè cái đang có sau khi bạn xác nhận danh sách thay đổi.",
-                    "- Thiết lập lạ và giá trị ngoài khoảng cho phép bị bỏ qua kèm cảnh báo; phần còn lại của file vẫn được nạp."
+                    "- Thiết lập lạ và giá trị ngoài khoảng cho phép bị bỏ qua kèm cảnh báo; phần còn lại của file vẫn được nạp.",
+                    "- Một phím tắt ghi đè trong file mà trùng với phím tắt khác, dùng `Esc` hoặc không có phím thật thì bị bỏ."
                 ]
             },
             {
                 heading: "Mẹo",
                 lines: [
                     "- Undo đảo lại thay đổi hàng loạt gần nhất (áp preset, chuyển profile, nhập file hoặc reset). Nó giữ một mức, nên nhấn lần nữa là làm lại thay đổi đó.",
+                    "- Hộp xác nhận (xoá, ghi đè, reset) mở ra với focus ở nút Cancel. `Enter` chỉ xác nhận khi nút Delete hoặc OK đang có focus, và giữ phím `Enter` thì không bao giờ xác nhận.",
                     "- Các nút Reset đưa về giá trị của profile đang chọn, không phải mặc định gốc."
                 ]
             }
@@ -662,12 +1164,14 @@ export const FEATURES_VI = {
                     "1. Đánh dấu những gì bạn muốn chỉ ra.",
                     "2. Nhấn `Ctrl + Shift + Alt + S`.",
                     "3. Smart Mark dựng ảnh trang cùng các marker và tải về file `smart-mark-<site>-<date>.png`.",
-                    "4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không dựng được ảnh trang."
+                    "4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không dựng được ảnh trang (xuất ảnh chụp thất bại)."
                 ]
             },
             {
                 heading: "Mẹo",
                 lines: [
+                    "- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại.",
+                    "- Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.",
                     "- Toast và các khung số của chế độ đánh dấu theo ảnh không xuất hiện trong ảnh.",
                     "- Lớp bạn đã ẩn vẫn ẩn trong ảnh (xem Chế độ Hide Layer).",
                     "- Ảnh được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên."
@@ -725,6 +1229,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- `Ctrl + Z` và `Ctrl + Y` chỉ bị giữ lại khi có lịch sử marker để hoàn tác hoặc làm lại.",
                     "- Các phím xoá tất cả chỉ bị giữ lại khi trang có marker tương ứng.",
+                    "- Các phím vào chế độ xoá (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xoá đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh như vậy bị làm xám kèm lý do.",
                     "- Ngoài ra trang nhận phím như bình thường và không có toast nào hiện lên."
                 ]
             },

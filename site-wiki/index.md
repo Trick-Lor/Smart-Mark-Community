@@ -1,7 +1,7 @@
 ---
 title: "Smart Mark - Mark and highlight any web page with keyboard shortcuts."
 titleTemplate: false
-description: "Smart Mark lets you mark and highlight any element or area on a web page using keyboard shortcuts - outline elements, draw areas, and save layouts. Point with the mouse, act with the keys: no toolbar, no menus. No data collected; everything stays on your device."
+description: "Smart Mark lets you mark and highlight any web page with keyboard shortcuts: outline elements, draw areas, merge elements, mark selected text, detect image blocks with OpenCV, hide layers, add labels, notes and numbered steps, draw arrows and redactions, move and resize markers, crop or copy a screenshot, export a step-by-step guide, copy locators and record steps for tests, compare a region with a baseline, save layouts to 10 slots and export a screenshot. 12 languages, six themes, no data collected; everything stays on your device."
 outline: [2, 3]
 pageClass: sm-home
 ---
@@ -10,7 +10,7 @@ pageClass: sm-home
 
 <p class="sm-lead">Mark and highlight any web page with keyboard shortcuts.</p>
 
-Smart Mark lets you mark and highlight any element or area on a web page using keyboard shortcuts - outline elements, draw areas, and save layouts. Point with the mouse, act with the keys: no toolbar, no menus. No data collected; everything stays on your device.
+Smart Mark lets you mark and highlight any web page with keyboard shortcuts: outline elements, draw areas, merge elements, mark selected text, detect image blocks with OpenCV, hide layers, add labels, notes and numbered steps, draw arrows and redactions, move and resize markers, crop or copy a screenshot, export a step-by-step guide, copy locators and record steps for tests, compare a region with a baseline, save layouts to 10 slots and export a screenshot. 12 languages, six themes, no data collected; everything stays on your device.
 
 <div class="sm-actions"><a class="sm-button sm-button--brand" href="https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl">Add to Chrome</a><a class="sm-button" href="https://github.com/Trick-Lor/smart-mark-community/issues">Feedback</a><a class="sm-button" href="#quick-start">Quick start</a></div>
 
@@ -95,7 +95,7 @@ When a page is one big image, a video, an SVG, or a screenshot, there is no elem
 
 ### Save and Load Layouts {#save-and-load}
 
-Save the markers on a page into a numbered slot, then restore them any time - up to 10 slots per page. Great for reusable review checklists or coming back to a page later.
+Save the markers on a page into a numbered slot, then restore them any time - 10 slots in total, shared by every page. Great for reusable review checklists or coming back to a page later.
 
 <img class="sm-demo" src="/media/save-and-load.gif" alt="Save and Load Layouts" loading="lazy" decoding="async">
 
@@ -160,6 +160,136 @@ Select some text, right-click it, and mark exactly that text: as one box around 
 | `Ctrl + Alt + ,` | open the Options page to bind the shortcut |
 
 [Full guide: Mark Selected Text](/guide/mark-text)
+
+### Labels, Notes and Steps {#labels-notes-steps}
+
+Write a short label on a marker, attach a longer note to it, and number your markers 1, 2, 3 so a page reads as a list of steps. Handy for bug reports and how-to pages.
+
+| Keys | Action |
+| --- | --- |
+| `Alt + L` | write a label on the marker under the pointer (or the newest marker) |
+| `Alt + M` | write a note on the marker under the pointer (or the newest marker) |
+| `Alt + N` | step numbers on or off |
+| `Esc` | drop the label or note you are editing |
+
+[Full guide: Labels, Notes and Steps](/guide/labels-notes-steps)
+
+### Arrow and Redact Modes {#arrow-redact}
+
+Point at something with an arrow, or hide something with a blur or a solid box. Both are drawn with one drag and are ordinary markers: undo, slots and the screenshot export treat them like any other.
+
+| Keys | Action |
+| --- | --- |
+| `Alt + R` | turn Arrow mode on or off (drag to draw) |
+| `Alt + B` | turn Redact mode on or off (drag to cover) |
+| `Ctrl + Shift + X` | click to remove an arrow or a redaction |
+| `Esc` | drop the drag in progress and leave the mode |
+
+[Full guide: Arrow and Redact Modes](/guide/arrow-redact)
+
+### Edit Mode: Move and Resize {#edit-mode}
+
+Placed a marker a little off? Switch on Edit mode, then drag the marker to move it or drag a handle to resize it, with no need to remove it and draw it again.
+
+| Keys | Action |
+| --- | --- |
+| `Alt + J` | turn Edit mode on or off |
+| `Ctrl + Z` | undo the last move or resize |
+| `Esc` | leave Edit mode |
+
+[Full guide: Edit Mode: Move and Resize](/guide/edit-mode)
+
+### Marker Color Palette {#marker-palette}
+
+Change the color of your next markers with one key or one click: eight named presets, plus the custom colors you used last.
+
+| Keys | Action |
+| --- | --- |
+| `Alt + P` | next marker color preset |
+
+[Full guide: Marker Color Palette](/guide/marker-palette)
+
+### Crop, Clipboard and Capture Delay {#crop-clipboard}
+
+Capture the page with its markers the way you need it: copy the picture to the clipboard, cut out only one region, or wait a few seconds first so you can open a menu.
+
+| Keys | Action |
+| --- | --- |
+| `Ctrl + Shift + Alt + C` | copy a picture of the page with its markers to the clipboard |
+| `Alt + C` | turn Crop mode on or off (drag a box to capture it) |
+| `Ctrl + Shift + Alt + S` | download the picture as a PNG file |
+| `Esc` | cancel a countdown |
+
+[Full guide: Crop, Clipboard and Capture Delay](/guide/crop-clipboard)
+
+### Step-by-step Guide Export {#guide-export}
+
+Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown guide, a picture of the page and a close-up picture of every numbered step.
+
+| Keys | Action |
+| --- | --- |
+| `Ctrl + Shift + Alt + G` | download the step-by-step guide as a ZIP |
+| `Alt + N` | step numbers on or off |
+
+[Full guide: Step-by-step Guide Export](/guide/guide-export)
+
+### Follow, Keep and Auto-mark {#keep-and-auto-mark}
+
+Make markers outlast the page: let them follow their element when the layout shifts, keep a page's markers for your next visit, or save a rule that marks the same elements every time a page opens.
+
+| Keys | Action |
+| --- | --- |
+| `Alt + Z` | Element mode, where the markers that follow their element, are kept per page or become a rule are made |
+| `Alt + Y` | open the command palette to run Forget the saved markers of this page or Save as auto-mark rule (neither has a default key) |
+
+[Full guide: Follow, Keep and Auto-mark](/guide/keep-and-auto-mark)
+
+### Copy Locator {#copy-locator}
+
+Point at a marker or an element and copy one line that a test can use to find it again: a Playwright assertion, a Playwright locator, a CSS selector or an XPath.
+
+| Keys | Action |
+| --- | --- |
+| `Ctrl + Shift + Alt + L` | copy a locator for the marker or element under the pointer |
+
+[Full guide: Copy Locator](/guide/copy-locator)
+
+### Record Mode and Recordings {#record-mode}
+
+Click through a page and Smart Mark turns what you do into numbered markers and test steps. Export them as files for a test, or import a recording file and see its steps as markers on the page.
+
+| Keys | Action |
+| --- | --- |
+| `Alt + U` | turn Record mode on or off |
+| `Ctrl + Shift + Alt + R` | export the recording as a ZIP (recording.json and recording.spec.ts) |
+| `Ctrl + Shift + Alt + I` | import a recording file; its steps become numbered markers |
+| `Esc` | stop recording |
+
+[Full guide: Record Mode and Recordings](/guide/record-mode)
+
+### Visual Compare {#visual-compare}
+
+Save a picture of a marked region as a baseline. Later, compare the region with it: Smart Mark says whether it changed and shows where.
+
+| Keys | Action |
+| --- | --- |
+| `Ctrl + Shift + Alt + B` | save a baseline picture of the marker's region |
+| `Ctrl + Shift + Alt + V` | compare the region with its baseline |
+| `Esc` | remove the tint of a comparison |
+
+[Full guide: Visual Compare](/guide/visual-compare)
+
+### Command Palette {#command-palette}
+
+Forgot a key? Press one key, type a few letters of the action and press Enter. Every Smart Mark action is in one searchable list, including those that have no shortcut.
+
+| Keys | Action |
+| --- | --- |
+| `Alt + Y` | open or close the command palette |
+| `Enter` | run the chosen action |
+| `Esc` | close the palette without running |
+
+[Full guide: Command Palette](/guide/command-palette)
 
 ### Marker Colors {#colors}
 

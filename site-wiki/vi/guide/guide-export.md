@@ -1,0 +1,49 @@
+---
+title: "Xuất hướng dẫn từng bước"
+description: "Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một phím tải về file ZIP gồm hướng dẫn Markdown, ảnh cả trang và ảnh cận cảnh của từng bước đã đánh số."
+---
+
+# Xuất hướng dẫn từng bước
+
+Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một phím tải về file ZIP gồm hướng dẫn Markdown, ảnh cả trang và ảnh cận cảnh của từng bước đã đánh số.
+
+::: info
+Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
+:::
+
+_Video sẽ có sớm._
+
+## Trước khi bắt đầu
+
+- Đã cài Smart Mark.
+- Trang có marker, tốt nhất là đã đánh số và có nhãn hoặc ghi chú (xem Nhãn, ghi chú và số bước).
+
+## Từng bước
+
+1. Nhấn `Alt + N` để bật đánh số bước, rồi đánh dấu các thứ theo thứ tự bạn muốn người đọc làm theo.
+2. Tuỳ chọn: viết một nhãn (`Alt + L`) và một ghi chú (`Alt + M`) lên từng marker.
+3. Nhấn `Ctrl + Shift + Alt + G`.
+4. Smart Mark tải về `smart-mark-guide-<site>-<date>.zip` và một toast báo đã lưu hướng dẫn.
+
+## Trong file ZIP có gì
+
+- `guide.md`: tiêu đề, địa chỉ trang bỏ phần query và hash, ngày, ảnh cả trang, các bước đã đánh số theo thứ tự (mỗi bước kèm nhãn, ảnh cận cảnh và ghi chú), rồi đến các marker không đánh số nhưng có nhãn hoặc ghi chú.
+- `page.png`: trang kèm marker.
+- `step-1.png`, `step-2.png` và tiếp theo: mỗi bước một ảnh cận cảnh, gồm marker cộng 60 px xung quanh.
+- Chữ lấy từ trang và chữ bạn gõ được escape, nên không làm hỏng Markdown.
+
+## Mẹo
+
+- Khi trên trang chẳng có gì để viết (không số, không nhãn, không ghi chú), một toast báo cho bạn và không tải gì về.
+- File ZIP được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên.
+- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại. Vùng Redact luôn được che trong các ảnh.
+- Độ trễ khi chụp và chế độ Crop không áp dụng cho việc xuất hướng dẫn.
+
+## Phím tắt dùng trong bài
+
+| Phím | Tác dụng |
+| --- | --- |
+| `Ctrl + Shift + Alt + G` | tải hướng dẫn từng bước về thành file ZIP |
+| `Alt + N` | bật / tắt đánh số bước |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.

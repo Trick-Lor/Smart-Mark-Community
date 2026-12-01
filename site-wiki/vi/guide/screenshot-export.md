@@ -23,10 +23,12 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 1. Đánh dấu những gì bạn muốn chỉ ra.
 2. Nhấn `Ctrl + Shift + Alt + S`.
 3. Smart Mark dựng ảnh trang cùng các marker và tải về file `smart-mark-<site>-<date>.png`.
-4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không dựng được ảnh trang.
+4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không dựng được ảnh trang (xuất ảnh chụp thất bại).
 
 ## Mẹo
 
+- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại.
+- Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.
 - Toast và các khung số của chế độ đánh dấu theo ảnh không xuất hiện trong ảnh.
 - Lớp bạn đã ẩn vẫn ẩn trong ảnh (xem Chế độ Hide Layer).
 - Ảnh được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên.

@@ -1,0 +1,43 @@
+---
+title: "Bảng màu marker"
+description: "Đổi màu các marker kế tiếp bằng một phím hoặc một cú click: tám màu có sẵn có tên, cùng những màu tự chọn bạn dùng gần đây."
+---
+
+# Bảng màu marker
+
+Đổi màu các marker kế tiếp bằng một phím hoặc một cú click: tám màu có sẵn có tên, cùng những màu tự chọn bạn dùng gần đây.
+
+::: info
+Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
+:::
+
+_Video sẽ có sớm._
+
+## Trước khi bắt đầu
+
+- Đã cài Smart Mark.
+
+## Từng bước
+
+1. Nhấn `Alt + P`. Màu marker chuyển sang màu có sẵn kế tiếp: `Đỏ` (Red) (mặc định), `Cam` (Orange), `Vàng` (Yellow), `Xanh lá` (Green), `Xanh dương` (Blue), `Tím` (Purple), `Hồng` (Pink), `Đen` (Black), rồi quay lại màu đầu. Một toast cho biết tên màu.
+2. Một màu không có trong bảng (màu tự chọn) sẽ chuyển về `Đỏ` (Red) ở lần nhấn kế tiếp.
+3. Đặt marker. Marker, nhãn, mũi tên và huy hiệu bước mới lấy màu này; marker đang có trên trang giữ màu cũ.
+4. Thích dùng chuột? Options > `Màu & Kiểu dáng` (Colors & Style) > `Marker` có một hàng ô màu dưới bộ chọn màu, và popup có hàng giống vậy ở `Cấu hình marker` (Marker Configuration) > `Màu marker` (Marker color). Ô màu của màu hiện tại được làm nổi.
+
+## Màu gần đây
+
+- Khi bạn chốt một màu tự chọn trong bộ chọn màu ở Options, nó được thêm vào đầu một danh sách ngắn các màu gần đây (tối đa 5, không bao giờ là màu có sẵn).
+- Màu gần đây hiện sau một vạch ngăn ở cả hai hàng ô màu, nên một cú click là lấy lại được.
+
+## Mẹo
+
+- Bảng màu đặt cùng thiết lập `Màu marker` (Marker color) với bộ chọn màu, nên Options, popup và profile của bạn luôn khớp nhau.
+- Mỗi chế độ đánh dấu vẫn có thể có màu riêng: xem Màu marker.
+
+## Phím tắt dùng trong bài
+
+| Phím | Tác dụng |
+| --- | --- |
+| `Alt + P` | đổi sang màu marker có sẵn kế tiếp |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.

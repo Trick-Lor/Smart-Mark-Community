@@ -18,7 +18,7 @@ _Video coming soon._
 
 1. Press `Alt + X` to turn on Free Draw mode.
 2. Click and drag on the page to draw a rectangle, then release to place the marker.
-3. Optional, for an exact box: move the cursor to the first corner and press `Shift + X` - that point is pinned. Then click the opposite corner. After that marker the mode is back to dragging; press `Shift + X` again for the next two-click box.
+3. Optional, for an exact box: move the cursor to the first corner and press `Shift + X` - that point is pinned. Then click the opposite corner. After that marker the mode is back to dragging; press `Shift + X` again for the next two-click box. `Shift + X` works only while Free Draw is on; otherwise it goes to the page.
 4. Repeat to draw more markers.
 5. Press `Esc` to exit when you are done.
 
@@ -35,6 +35,7 @@ _Video coming soon._
 - `Ctrl + Z` undo the last marker, `Ctrl + Y` redo.
 - `Ctrl + Shift + X`, then click a marker to remove just that one. Press `Ctrl + Shift + X` again, or `Esc`, to leave remove mode.
 - `Ctrl + Shift + Alt + X` remove all Free Draw markers at once.
+- With no Free Draw marker on the page these two keys do nothing and go to the page as usual.
 
 ## Save your work
 

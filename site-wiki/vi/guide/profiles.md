@@ -38,10 +38,12 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 - `Kèm ô marker` (Include marker slots) quyết định các ô lưu marker có đi kèm profile hay không.
 - `Import` đọc file profile hoặc file preset. File trùng tên sẽ ghi đè cái đang có sau khi bạn xác nhận danh sách thay đổi.
 - Thiết lập lạ và giá trị ngoài khoảng cho phép bị bỏ qua kèm cảnh báo; phần còn lại của file vẫn được nạp.
+- Một phím tắt ghi đè trong file mà trùng với phím tắt khác, dùng `Esc` hoặc không có phím thật thì bị bỏ.
 
 ## Mẹo
 
 - Undo đảo lại thay đổi hàng loạt gần nhất (áp preset, chuyển profile, nhập file hoặc reset). Nó giữ một mức, nên nhấn lần nữa là làm lại thay đổi đó.
+- Hộp xác nhận (xoá, ghi đè, reset) mở ra với focus ở nút Cancel. `Enter` chỉ xác nhận khi nút Delete hoặc OK đang có focus, và giữ phím `Enter` thì không bao giờ xác nhận.
 - Các nút Reset đưa về giá trị của profile đang chọn, không phải mặc định gốc.
 
 ## Phím tắt dùng trong bài

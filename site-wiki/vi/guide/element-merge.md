@@ -33,6 +33,7 @@ _Video sẽ có sớm._
 - `Ctrl + Z` hoàn tác marker vừa đặt, `Ctrl + Y` làm lại.
 - `Ctrl + Shift + D`, rồi bấm vào một marker để xoá riêng nó. Nhấn `Ctrl + Shift + D` lần nữa, hoặc `Esc`, để thoát chế độ xoá.
 - `Ctrl + Shift + Alt + D` xoá mọi marker trên trang.
+- Khi trên trang không có marker nào, hai phím này không làm gì và được nhường cho trang như bình thường.
 
 ## Lưu lại
 

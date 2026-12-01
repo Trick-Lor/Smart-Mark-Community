@@ -33,6 +33,7 @@ _Video coming soon._
 - `Ctrl + Z` undo the last marker, `Ctrl + Y` redo.
 - `Ctrl + Shift + D`, then click a marker to remove just that one. Press `Ctrl + Shift + D` again, or `Esc`, to leave remove mode.
 - `Ctrl + Shift + Alt + D` remove all markers on the page.
+- With no marker on the page these two keys do nothing and go to the page as usual.
 
 ## Save your work
 

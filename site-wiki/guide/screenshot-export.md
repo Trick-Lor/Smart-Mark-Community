@@ -23,10 +23,12 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 1. Mark what you want to point out.
 2. Press `Ctrl + Shift + Alt + S`.
 3. Smart Mark renders the page together with its markers and downloads `smart-mark-<site>-<date>.png`.
-4. A toast confirms the download, or tells you when the page could not be rendered.
+4. A toast confirms the download, or tells you when the page could not be rendered (Screenshot export failed).
 
 ## Tips
 
+- A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, is refused with the Screenshot export failed toast.
+- A redaction is always covered in the picture, whatever mode is on.
 - Toasts and the numbered image-marking boxes are left out of the picture.
 - Layers you hid stay hidden in the picture (see Hide Layer Mode).
 - The image is made inside your browser. Nothing is uploaded.

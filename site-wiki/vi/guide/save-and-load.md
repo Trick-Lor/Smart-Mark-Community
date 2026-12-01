@@ -1,11 +1,11 @@
 ---
 title: "Lưu và nạp bố cục"
-description: "Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tối đa 10 ô cho mỗi trang."
+description: "Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang."
 ---
 
 # Lưu và nạp bố cục
 
-Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tối đa 10 ô cho mỗi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.
+Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.
 
 ![Lưu và nạp bố cục](/media/save-and-load.gif)
 
@@ -17,8 +17,9 @@ Lưu các marker trên một trang vào một ô có số, rồi khôi phục b�
 
 1. Nhấn `Ctrl + Shift + Alt + 0-9` để lưu các marker hiện tại vào ô 0 tới 9.
 2. Tải lại trang hoặc quay lại sau.
-3. Nhấn `Alt + 0-9` để nạp lại marker từ ô đó (thay thế các marker hiện có).
+3. Nhấn `Alt + 0-9` để nạp lại marker từ ô đó (thay thế các marker hiện có). Việc nạp là một bước hoàn tác: `Ctrl + Z` gỡ các marker vừa nạp, và `Ctrl + Z` lần thứ hai đưa lại các marker mà chúng đã thay thế.
 4. Popup tô sáng những ô đang có dữ liệu.
+5. Khi trên trang chưa có marker nào, việc lưu không làm gì: một toast báo trang chưa có marker, và ô giữ nguyên dữ liệu cũ.
 
 ## Quản lý ô lưu
 

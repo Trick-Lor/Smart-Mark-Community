@@ -1,0 +1,51 @@
+---
+title: "Chế độ Edit: di chuyển và đổi cỡ"
+description: "Đặt marker lệch một chút?"
+---
+
+# Chế độ Edit: di chuyển và đổi cỡ
+
+Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xoá rồi vẽ lại.
+
+::: info
+Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
+:::
+
+_Video sẽ có sớm._
+
+## Trước khi bắt đầu
+
+- Đã cài Smart Mark.
+- Trên trang có ít nhất một marker.
+
+## Từng bước
+
+1. Nhấn `Alt + J` để bật chế độ Edit. Một toast báo chế độ đã bật. Khi trên trang chưa có marker, phím này dành cho trang.
+2. Rê chuột lên một marker. Marker nhỏ nhất dưới con trỏ hiện khung nét đứt và các tay nắm.
+3. Kéo thân marker để di chuyển.
+4. Kéo một tay nắm để đổi cỡ. Hộp hoặc vùng Redact có 8 tay nắm; cạnh đối diện đứng yên, và một cạnh không thể ngắn hơn 12 px.
+5. Mũi tên có một tay nắm tròn ở mỗi đầu: kéo một đầu để chỉnh hướng mũi tên (dài ít nhất 8 px). Rê sát đường mũi tên để chọn nó.
+6. Nhấn `Esc` hoặc `Alt + J` để thoát chế độ.
+
+## Cần biết
+
+- Vùng tô chữ tạo bằng Mark Selected Text (một dải cho mỗi dòng) không có tay nắm; nó chỉ di chuyển được.
+- Nhãn, huy hiệu bước và ghi chú đi theo marker, và marker được vẽ lại ở cỡ mới theo đúng hình dạng và kiểu của nó.
+- Trang không nhận các lần nhấn chuột khi chế độ Edit đang bật.
+- Nếu bạn nhấn `Esc` khi đang kéo, nét kéo bị bỏ và marker quay về chỗ cũ.
+
+## Mẹo
+
+- Mỗi lần kéo xong là một bước hoàn tác: `Ctrl + Z` đưa marker về chỗ cũ.
+- Ô lưu, profile và ảnh chụp màn hình dùng vị trí và cỡ mới của marker.
+- Khi `Bám theo phần tử` (Follow the element) đang bật (xem Bám theo, giữ lại và tự đánh dấu), một lần di chuyển trong chế độ Edit được tính: marker giữ đúng chỗ bạn đặt.
+
+## Phím tắt dùng trong bài
+
+| Phím | Tác dụng |
+| --- | --- |
+| `Alt + J` | bật / tắt chế độ Edit |
+| `Ctrl + Z` | hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi |
+| `Esc` | thoát chế độ Edit |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.

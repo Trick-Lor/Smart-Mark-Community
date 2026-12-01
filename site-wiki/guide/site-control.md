@@ -26,6 +26,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 - `Ctrl + Z` and `Ctrl + Y` are taken only when there is marker history to undo or redo.
 - The clear-all shortcuts are taken only when the page has matching markers.
+- The same holds for the remove-mode keys (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`; they are still taken to leave their mode once it is on) and for `Shift + X`, which acts only while Free Draw is on. In the command palette such actions are greyed out with the reason.
 - Otherwise the page receives the key as usual and no toast appears.
 
 ## Turn Smart Mark off on a site

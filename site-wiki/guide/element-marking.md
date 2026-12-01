@@ -45,6 +45,7 @@ _Video coming soon._
 - `Ctrl + Shift + Z`, then click a marker to remove just that one. Press `Ctrl + Shift + Z` again, or `Esc`, to leave remove mode.
 - `Ctrl + Shift + Alt + Z` remove all element markers at once.
 - Merge markers count as Element markers, so these two remove them too.
+- With no Element marker on the page these two keys do nothing and go to the page as usual.
 
 ## Save your work
 

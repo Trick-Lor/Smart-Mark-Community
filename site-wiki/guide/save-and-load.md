@@ -1,11 +1,11 @@
 ---
 title: "Save and Load Layouts"
-description: "Save the markers on a page into a numbered slot, then restore them any time - up to 10 slots per page."
+description: "Save the markers on a page into a numbered slot, then restore them any time - 10 slots in total, shared by every page."
 ---
 
 # Save and Load Layouts
 
-Save the markers on a page into a numbered slot, then restore them any time - up to 10 slots per page. Great for reusable review checklists or coming back to a page later.
+Save the markers on a page into a numbered slot, then restore them any time - 10 slots in total, shared by every page. Great for reusable review checklists or coming back to a page later.
 
 ![Save and Load Layouts](/media/save-and-load.gif)
 
@@ -17,8 +17,9 @@ Save the markers on a page into a numbered slot, then restore them any time - up
 
 1. Press `Ctrl + Shift + Alt + 0-9` to save the current markers to slot 0 through 9.
 2. Reload or come back to the page later.
-3. Press `Alt + 0-9` to load the markers back from that slot (it replaces the current markers).
+3. Press `Alt + 0-9` to load the markers back from that slot (it replaces the current markers). The load is one undo step: `Ctrl + Z` removes the loaded markers, and a second `Ctrl + Z` brings back the ones they replaced.
 4. The popup highlights which slots are occupied.
+5. With no markers on the page, saving does nothing: a toast says No markers on this page, and the slot keeps what it held.
 
 ## Manage slots
 

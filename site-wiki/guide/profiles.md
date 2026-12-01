@@ -38,10 +38,12 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 - `Include marker slots` decides whether your saved slots travel with the profile.
 - `Import` reads a profile or a preset file. A file with the same name overwrites the existing one after you confirm the change list.
 - Unknown settings and out-of-range values are skipped with a warning; the rest of the file still loads.
+- A shortcut override in the file that clashes with another shortcut, uses `Esc` or has no real key is dropped.
 
 ## Tips
 
 - Undo reverses the last bulk change (apply, switch, import, or reset). It keeps one level, so pressing it again redoes the change.
+- A confirm box (delete, overwrite, reset) opens with the focus on Cancel. `Enter` confirms only when the Delete or OK button has the focus, and a held `Enter` never does.
 - The Reset buttons return to the selected profile's values, not to factory defaults.
 
 ## Shortcuts used here

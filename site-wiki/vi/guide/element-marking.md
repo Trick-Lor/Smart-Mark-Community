@@ -45,6 +45,7 @@ _Video sẽ có sớm._
 - `Ctrl + Shift + Z`, rồi bấm vào một marker để xoá riêng nó. Nhấn `Ctrl + Shift + Z` lần nữa, hoặc `Esc`, để thoát chế độ xoá.
 - `Ctrl + Shift + Alt + Z` xoá mọi marker Element cùng lúc.
 - Marker tạo bằng chế độ Merge cũng tính là marker Element, nên hai phím này xoá cả chúng.
+- Khi trên trang không có marker Element nào, hai phím này không làm gì và được nhường cho trang như bình thường.
 
 ## Lưu lại
 

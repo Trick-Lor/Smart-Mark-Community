@@ -1,0 +1,50 @@
+---
+title: "Bảng lệnh"
+description: "Quên phím tắt?"
+---
+
+# Bảng lệnh
+
+Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nhấn Enter. Mọi lệnh của Smart Mark nằm trong một danh sách tìm kiếm được, kể cả những lệnh không có phím tắt.
+
+::: info
+Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
+:::
+
+_Video sẽ có sớm._
+
+## Trước khi bắt đầu
+
+- Đã cài Smart Mark.
+- Mở một trang web bình thường.
+
+## Từng bước
+
+1. Nhấn `Alt + Y`. Một ô tìm kiếm mở ra gần đầu trang.
+2. Gõ một phần tên hoặc nhóm của lệnh, hoặc một tổ hợp phím như `alt+z`. Tên lệnh hiện theo ngôn ngữ Smart Mark của bạn.
+3. Di chuyển bằng phím mũi tên và nhấn `Enter` để chạy lệnh, hoặc click vào một hàng. Hộp tự đóng.
+4. `Esc`, click ra ngoài hộp, hoặc `Alt + Y` lần nữa sẽ đóng hộp mà không chạy gì. Khi không có gì khớp, hộp báo không có lệnh nào khớp.
+
+## Danh sách hiện gì
+
+- Mọi lệnh dùng được trên trang, kèm nhóm và phím hiện tại của nó. Lệnh không có phím cũng nằm trong danh sách; đây là cách dễ nhất để chạy Lưu thành quy tắc tự đánh dấu, Quên marker đã lưu và Bỏ các bước đã ghi.
+- Lệnh chưa chạy được lúc này bị làm xám kèm lý do (chưa có gì để hoàn tác, trang chưa có marker, chưa ghi bước nào, và tương tự). Phím mũi tên bỏ qua nó.
+- 20 hàng của ô lưu chỉ hiện khi chữ bạn gõ khớp với chúng.
+- Không có trong danh sách: phím mở popup (của Chrome), `Esc`, chính bảng lệnh, và những lệnh cần vị trí con trỏ để nhắm, như đánh dấu phần tử đang rê chuột.
+
+## Cần biết
+
+- Khi hộp đang mở, nó nhận mọi phím và click: trang không thấy phím nào bạn gõ, và click vào một hàng, hay cú click thứ hai của một lần double click lên hàng đó, không bao giờ đánh dấu hay ẩn thứ nằm bên dưới. Chế độ hiện tại vẫn bật.
+- Một lệnh chạy từ bảng lệnh đi qua cùng các bước kiểm tra như phím của nó. Site bạn đã tắt vẫn tắt, nhưng phím tắt bạn đã tắt trong Options vẫn chạy được từ bảng lệnh.
+- Nhãn, ghi chú, chép locator và ảnh chuẩn dùng vị trí con trỏ từ trước khi hộp mở.
+- Bảng lệnh theo giao diện sáng hoặc tối của hệ điều hành và không lưu gì.
+
+## Phím tắt dùng trong bài
+
+| Phím | Tác dụng |
+| --- | --- |
+| `Alt + Y` | mở hoặc đóng bảng lệnh |
+| `Enter` | chạy lệnh đang chọn |
+| `Esc` | đóng bảng lệnh mà không chạy |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.

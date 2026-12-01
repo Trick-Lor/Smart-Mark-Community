@@ -44,6 +44,7 @@ _Video coming soon._
 - Markers made here are normal markers: undo, redo, save slots, and clear all work on them.
 - Layers you hid stay hidden in the scan, so hide a banner first if it covers what you want (see Hide Layer Mode).
 - The analysis runs inside your browser. The page image is never uploaded.
+- Leave Image mode for more than 60 seconds and the next `Alt + I` loads OpenCV again, so the first scan after a pause is slower.
 
 ## Shortcuts used here
 

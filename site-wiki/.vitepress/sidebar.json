@@ -49,6 +49,50 @@
           "link": "/guide/mark-text"
         },
         {
+          "text": "Labels, Notes and Steps",
+          "link": "/guide/labels-notes-steps"
+        },
+        {
+          "text": "Arrow and Redact Modes",
+          "link": "/guide/arrow-redact"
+        },
+        {
+          "text": "Edit Mode: Move and Resize",
+          "link": "/guide/edit-mode"
+        },
+        {
+          "text": "Marker Color Palette",
+          "link": "/guide/marker-palette"
+        },
+        {
+          "text": "Crop, Clipboard and Capture Delay",
+          "link": "/guide/crop-clipboard"
+        },
+        {
+          "text": "Step-by-step Guide Export",
+          "link": "/guide/guide-export"
+        },
+        {
+          "text": "Follow, Keep and Auto-mark",
+          "link": "/guide/keep-and-auto-mark"
+        },
+        {
+          "text": "Copy Locator",
+          "link": "/guide/copy-locator"
+        },
+        {
+          "text": "Record Mode and Recordings",
+          "link": "/guide/record-mode"
+        },
+        {
+          "text": "Visual Compare",
+          "link": "/guide/visual-compare"
+        },
+        {
+          "text": "Command Palette",
+          "link": "/guide/command-palette"
+        },
+        {
           "text": "Marker Colors",
           "link": "/guide/colors"
         },
@@ -147,6 +191,50 @@
         {
           "text": "Đánh dấu chữ đã bôi đen",
           "link": "/vi/guide/mark-text"
+        },
+        {
+          "text": "Nhãn, ghi chú và số bước",
+          "link": "/vi/guide/labels-notes-steps"
+        },
+        {
+          "text": "Chế độ Arrow và Redact",
+          "link": "/vi/guide/arrow-redact"
+        },
+        {
+          "text": "Chế độ Edit: di chuyển và đổi cỡ",
+          "link": "/vi/guide/edit-mode"
+        },
+        {
+          "text": "Bảng màu marker",
+          "link": "/vi/guide/marker-palette"
+        },
+        {
+          "text": "Crop, clipboard và độ trễ khi chụp",
+          "link": "/vi/guide/crop-clipboard"
+        },
+        {
+          "text": "Xuất hướng dẫn từng bước",
+          "link": "/vi/guide/guide-export"
+        },
+        {
+          "text": "Bám theo, giữ lại và tự đánh dấu",
+          "link": "/vi/guide/keep-and-auto-mark"
+        },
+        {
+          "text": "Chép locator",
+          "link": "/vi/guide/copy-locator"
+        },
+        {
+          "text": "Chế độ Record và file ghi lại",
+          "link": "/vi/guide/record-mode"
+        },
+        {
+          "text": "So sánh trực quan",
+          "link": "/vi/guide/visual-compare"
+        },
+        {
+          "text": "Bảng lệnh",
+          "link": "/vi/guide/command-palette"
         },
         {
           "text": "Màu marker",

@@ -36,6 +36,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 - Một lần tô là một marker dù dài bao nhiêu dòng: một lần `Ctrl + Z` là mất cả đoạn, và ô lưu lưu nguyên đoạn.
 - Kiểu khung bao dùng hình dạng, cách ôm, lề và `Marker` hiện tại. Kiểu tô dùng `Tô chữ` (Text highlight) (Options > `Màu & Kiểu dáng` (Colors & Style)), mặc định vàng.
 - Chữ trong ô nhập hay vùng văn bản không đánh dấu được; hãy bôi đen chữ trên chính trang.
+- Vùng bôi đen dài hơn khoảng 2 000 dòng thì không được đánh dấu; một toast báo vùng quá chi tiết để giữ, hãy đánh dấu phần nhỏ hơn.
 
 ## Phím tắt dùng trong bài
 

@@ -17,6 +17,36 @@ const navFor = (prefix, labels) => [
   { text: labels.about, link: `${prefix}${meta.aboutPath}` }
 ];
 
+const VI_PREFIX = "vi/";
+const DEFAULT_LOCALE = "x-default";
+
+// Public path of a source file: cleanUrls, index.md is its folder.
+const urlPathOf = (relativePath) => {
+  const withoutExt = relativePath.replace(/\.md$/, "");
+  if (withoutExt === "index") return "/";
+  return `/${withoutExt.replace(/(^|\/)index$/, "$1")}`;
+};
+
+// Per-page head: canonical, en / vi alternates and the og tags that must match the page.
+const pageHead = ({ pageData, title, description }) => {
+  if (pageData.isNotFound || pageData.relativePath === "404.md") return [];
+  const isVi = pageData.relativePath.startsWith(VI_PREFIX);
+  const enRelative = isVi ? pageData.relativePath.slice(VI_PREFIX.length) : pageData.relativePath;
+  const enUrl = `${meta.url}${urlPathOf(enRelative)}`;
+  const viUrl = `${meta.url}${urlPathOf(`${VI_PREFIX}${enRelative}`)}`;
+  const pageUrl = isVi ? viUrl : enUrl;
+  return [
+    ["link", { rel: "canonical", href: pageUrl }],
+    ["link", { rel: "alternate", hreflang: "en", href: enUrl }],
+    ["link", { rel: "alternate", hreflang: "vi", href: viUrl }],
+    ["link", { rel: "alternate", hreflang: DEFAULT_LOCALE, href: enUrl }],
+    ["meta", { property: "og:locale", content: isVi ? "vi_VN" : "en_US" }],
+    ["meta", { property: "og:title", content: title }],
+    ["meta", { property: "og:description", content: description }],
+    ["meta", { property: "og:url", content: pageUrl }]
+  ];
+};
+
 export default defineConfig({
   title: meta.name,
   description: meta.description.en,
@@ -29,14 +59,12 @@ export default defineConfig({
   // CLAUDE.md on copy.
   srcExclude: ["CLAUDE.md", "README.md"],
   sitemap: { hostname: meta.url },
+  transformHead: pageHead,
   head: [
     ["script", {}, THEME_BOOT],
     ["link", { rel: "icon", type: "image/png", href: "/icon-128.png" }],
     ["meta", { property: "og:type", content: "website" }],
     ["meta", { property: "og:site_name", content: meta.name }],
-    ["meta", { property: "og:title", content: meta.title.en }],
-    ["meta", { property: "og:description", content: meta.description.en }],
-    ["meta", { property: "og:url", content: meta.url }],
     ["meta", { property: "og:image", content: meta.ogImage }],
     ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ["script", { type: "application/ld+json" }, JSON.stringify(meta.jsonLd)]
