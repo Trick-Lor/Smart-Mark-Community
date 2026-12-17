@@ -2,7 +2,7 @@
  * @file ./site/i18n/vi.mjs
  * @description Vietnamese copy for the docs site, keyed by feature id. Read by .agents/scripts/gen-feature-guides.mjs and gen-landing.mjs; a missing field falls back to English and is printed as a gap, a toneless string aborts the run (lib/toneless-check.mjs). Full diacritics only. Product words stay in English like the extension's own vi locale: Smart Mark, marker, Element / Free Draw / Merge, Image, Options, Oval, Inscribe / Median / Circumscribe, toast; Rectangle is "Chu nhat" and Diamond is "Thoi" there too.
  * @scope project
- * @updated-at 2026-12-01
+ * @updated-at 2026-12-17
  */
 
 "use strict";
@@ -835,7 +835,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Ảnh chuẩn chỉ có giá trị trên cùng một máy, cùng phông chữ, cùng mức zoom và cùng cỡ cửa sổ. So sánh trên máy khác hoặc ở mức zoom khác, bạn sẽ thấy những khác biệt không phải thay đổi thật; Smart Mark báo khi mức zoom khác với lúc lưu ảnh chuẩn hoặc kích thước đã đổi.",
                     "- Phép so sánh là từng điểm ảnh một: một kênh màu lệch quá 16 trên 255 thì tính là đổi. Bất cứ gì làm điểm ảnh dịch đi đều bị tính, kể cả cách dựng phông chữ khác.",
-                    "- Ảnh là ảnh Chrome chụp tab đang hiện. Hãy để tab đó ở phía trước. Marker của chính Smart Mark được ẩn khi chụp; vùng Redact vẫn còn, và vùng nằm dưới Redact làm mờ được lưu với độ mờ mạnh giống ảnh chụp màn hình xuất ra. Ảnh chuẩn của vùng có Redact làm mờ bên trong, lưu trên màn hình có tỉ lệ hiển thị trên 100%, có thể báo thay đổi một lần; hãy lưu lại ảnh chuẩn. Tính năng chạy trên trang http:// và https://, không chạy trong các khung (frame)."
+                    "- Ảnh là ảnh Chrome chụp tab đang hiện. Hãy để tab đó ở phía trước. Marker của chính Smart Mark được ẩn khi chụp; vùng Redact vẫn còn, và vùng nằm dưới Redact làm mờ được lưu với độ mờ mạnh giống ảnh chụp màn hình xuất ra. Tính năng chạy trên trang http:// và https://, không chạy trong các khung (frame)."
                 ]
             },
             {
@@ -1229,7 +1229,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- `Ctrl + Z` và `Ctrl + Y` chỉ bị giữ lại khi có lịch sử marker để hoàn tác hoặc làm lại.",
                     "- Các phím xoá tất cả chỉ bị giữ lại khi trang có marker tương ứng.",
-                    "- Các phím vào chế độ xoá (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xoá đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh như vậy bị làm xám kèm lý do.",
+                    "- Các phím vào chế độ xoá (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xoá đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh vào chế độ xoá bị làm xám kèm lý do; `Shift + X` không có trong bảng lệnh.",
                     "- Ngoài ra trang nhận phím như bình thường và không có toast nào hiện lên."
                 ]
             },

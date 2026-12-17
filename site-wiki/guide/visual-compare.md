@@ -35,7 +35,7 @@ _Video coming soon._
 
 - A baseline is valid only on the same machine, with the same fonts, the same zoom level and the same window size. Compare on another computer or at another zoom and you will see differences that are not changes; Smart Mark tells you when the zoom is not the one of the baseline or the size changed.
 - The comparison is plain per pixel: a color channel that differs by more than 16 of 255 counts as changed. Anything that shifts pixels counts, including a different font rendering.
-- The picture is Chrome's picture of the visible tab. Keep that tab in front. Smart Mark's own markers are hidden for it; redactions stay, and a region under a blur redaction is stored with the same strong blur as the screenshot export. A baseline of a region with a blur redaction inside, saved on a screen with display scaling above 100%, can show Changed once; save it again. It works on http:// and https:// pages, not in frames.
+- The picture is Chrome's picture of the visible tab. Keep that tab in front. Smart Mark's own markers are hidden for it; redactions stay, and a region under a blur redaction is stored with the same strong blur as the screenshot export. It works on http:// and https:// pages, not in frames.
 
 ## Where baselines are kept
 
