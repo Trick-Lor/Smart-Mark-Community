@@ -40,7 +40,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 ## Tips
 
 - The element stays in the page and keeps its space, so the layout and your markers do not move.
-- Hidden layers stay hidden in image marking (`Alt + I`) and in the screenshot export.
+- Hidden layers stay hidden in image marking (`Alt + S`) and in the screenshot export.
 - Clearing markers does not show hidden layers again. Reloading the page shows everything again.
 
 ## Shortcuts used here

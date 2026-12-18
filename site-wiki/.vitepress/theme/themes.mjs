@@ -1,15 +1,15 @@
 // The extension's six UI themes (src/styles/theme.css), shared by the picker and the boot
-// script in config.mjs. Hand Drawn is the site default (todo 18.7).
+// script in config.mjs. Sketch (id hand-drawn) is the site default (todo 18.7).
 export const STORAGE_KEY = "sm-site-theme";
 export const DEFAULT_THEME = "hand-drawn";
 
 export const THEMES = [
-  { id: "hand-drawn", name: "Hand Drawn", dark: false },
-  { id: "hand-drawn-dark", name: "Hand Drawn Dark", dark: true },
-  { id: "ai-vibe", name: "AI Vibe", dark: false },
-  { id: "ai-vibe-dark", name: "AI Vibe Dark", dark: true },
+  { id: "hand-drawn", name: "Sketch", dark: false },
+  { id: "hand-drawn-dark", name: "Sketch Dark", dark: true },
+  { id: "ai-vibe", name: "Clean", dark: false },
+  { id: "ai-vibe-dark", name: "Clean Dark", dark: true },
   { id: "neon", name: "Neon", dark: true },
-  { id: "vscode", name: "VS Code", dark: true }
+  { id: "vscode", name: "Editor", dark: true }
 ];
 
 /** Inline script for <head>: apply the saved theme before first paint (no flash). */

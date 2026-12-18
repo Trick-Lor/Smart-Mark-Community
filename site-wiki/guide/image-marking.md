@@ -20,7 +20,7 @@ _Video coming soon._
 
 ## Step by step
 
-1. Press `Alt + I`. With the Screenshot capture method, a toast shows Capturing page 1/N while Smart Mark scrolls through a long page; then the page dims and a scan line sweeps the screen while it analyzes.
+1. Press `Alt + S`. With the Screenshot capture method, a toast shows Capturing page 1/N while Smart Mark scrolls through a long page; then the page dims and a scan line sweeps the screen while it analyzes.
 2. Every detected block gets a labeled violet box, and a toast tells you how many blocks were found. No blocks found or Page analysis failed means there is nothing to pick; try other detection settings.
 3. Click a block, or press its label key, to drop a marker on it. Pick as many blocks as you need; click a marked block again to remove its marker.
 4. Press `Esc` to leave the mode. The labeled boxes disappear and your markers stay.
@@ -44,13 +44,13 @@ _Video coming soon._
 - Markers made here are normal markers: undo, redo, save slots, and clear all work on them.
 - Layers you hid stay hidden in the scan, so hide a banner first if it covers what you want (see Hide Layer Mode).
 - The analysis runs inside your browser. The page image is never uploaded.
-- Leave Image mode for more than 60 seconds and the next `Alt + I` loads OpenCV again, so the first scan after a pause is slower.
+- Leave Image mode for more than 60 seconds and the next `Alt + S` loads OpenCV again, so the first scan after a pause is slower.
 
 ## Shortcuts used here
 
 | Keys | Action |
 | --- | --- |
-| `Alt + I` | scan the page and show the numbered blocks (press again to leave) |
+| `Alt + S` | scan the page and show the numbered blocks (press again to leave) |
 | `Esc` | leave the mode and remove the numbered boxes |
 
 The combos above are the defaults; every one of them can be rebound on the Options page.

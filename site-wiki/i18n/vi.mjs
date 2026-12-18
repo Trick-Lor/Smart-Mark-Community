@@ -347,7 +347,7 @@ export const FEATURES_VI = {
                 heading: "Mẹo",
                 lines: [
                     "- Phần tử vẫn nằm trong trang và giữ chỗ của nó, nên bố cục và marker của bạn không dịch đi.",
-                    "- Lớp đã ẩn vẫn ẩn khi đánh dấu theo ảnh (`Alt + I`) và khi chụp ảnh trang.",
+                    "- Lớp đã ẩn vẫn ẩn khi đánh dấu theo ảnh (`Alt + S`) và khi chụp ảnh trang.",
                     "- Xoá marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại."
                 ]
             }
@@ -371,9 +371,9 @@ export const FEATURES_VI = {
             {
                 heading: "Dùng phím tắt",
                 lines: [
-                    "- Đánh dấu chữ đã bôi đen lúc đầu chưa có phím. Gán phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, ví dụ `Alt + S`.",
+                    "- Đánh dấu chữ đã bôi đen lúc đầu chưa có phím. Gán phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, ví dụ `Alt + I`.",
                     "- Phím tắt dùng kiểu mặc định: Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_TEXT}} > {{ui:UI_TEXT_STYLE_LABEL}} ({{ui:LABEL_TEXT_STYLE_BOX}} hoặc {{ui:LABEL_TEXT_STYLE_LINES}}).",
-                    "- Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+S)."
+                    "- Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+I)."
                 ]
             },
             {
@@ -1009,7 +1009,7 @@ export const FEATURES_VI = {
             {
                 heading: "Từng bước",
                 lines: [
-                    "1. Nhấn `Alt + I`. Với cách chụp Screenshot, một toast hiện Capturing page 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.",
+                    "1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Capturing page 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.",
                     "2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. No blocks found hoặc Page analysis failed nghĩa là không có gì để chọn; thử đổi thiết lập nhận diện.",
                     "3. Bấm vào một khối, hoặc bấm phím nhãn của nó, để đặt marker lên khối đó. Chọn bao nhiêu khối cũng được; bấm lại một khối đã đánh dấu để bỏ marker của nó.",
                     "4. Nhấn `Esc` để thoát chế độ. Các khung nhãn biến mất, marker của bạn vẫn còn."
@@ -1039,7 +1039,7 @@ export const FEATURES_VI = {
                     "- Marker tạo ở đây là marker bình thường: hoàn tác, làm lại, ô lưu và xoá tất cả đều dùng được.",
                     "- Lớp bạn đã ẩn vẫn ẩn khi quét, nên hãy ẩn banner trước nếu nó che chỗ bạn cần (xem Chế độ Hide Layer).",
                     "- Việc phân tích chạy ngay trong trình duyệt của bạn. Ảnh của trang không bao giờ được tải lên đâu cả.",
-                    "- Rời chế độ Image quá 60 giây thì lần `Alt + I` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn."
+                    "- Rời chế độ Image quá 60 giây thì lần `Alt + S` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn."
                 ]
             }
         ],
@@ -1071,7 +1071,7 @@ export const FEATURES_VI = {
             {
                 heading: "Mẹo",
                 lines: [
-                    "- Theme chỉ đổi giao diện các trang của riêng Smart Mark. Marker, toast và lớp phủ trên trang web không bị ảnh hưởng.",
+                    "- Theme đổi giao diện các trang của riêng Smart Mark, và bảng lệnh (`Alt + Y`) lấy màu của theme. Marker, toast và lớp phủ trên trang web không bị ảnh hưởng.",
                     "- Theme được lưu cùng các thiết lập khác, nên profile cũng nhớ nó."
                 ]
             }
@@ -1088,7 +1088,7 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Ô tìm kiếm nằm ngay dưới phần đầu trang. Ở trang Options, nhấn `/` để nhảy vào ô đó.",
                     "2. Gõ một từ như `color` hoặc `toast`. Mục không khớp sẽ ẩn đi; mục khớp tự mở kèm số kết quả và phần chữ khớp được tô sáng.",
-                    "3. Gõ một tổ hợp phím như `alt+i` (hoặc `alt i`) để tìm phím tắt đang gắn với các phím đó. Sau khi bạn đổi phím tắt, tìm kiếm sẽ thấy phím mới.",
+                    "3. Gõ một tổ hợp phím như `alt+s` (hoặc `alt s`) để tìm phím tắt đang gắn với các phím đó. Sau khi bạn đổi phím tắt, tìm kiếm sẽ thấy phím mới.",
                     "4. Nhấn `Esc` hoặc nút x để xoá. Mọi mục trở về trạng thái mở hoặc đóng như trước đó."
                 ]
             },

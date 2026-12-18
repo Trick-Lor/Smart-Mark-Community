@@ -36,7 +36,7 @@ That is the complete list. Apart from the baseline pictures you save yourself, S
 
 Smart Mark handles website content only in the features below, only when you start them, and only inside your browser. Nothing from the page is sent; only a baseline you save is stored.
 
-- Image mode (Alt+I) takes a picture of the visible page (or renders it with html2canvas, as chosen in Options) and finds the blocks in it with OpenCV.js, inside the extension. The picture is held in memory only while the mode runs; it is never saved or sent.
+- Image mode (Alt+S) takes a picture of the visible page (or renders it with html2canvas, as chosen in Options) and finds the blocks in it with OpenCV.js, inside the extension. The picture is held in memory only while the mode runs; it is never saved or sent.
 - Export screenshot (Ctrl+Shift+Alt+S) builds a picture of the page with your markers and downloads it as a PNG file to your device. It is not sent anywhere.
 - Copy screenshot (Ctrl+Shift+Alt+C) and Crop mode (Alt+C) build the same picture, of the whole page or of the box you drag, and put it on your clipboard or in a PNG file on your device, whichever you chose. It is not sent anywhere. A region you covered in Redact mode is blurred or painted over in that picture.
 - Copy locator (Ctrl+Shift+Alt+L) puts one line of text on your clipboard that names the marker or element you pointed at (for example a test id, a button name or a CSS path). It is built when you press the key, kept nowhere and sent nowhere.

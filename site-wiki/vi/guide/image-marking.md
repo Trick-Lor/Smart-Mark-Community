@@ -20,7 +20,7 @@ _Video sẽ có sớm._
 
 ## Từng bước
 
-1. Nhấn `Alt + I`. Với cách chụp Screenshot, một toast hiện Capturing page 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.
+1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Capturing page 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.
 2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. No blocks found hoặc Page analysis failed nghĩa là không có gì để chọn; thử đổi thiết lập nhận diện.
 3. Bấm vào một khối, hoặc bấm phím nhãn của nó, để đặt marker lên khối đó. Chọn bao nhiêu khối cũng được; bấm lại một khối đã đánh dấu để bỏ marker của nó.
 4. Nhấn `Esc` để thoát chế độ. Các khung nhãn biến mất, marker của bạn vẫn còn.
@@ -44,13 +44,13 @@ _Video sẽ có sớm._
 - Marker tạo ở đây là marker bình thường: hoàn tác, làm lại, ô lưu và xoá tất cả đều dùng được.
 - Lớp bạn đã ẩn vẫn ẩn khi quét, nên hãy ẩn banner trước nếu nó che chỗ bạn cần (xem Chế độ Hide Layer).
 - Việc phân tích chạy ngay trong trình duyệt của bạn. Ảnh của trang không bao giờ được tải lên đâu cả.
-- Rời chế độ Image quá 60 giây thì lần `Alt + I` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn.
+- Rời chế độ Image quá 60 giây thì lần `Alt + S` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn.
 
 ## Phím tắt dùng trong bài
 
 | Phím | Tác dụng |
 | --- | --- |
-| `Alt + I` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
+| `Alt + S` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
 | `Esc` | thoát chế độ và xoá các khung số |
 
 Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.

@@ -15,7 +15,7 @@ Marking modes:
 - Element mode (`Alt + Z`) -- hover an element, then click it or press `Shift + Z` to mark it; click it again to remove that marker.
 - Free Draw mode (`Alt + X`) -- drag to draw a marker anywhere on the page.
 - Merge mode (`Alt + Q`) -- click two elements to mark the area that spans both.
-- Image mode (`Alt + I`) -- OpenCV finds the blocks in a screenshot of the page; pick one with a single key or a click.
+- Image mode (`Alt + S`) -- OpenCV finds the blocks in a screenshot of the page; pick one with a single key or a click.
 - Hide Layer mode (`Alt + A`) -- click a banner or overlay to hide it, then mark what was under it; `Ctrl + Shift + Alt + A` shows every hidden layer again.
 - Arrow mode (`Alt + R`) -- drag to draw an arrow.
 - Redact mode (`Alt + B`) -- drag a box to blur or cover private details, on the page and in exports.

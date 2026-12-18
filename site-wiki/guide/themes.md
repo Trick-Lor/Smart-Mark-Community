@@ -20,7 +20,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 ## Step by step
 
 1. Open the Options page and expand `Appearance`.
-2. Pick a `UI Theme`: `Hand Drawn Theme` (default), `Hand Drawn Dark Theme`, `AI Vibe Theme`, `AI Vibe Dark Theme`, `Neon Theme`, or `VS Code Theme`.
+2. Pick a `UI Theme`: `Sketch` (default), `Sketch Dark`, `Clean`, `Clean Dark`, `Neon`, or `Editor`.
 3. The popup and every open Options tab switch right away - no reload.
 
 ## Language
@@ -32,7 +32,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 ## Tips
 
-- A theme only restyles Smart Mark's own pages. Markers, toasts, and overlays on web pages are not affected.
+- A theme restyles Smart Mark's own pages, and the command palette (`Alt + Y`) takes its colors. Markers, toasts, and overlays on web pages are not affected.
 - The theme is saved with your other settings, so a profile remembers it.
 
 ## Shortcuts used here

@@ -40,7 +40,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 ## Mẹo
 
 - Phần tử vẫn nằm trong trang và giữ chỗ của nó, nên bố cục và marker của bạn không dịch đi.
-- Lớp đã ẩn vẫn ẩn khi đánh dấu theo ảnh (`Alt + I`) và khi chụp ảnh trang.
+- Lớp đã ẩn vẫn ẩn khi đánh dấu theo ảnh (`Alt + S`) và khi chụp ảnh trang.
 - Xoá marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại.
 
 ## Phím tắt dùng trong bài

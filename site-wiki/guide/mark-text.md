@@ -27,9 +27,9 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 ## With a shortcut
 
-- Mark selected text has no key at first. Give it one in Options > `Keyboard Shortcuts`, for example `Alt + S`.
+- Mark selected text has no key at first. Give it one in Options > `Keyboard Shortcuts`, for example `Alt + I`.
 - The shortcut marks in the default style: Options > `Marker Configuration` > `Selected text` > `Default text style` (`Box` or `Highlight lines`).
-- Once bound, the right-click item of the default style shows the key, for example Mark text: box (Alt+S).
+- Once bound, the right-click item of the default style shows the key, for example Mark text: box (Alt+I).
 
 ## Tips
 

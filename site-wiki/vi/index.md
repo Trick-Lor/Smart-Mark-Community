@@ -86,7 +86,7 @@ Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh ch�
 
 | Phím | Tác dụng |
 | --- | --- |
-| `Alt + I` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
+| `Alt + S` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
 | `Esc` | thoát chế độ và xoá các khung số |
 
 [Hướng dẫn đầy đủ: Chế độ Image](/vi/guide/image-marking)

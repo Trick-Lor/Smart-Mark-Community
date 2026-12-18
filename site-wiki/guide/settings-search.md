@@ -21,7 +21,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 1. The search box sits under the header. On the Options page, press `/` to jump into it.
 2. Type a word such as `color` or `toast`. Sections without a match hide; matching sections open with a hit count and the matched text is highlighted.
-3. Type a key combo such as `alt+i` (or `alt i`) to find the shortcut bound to those keys. After you rebind a shortcut, search finds the new keys.
+3. Type a key combo such as `alt+s` (or `alt s`) to find the shortcut bound to those keys. After you rebind a shortcut, search finds the new keys.
 4. Press `Esc` or the x button to clear. Every section returns to the open or closed state it had before.
 
 ## In the popup

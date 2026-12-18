@@ -86,7 +86,7 @@ When a page is one big image, a video, an SVG, or a screenshot, there is no elem
 
 | Keys | Action |
 | --- | --- |
-| `Alt + I` | scan the page and show the numbered blocks (press again to leave) |
+| `Alt + S` | scan the page and show the numbered blocks (press again to leave) |
 | `Esc` | leave the mode and remove the numbered boxes |
 
 [Full guide: Image Mode](/guide/image-marking)

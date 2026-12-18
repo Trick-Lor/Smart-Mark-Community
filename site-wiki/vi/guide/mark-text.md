@@ -27,9 +27,9 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 ## Dùng phím tắt
 
-- Đánh dấu chữ đã bôi đen lúc đầu chưa có phím. Gán phím trong Options > `Phím tắt` (Keyboard Shortcuts), ví dụ `Alt + S`.
+- Đánh dấu chữ đã bôi đen lúc đầu chưa có phím. Gán phím trong Options > `Phím tắt` (Keyboard Shortcuts), ví dụ `Alt + I`.
 - Phím tắt dùng kiểu mặc định: Options > `Cấu hình marker` (Marker Configuration) > `Chữ đã bôi đen` (Selected text) > `Kiểu đánh dấu chữ mặc định` (Default text style) (`Khung bao` (Box) hoặc `Tô từng dòng` (Highlight lines)).
-- Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+S).
+- Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+I).
 
 ## Mẹo
 

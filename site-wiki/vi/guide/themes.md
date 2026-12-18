@@ -20,7 +20,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 ## Từng bước
 
 1. Mở trang Options và mở rộng mục `Giao diện` (Appearance).
-2. Chọn một `Chủ đề` (UI Theme): `Chủ đề Vẽ tay` (Hand Drawn Theme) (mặc định), `Chủ đề Vẽ tay tối` (Hand Drawn Dark Theme), `Chủ đề AI Vibe` (AI Vibe Theme), `Chủ đề AI Vibe tối` (AI Vibe Dark Theme), `Chủ đề Neon` (Neon Theme) hoặc `Chủ đề VS Code` (VS Code Theme).
+2. Chọn một `Chủ đề` (UI Theme): `Sketch` (mặc định), `Sketch Dark`, `Clean`, `Clean Dark`, `Neon` hoặc `Editor`.
 3. Popup và mọi tab Options đang mở đổi ngay lập tức - không cần tải lại.
 
 ## Ngôn ngữ
@@ -33,7 +33,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 ## Mẹo
 
-- Theme chỉ đổi giao diện các trang của riêng Smart Mark. Marker, toast và lớp phủ trên trang web không bị ảnh hưởng.
+- Theme đổi giao diện các trang của riêng Smart Mark, và bảng lệnh (`Alt + Y`) lấy màu của theme. Marker, toast và lớp phủ trên trang web không bị ảnh hưởng.
 - Theme được lưu cùng các thiết lập khác, nên profile cũng nhớ nó.
 
 ## Phím tắt dùng trong bài
