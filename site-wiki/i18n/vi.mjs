@@ -10,7 +10,7 @@
 /** Site-level strings (hero text = tagline, hero tagline = description). */
 export const SITE_VI = {
     tagline: "Đánh dấu và làm nổi bật mọi trang web bằng phím tắt.",
-    description: "Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn."
+    description: "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
 };
 
 /** Fixed page labels used by the generators. */
@@ -22,9 +22,10 @@ export const LABELS_VI = {
     beforeShot     : "Trước",
     afterShot      : "Sau",
     details        : "Từng bước và mẹo",
+    detailsOpen    : "Mở hướng dẫn đầy đủ",
     videoSoon      : "Video sẽ có sớm.",
     sinceNote      : "Có từ Smart Mark {version}. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.",
-    rebindNote     : "Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.",
+    rebindNote     : "Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).",
     coreFeatures   : "Tính năng chính",
     smallerFeatures: "Tính năng nhỏ",
     addToChrome    : "Thêm vào Chrome",
@@ -39,8 +40,8 @@ export const LABELS_VI = {
     getStarted     : "Bắt đầu nhanh",
     startSteps     : [
         "Cài Smart Mark và ghim biểu tượng của nó lên thanh công cụ.",
-        "Mở một trang web bình thường rồi bấm `Alt + Z` để bật chế độ Element.",
-        "Rê chuột lên một phần tử và bấm `Shift + Z`: marker đầu tiên đã xong. Bấm `Esc` để thoát."
+        "Mở một trang web bình thường rồi nhấn `Alt + Z` để bật chế độ Element.",
+        "Rê chuột lên một phần tử và nhấn `Shift + Z`: marker đầu tiên đã xong. Nhấn `Esc` để thoát."
     ],
     allFeatures    : "Mỗi mục bên dưới tóm tắt một tính năng; bấm liên kết ở cuối mục để xem hướng dẫn đầy đủ.",
     fullGuide      : "Hướng dẫn đầy đủ",
@@ -53,7 +54,7 @@ export const LABELS_VI = {
     linkIssues     : "Báo lỗi hoặc góp ý",
     linkPrivacy    : "Chính sách quyền riêng tư (tiếng Anh)",
     linkVideo      : "Video giới thiệu trên YouTube",
-    themeLabel     : "Giao diện"
+    themeLabel     : "Chủ đề"
 };
 
 /** One { q, a } per FAQ entry, same order as FAQ in feature-demos.config.mjs. */
@@ -61,7 +62,7 @@ export const FAQ_VI = [
     { q: "Smart Mark có miễn phí không?", a: "Có. Smart Mark hoàn toàn miễn phí, không quảng cáo, không cần tài khoản." },
     { q: "Nó có thu thập dữ liệu của tôi không?", a: "Không. Thiết lập và bố cục marker được lưu trong bộ nhớ riêng của Chrome. Nếu bạn bật đồng bộ Chrome, chính Google Chrome sao chép chúng giữa các trình duyệt bạn đã đăng nhập; Smart Mark không có server, không gửi gì cho nhà phát triển hay bên thứ ba, và extension không chứa analytics hay theo dõi nào." },
     { q: "Nó chạy trên trình duyệt nào?", a: "Google Chrome (Manifest V3). Chạy trên mọi trang web bình thường, nhưng không chạy trên các trang nội bộ chrome:// hay Web Store." },
-    { q: "Tôi có phải nhớ hết phím tắt không?", a: "Không. Popup liệt kê mọi phím tắt, một toast hiện chế độ đang bật trong lúc bạn làm việc, và bạn đổi được gần như mọi tổ hợp trong trang Options (phím mở popup đổi ở chrome://extensions/shortcuts, còn Esc thì giữ nguyên)." }
+    { q: "Tôi có phải nhớ hết phím tắt không?", a: "Không. Popup hiện phím của các chế độ chính và ô tìm kiếm của nó tìm được mọi phím tắt còn lại, bảng lệnh (`Alt + Y`) tìm lệnh theo tên, một toast hiện chế độ đang bật trong lúc bạn làm việc, và bạn đổi được gần như mọi tổ hợp trong trang Options (phím mở popup đổi ở chrome://extensions/shortcuts, còn Esc thì giữ nguyên)." }
 ];
 
 const BEFORE_COMMON = ["Cài Smart Mark và ghim biểu tượng của nó.", "Mở một trang web bình thường."];
@@ -147,7 +148,7 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Nhấn `Alt + X` để bật chế độ Free Draw.",
                     "2. Bấm và kéo trên trang để vẽ một hình chữ nhật, thả chuột để đặt marker.",
-                    "3. Tuỳ chọn, khi cần hộp thật chính xác: đưa con trỏ tới góc thứ nhất rồi nhấn `Shift + X` - điểm đó được ghim lại. Sau đó click góc đối diện. Đặt xong marker đó thì chế độ quay về kéo thả; nhấn `Shift + X` lần nữa cho hộp hai góc tiếp theo. `Shift + X` chỉ có tác dụng khi chế độ Free Draw đang bật; nếu không, phím được nhường cho trang.",
+                    "3. Khi cần khung thật chính xác (không bắt buộc): đưa con trỏ tới góc thứ nhất, nhấn `Shift + X` để ghim điểm đó, rồi bấm vào góc đối diện. Sau marker này, chế độ quay về kéo thả.",
                     "4. Lặp lại để vẽ thêm marker.",
                     "5. Nhấn `Esc` để thoát khi xong."
                 ]
@@ -159,11 +160,11 @@ export const FEATURES_VI = {
                 heading: "Mẹo",
                 lines: [
                     "- Trong lúc kéo, viền xanh dương cho thấy hộp thô tính từ điểm bắt đầu, giúp bạn đặt thật chính xác. Viền tự ẩn khi bản xem trước đã trùng đúng hộp đó (Chữ nhật, lề bằng 0).",
-                    "- Chế độ hai lần bấm tiện khi khó kéo một mạch (ví dụ qua vùng nội dung đang cuộn)."
+                    "- Bấm hai góc tiện khi khó kéo một mạch (ví dụ qua vùng nội dung đang cuộn). Mỗi khung như vậy nhấn `Shift + X` một lần; phím này chỉ có tác dụng khi Free Draw đang bật, nếu không thì được nhường cho trang."
                 ]
             }
         ],
-        shortcutDescs: ["bật / tắt chế độ Free Draw (kéo để vẽ)", "chuyển sang chế độ bấm hai góc", "bấm để xoá marker Free Draw", "xoá mọi marker Free Draw", "thoát chế độ"]
+        shortcutDescs: ["bật / tắt chế độ Free Draw (kéo để vẽ)", "ghim góc thứ nhất, rồi bấm góc đối diện", "bấm để xoá marker Free Draw", "xoá mọi marker Free Draw", "thoát chế độ"]
     },
     "element-merge": {
         title  : "Chế độ Merge",
@@ -350,7 +351,7 @@ export const FEATURES_VI = {
                 heading: "Mẹo",
                 lines: [
                     "- Phần tử vẫn nằm trong trang và giữ chỗ của nó, nên bố cục và marker của bạn không dịch đi.",
-                    "- Lớp đã ẩn vẫn ẩn khi đánh dấu theo ảnh (`Alt + S`) và khi chụp ảnh trang.",
+                    "- Lớp đã ẩn vẫn ẩn ở chế độ Image (`Alt + S`) và khi chụp ảnh trang.",
                     "- Xoá marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại."
                 ]
             }
@@ -374,7 +375,7 @@ export const FEATURES_VI = {
             {
                 heading: "Dùng phím tắt",
                 lines: [
-                    "- Đánh dấu chữ đã bôi đen lúc đầu chưa có phím. Gán phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, ví dụ `Alt + I`.",
+                    "- Lệnh Đánh dấu chữ đã bôi đen mặc định chưa có phím tắt. Gán phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, ví dụ `Alt + I`.",
                     "- Phím tắt dùng kiểu mặc định: Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_TEXT}} > {{ui:UI_TEXT_STYLE_LABEL}} ({{ui:LABEL_TEXT_STYLE_BOX}} hoặc {{ui:LABEL_TEXT_STYLE_LINES}}).",
                     "- Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+I)."
                 ]
@@ -1006,15 +1007,15 @@ export const FEATURES_VI = {
     },
     "image-marking": {
         title  : "Chế độ Image",
-        summary: "Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Đánh dấu theo ảnh quét trang, tìm các khối nhìn thấy được và cho bạn chọn bằng cú bấm hoặc bằng một phím.",
+        summary: "Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Chế độ Image quét trang, tìm các khối hình và cho bạn chọn bằng cú bấm chuột hoặc một phím.",
         before : BEFORE_COMMON,
         sections: [
             {
                 heading: "Từng bước",
                 lines: [
-                    "1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Capturing page 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.",
-                    "2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. No blocks found hoặc Page analysis failed nghĩa là không có gì để chọn; thử đổi thiết lập nhận diện.",
-                    "3. Bấm vào một khối, hoặc bấm phím nhãn của nó, để đặt marker lên khối đó. Chọn bao nhiêu khối cũng được; bấm lại một khối đã đánh dấu để bỏ marker của nó.",
+                    "1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Đang chụp trang 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.",
+                    "2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. Nếu toast báo Không thấy khối nào hoặc Phân tích trang thất bại thì không có gì để chọn; hãy thử đổi thiết lập nhận diện.",
+                    "3. Bấm chuột vào một khối, hoặc nhấn phím nhãn của nó, để đặt marker lên khối đó. Chọn bao nhiêu khối cũng được; bấm lại một khối đã đánh dấu để bỏ marker của nó.",
                     "4. Nhấn `Esc` để thoát chế độ. Các khung nhãn biến mất, marker của bạn vẫn còn."
                 ]
             },
@@ -1022,7 +1023,7 @@ export const FEATURES_VI = {
                 heading: "Chọn bằng phím",
                 lines: [
                     "- Các khối đang thấy trên màn hình được gắn nhãn theo thứ tự đọc (trên xuống, rồi trái sang phải) và gắn lại khi bạn cuộn.",
-                    "- Mặc định chín khối đầu mang nhãn `1`-`9`, các khối sau mang chữ `A`-`Z` (bỏ qua I và O). Bấm một phím là chọn ngay.",
+                    "- Mặc định chín khối đầu mang nhãn `1`-`9`, các khối sau mang chữ `A`-`Z` (bỏ qua I và O). Nhấn một phím là chọn ngay.",
                     "- Thích dùng số? Đặt {{ui:UI_DETECT_BADGE_LABELS_LABEL}} thành {{ui:LABEL_OPENCV_LABELS_NUMBERS}} trong trang Options. Khi đó, nếu có hơn 9 khối trên màn hình, gõ nhanh hai chữ số: `1` rồi `5` chọn khối 15; gõ riêng `0` chọn khối 10."
                 ]
             },
@@ -1046,7 +1047,7 @@ export const FEATURES_VI = {
                 ]
             }
         ],
-        shortcutDescs: ["quét trang và hiện các khối có số (nhấn lần nữa để thoát)", "thoát chế độ và xoá các khung số"]
+        shortcutDescs: ["quét trang và hiện các khối có nhãn (nhấn lần nữa để thoát)", "thoát chế độ và bỏ các khung nhãn"]
     },
     "themes": {
         title  : "Theme và ngôn ngữ",
@@ -1175,7 +1176,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại.",
                     "- Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.",
-                    "- Toast và các khung số của chế độ đánh dấu theo ảnh không xuất hiện trong ảnh.",
+                    "- Toast và các khung nhãn của chế độ Image không xuất hiện trong ảnh.",
                     "- Lớp bạn đã ẩn vẫn ẩn trong ảnh (xem Chế độ Hide Layer).",
                     "- Ảnh được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên."
                 ]

@@ -27,11 +27,11 @@ Save the markers on a page into a numbered slot, then restore them any time - 10
 | `Ctrl + Shift + Alt + 0-9` | save current markers to slot N |
 | `Alt + 0-9` | load markers from slot N (replaces current) |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 

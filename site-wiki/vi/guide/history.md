@@ -27,11 +27,11 @@ Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay ch�
 | `Ctrl + Z` | hoàn tác thao tác marker vừa rồi |
 | `Ctrl + Y` | làm lại thao tác vừa hoàn tác |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 

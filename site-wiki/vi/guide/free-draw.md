@@ -25,16 +25,16 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 | Phím | Làm gì |
 | --- | --- |
 | `Alt + X` | bật / tắt chế độ Free Draw (kéo để vẽ) |
-| `Shift + X` | chuyển sang chế độ bấm hai góc |
+| `Shift + X` | ghim góc thứ nhất, rồi bấm góc đối diện |
 | `Ctrl + Shift + X` | bấm để xoá marker Free Draw |
 | `Ctrl + Shift + Alt + X` | xoá mọi marker Free Draw |
 | `Esc` | thoát chế độ |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 
@@ -45,7 +45,7 @@ Các tổ hợp phím trên là mặc định; bạn có thể đổi từng ph�
 
 1. Nhấn `Alt + X` để bật chế độ Free Draw.
 2. Bấm và kéo trên trang để vẽ một hình chữ nhật, thả chuột để đặt marker.
-3. Tuỳ chọn, khi cần hộp thật chính xác: đưa con trỏ tới góc thứ nhất rồi nhấn `Shift + X` - điểm đó được ghim lại. Sau đó click góc đối diện. Đặt xong marker đó thì chế độ quay về kéo thả; nhấn `Shift + X` lần nữa cho hộp hai góc tiếp theo. `Shift + X` chỉ có tác dụng khi chế độ Free Draw đang bật; nếu không, phím được nhường cho trang.
+3. Khi cần khung thật chính xác (không bắt buộc): đưa con trỏ tới góc thứ nhất, nhấn `Shift + X` để ghim điểm đó, rồi bấm vào góc đối diện. Sau marker này, chế độ quay về kéo thả.
 4. Lặp lại để vẽ thêm marker.
 5. Nhấn `Esc` để thoát khi xong.
 
@@ -72,6 +72,6 @@ Các tổ hợp phím trên là mặc định; bạn có thể đổi từng ph�
 ### Mẹo
 
 - Trong lúc kéo, viền xanh dương cho thấy hộp thô tính từ điểm bắt đầu, giúp bạn đặt thật chính xác. Viền tự ẩn khi bản xem trước đã trùng đúng hộp đó (Chữ nhật, lề bằng 0).
-- Chế độ hai lần bấm tiện khi khó kéo một mạch (ví dụ qua vùng nội dung đang cuộn).
+- Bấm hai góc tiện khi khó kéo một mạch (ví dụ qua vùng nội dung đang cuộn). Mỗi khung như vậy nhấn `Shift + X` một lần; phím này chỉ có tác dụng khi Free Draw đang bật, nếu không thì được nhường cho trang.
 
 :::

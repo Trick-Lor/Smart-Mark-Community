@@ -29,11 +29,11 @@ Mark a precise rectangular area defined by two elements. The box spans from the 
 | `Ctrl + Shift + Alt + D` | remove all markers on the page |
 | `Esc` | exit the mode |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 

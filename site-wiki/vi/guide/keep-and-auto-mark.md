@@ -31,11 +31,11 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Alt + Z` | chế độ Element, nơi tạo các marker để bám theo phần tử, giữ theo trang hoặc thành quy tắc |
 | `Alt + Y` | mở bảng lệnh để chạy Quên marker đã lưu của trang này hoặc Lưu thành quy tắc tự đánh dấu (hai lệnh này không có phím mặc định) |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 

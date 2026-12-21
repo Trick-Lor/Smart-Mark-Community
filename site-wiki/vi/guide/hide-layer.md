@@ -33,11 +33,11 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Ctrl + Z` | hoàn tác bước vừa rồi, kể cả một lần ẩn |
 | `Esc` | rời chế độ Hide Layer |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 
@@ -66,7 +66,7 @@ Các tổ hợp phím trên là mặc định; bạn có thể đổi từng ph�
 ### Mẹo
 
 - Phần tử vẫn nằm trong trang và giữ chỗ của nó, nên bố cục và marker của bạn không dịch đi.
-- Lớp đã ẩn vẫn ẩn khi đánh dấu theo ảnh (`Alt + S`) và khi chụp ảnh trang.
+- Lớp đã ẩn vẫn ẩn ở chế độ Image (`Alt + S`) và khi chụp ảnh trang.
 - Xoá marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại.
 
 :::

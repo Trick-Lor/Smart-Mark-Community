@@ -14,7 +14,7 @@
     "vi": {
       "guide": "Hướng dẫn",
       "about": "Giới thiệu",
-      "themeLabel": "Giao diện"
+      "themeLabel": "Chủ đề"
     }
   },
   "title": {
@@ -22,8 +22,8 @@
     "vi": "Smart Mark - Đánh dấu và làm nổi bật mọi trang web bằng phím tắt."
   },
   "description": {
-    "en": "Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device.",
-    "vi": "Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn."
+    "en": "Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking.",
+    "vi": "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
   },
   "ogImage": "https://smartmark.hoducanh.com/og-image.png",
   "jsonLd": [
@@ -31,7 +31,7 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Smart Mark",
-      "description": "Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device.",
+      "description": "Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking.",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome",
       "offers": {

@@ -30,11 +30,11 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 | --- | --- |
 | `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 
@@ -52,7 +52,7 @@ The combos above are the defaults; every one of them can be rebound on the Optio
 
 - A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, is refused with the Screenshot export failed toast.
 - A redaction is always covered in the picture, whatever mode is on.
-- Toasts and the numbered image-marking boxes are left out of the picture.
+- Toasts and the labeled Image mode boxes are left out of the picture.
 - Layers you hid stay hidden in the picture (see Hide Layer Mode).
 - The image is made inside your browser. Nothing is uploaded.
 

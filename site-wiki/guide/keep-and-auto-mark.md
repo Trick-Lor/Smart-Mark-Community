@@ -31,11 +31,11 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 | `Alt + Z` | Element mode, where the markers that follow their element, are kept per page or become a rule are made |
 | `Alt + Y` | open the command palette to run Forget the saved markers of this page or Save as auto-mark rule (neither has a default key) |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 

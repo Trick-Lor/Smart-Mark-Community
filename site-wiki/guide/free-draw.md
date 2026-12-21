@@ -25,16 +25,16 @@ Draw a rectangular marker anywhere on the page, not tied to any element. Drag it
 | Keys | What it does |
 | --- | --- |
 | `Alt + X` | turn Free Draw mode on or off (drag to draw) |
-| `Shift + X` | switch to two-click corner mode |
+| `Shift + X` | pin the first corner, then click the opposite one |
 | `Ctrl + Shift + X` | click to remove Free Draw markers |
 | `Ctrl + Shift + Alt + X` | remove all Free Draw markers |
 | `Esc` | exit the mode |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 
@@ -45,7 +45,7 @@ The combos above are the defaults; every one of them can be rebound on the Optio
 
 1. Press `Alt + X` to turn on Free Draw mode.
 2. Click and drag on the page to draw a rectangle, then release to place the marker.
-3. Optional, for an exact box: move the cursor to the first corner and press `Shift + X` - that point is pinned. Then click the opposite corner. After that marker the mode is back to dragging; press `Shift + X` again for the next two-click box. `Shift + X` works only while Free Draw is on; otherwise it goes to the page.
+3. For an exact box (optional): point at the first corner, press `Shift + X` to pin it, then click the opposite corner. After that marker you are back to dragging.
 4. Repeat to draw more markers.
 5. Press `Esc` to exit when you are done.
 
@@ -72,6 +72,6 @@ The combos above are the defaults; every one of them can be rebound on the Optio
 ### Tips
 
 - While dragging, a blue outline shows the raw box from your start point, so you can place it precisely. It hides itself when the preview already covers the same box (Rectangle with no offset).
-- Two-click mode is handy when a clean drag is hard (for example across scrolling content).
+- Two-corner clicks are handy when a clean drag is hard (for example across scrolling content). Press `Shift + X` again for each such box; it works only while Free Draw is on, otherwise the key goes to the page.
 
 :::

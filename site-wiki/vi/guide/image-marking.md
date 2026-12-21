@@ -5,7 +5,7 @@ description: "Khi cả trang là một ảnh lớn, một video, một SVG hay m
 
 # Chế độ Image
 
-Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Đánh dấu theo ảnh quét trang, tìm các khối nhìn thấy được và cho bạn chọn bằng cú bấm hoặc bằng một phím.
+Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Chế độ Image quét trang, tìm các khối hình và cho bạn chọn bằng cú bấm chuột hoặc một phím.
 
 ::: info
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
@@ -28,14 +28,14 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + S` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
-| `Esc` | thoát chế độ và xoá các khung số |
+| `Alt + S` | quét trang và hiện các khối có nhãn (nhấn lần nữa để thoát) |
+| `Esc` | thoát chế độ và bỏ các khung nhãn |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 
@@ -44,15 +44,15 @@ Các tổ hợp phím trên là mặc định; bạn có thể đổi từng ph�
 
 ### Từng bước
 
-1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Capturing page 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.
-2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. No blocks found hoặc Page analysis failed nghĩa là không có gì để chọn; thử đổi thiết lập nhận diện.
-3. Bấm vào một khối, hoặc bấm phím nhãn của nó, để đặt marker lên khối đó. Chọn bao nhiêu khối cũng được; bấm lại một khối đã đánh dấu để bỏ marker của nó.
+1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Đang chụp trang 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.
+2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. Nếu toast báo Không thấy khối nào hoặc Phân tích trang thất bại thì không có gì để chọn; hãy thử đổi thiết lập nhận diện.
+3. Bấm chuột vào một khối, hoặc nhấn phím nhãn của nó, để đặt marker lên khối đó. Chọn bao nhiêu khối cũng được; bấm lại một khối đã đánh dấu để bỏ marker của nó.
 4. Nhấn `Esc` để thoát chế độ. Các khung nhãn biến mất, marker của bạn vẫn còn.
 
 ### Chọn bằng phím
 
 - Các khối đang thấy trên màn hình được gắn nhãn theo thứ tự đọc (trên xuống, rồi trái sang phải) và gắn lại khi bạn cuộn.
-- Mặc định chín khối đầu mang nhãn `1`-`9`, các khối sau mang chữ `A`-`Z` (bỏ qua I và O). Bấm một phím là chọn ngay.
+- Mặc định chín khối đầu mang nhãn `1`-`9`, các khối sau mang chữ `A`-`Z` (bỏ qua I và O). Nhấn một phím là chọn ngay.
 - Thích dùng số? Đặt `Kiểu nhãn` (Label style) thành `Số (1, 2 ... 10, 11)` (Numbers (1, 2 ... 10, 11)) trong trang Options. Khi đó, nếu có hơn 9 khối trên màn hình, gõ nhanh hai chữ số: `1` rồi `5` chọn khối 15; gõ riêng `0` chọn khối 10.
 
 ### Tinh chỉnh việc nhận diện

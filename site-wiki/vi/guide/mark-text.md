@@ -31,11 +31,11 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Ctrl + Z` | hoàn tác lần đánh dấu vừa rồi, kể cả cả một đoạn tô |
 | `Ctrl + Alt + ,` | mở trang Options để gán phím |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 
@@ -51,7 +51,7 @@ Các tổ hợp phím trên là mặc định; bạn có thể đổi từng ph�
 
 ### Dùng phím tắt
 
-- Đánh dấu chữ đã bôi đen lúc đầu chưa có phím. Gán phím trong Options > `Phím tắt` (Keyboard Shortcuts), ví dụ `Alt + I`.
+- Lệnh Đánh dấu chữ đã bôi đen mặc định chưa có phím tắt. Gán phím trong Options > `Phím tắt` (Keyboard Shortcuts), ví dụ `Alt + I`.
 - Phím tắt dùng kiểu mặc định: Options > `Cấu hình marker` (Marker Configuration) > `Chữ đã bôi đen` (Selected text) > `Kiểu đánh dấu chữ mặc định` (Default text style) (`Khung bao` (Box) hoặc `Tô từng dòng` (Highlight lines)).
 - Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+I).
 

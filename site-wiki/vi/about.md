@@ -1,15 +1,15 @@
 ---
 title: "Giới thiệu Smart Mark"
-description: "Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn."
+description: "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
 head:
   - - script
     - type: application/ld+json
-    - "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Smart Mark có miễn phí không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Có. Smart Mark hoàn toàn miễn phí, không quảng cáo, không cần tài khoản.\"}},{\"@type\":\"Question\",\"name\":\"Nó có thu thập dữ liệu của tôi không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Không. Thiết lập và bố cục marker được lưu trong bộ nhớ riêng của Chrome. Nếu bạn bật đồng bộ Chrome, chính Google Chrome sao chép chúng giữa các trình duyệt bạn đã đăng nhập; Smart Mark không có server, không gửi gì cho nhà phát triển hay bên thứ ba, và extension không chứa analytics hay theo dõi nào.\"}},{\"@type\":\"Question\",\"name\":\"Nó chạy trên trình duyệt nào?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Google Chrome (Manifest V3). Chạy trên mọi trang web bình thường, nhưng không chạy trên các trang nội bộ chrome:// hay Web Store.\"}},{\"@type\":\"Question\",\"name\":\"Tôi có phải nhớ hết phím tắt không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Không. Popup liệt kê mọi phím tắt, một toast hiện chế độ đang bật trong lúc bạn làm việc, và bạn đổi được gần như mọi tổ hợp trong trang Options (phím mở popup đổi ở chrome://extensions/shortcuts, còn Esc thì giữ nguyên).\"}}]}"
+    - "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Smart Mark có miễn phí không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Có. Smart Mark hoàn toàn miễn phí, không quảng cáo, không cần tài khoản.\"}},{\"@type\":\"Question\",\"name\":\"Nó có thu thập dữ liệu của tôi không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Không. Thiết lập và bố cục marker được lưu trong bộ nhớ riêng của Chrome. Nếu bạn bật đồng bộ Chrome, chính Google Chrome sao chép chúng giữa các trình duyệt bạn đã đăng nhập; Smart Mark không có server, không gửi gì cho nhà phát triển hay bên thứ ba, và extension không chứa analytics hay theo dõi nào.\"}},{\"@type\":\"Question\",\"name\":\"Nó chạy trên trình duyệt nào?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Google Chrome (Manifest V3). Chạy trên mọi trang web bình thường, nhưng không chạy trên các trang nội bộ chrome:// hay Web Store.\"}},{\"@type\":\"Question\",\"name\":\"Tôi có phải nhớ hết phím tắt không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Không. Popup hiện phím của các chế độ chính và ô tìm kiếm của nó tìm được mọi phím tắt còn lại, bảng lệnh (`Alt + Y`) tìm lệnh theo tên, một toast hiện chế độ đang bật trong lúc bạn làm việc, và bạn đổi được gần như mọi tổ hợp trong trang Options (phím mở popup đổi ở chrome://extensions/shortcuts, còn Esc thì giữ nguyên).\"}}]}"
 ---
 
 # Giới thiệu Smart Mark
 
-Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn.
+Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi.
 
 ## Quyền riêng tư {#privacy}
 
@@ -38,4 +38,4 @@ Google Chrome (Manifest V3). Chạy trên mọi trang web bình thường, nhưn
 
 ### Tôi có phải nhớ hết phím tắt không?
 
-Không. Popup liệt kê mọi phím tắt, một toast hiện chế độ đang bật trong lúc bạn làm việc, và bạn đổi được gần như mọi tổ hợp trong trang Options (phím mở popup đổi ở chrome://extensions/shortcuts, còn Esc thì giữ nguyên).
+Không. Popup hiện phím của các chế độ chính và ô tìm kiếm của nó tìm được mọi phím tắt còn lại, bảng lệnh (`Alt + Y`) tìm lệnh theo tên, một toast hiện chế độ đang bật trong lúc bạn làm việc, và bạn đổi được gần như mọi tổ hợp trong trang Options (phím mở popup đổi ở chrome://extensions/shortcuts, còn Esc thì giữ nguyên).

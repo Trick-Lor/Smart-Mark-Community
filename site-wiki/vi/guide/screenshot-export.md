@@ -30,11 +30,11 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | --- | --- |
 | `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 
@@ -52,7 +52,7 @@ Các tổ hợp phím trên là mặc định; bạn có thể đổi từng ph�
 
 - Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại.
 - Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.
-- Toast và các khung số của chế độ đánh dấu theo ảnh không xuất hiện trong ảnh.
+- Toast và các khung nhãn của chế độ Image không xuất hiện trong ảnh.
 - Lớp bạn đã ẩn vẫn ẩn trong ảnh (xem Chế độ Hide Layer).
 - Ảnh được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên.
 

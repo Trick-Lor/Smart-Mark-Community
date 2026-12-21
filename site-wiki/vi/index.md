@@ -1,7 +1,7 @@
 ---
 title: "Smart Mark - Đánh dấu và làm nổi bật mọi trang web bằng phím tắt."
 titleTemplate: false
-description: "Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn."
+description: "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
 outline: [2, 3]
 pageClass: sm-home
 ---
@@ -10,15 +10,15 @@ pageClass: sm-home
 
 <p class="sm-lead">Đánh dấu và làm nổi bật mọi trang web bằng phím tắt.</p>
 
-Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn.
+Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi.
 
 <div class="sm-actions"><a class="sm-button sm-button--brand" href="https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl">Thêm vào Chrome</a><a class="sm-button" href="https://github.com/Trick-Lor/smart-mark-community/issues">Góp ý</a><a class="sm-button" href="#quick-start">Bắt đầu nhanh</a></div>
 
 ## Bắt đầu nhanh {#quick-start}
 
 1. Cài Smart Mark và ghim biểu tượng của nó lên thanh công cụ.
-2. Mở một trang web bình thường rồi bấm `Alt + Z` để bật chế độ Element.
-3. Rê chuột lên một phần tử và bấm `Shift + Z`: marker đầu tiên đã xong. Bấm `Esc` để thoát.
+2. Mở một trang web bình thường rồi nhấn `Alt + Z` để bật chế độ Element.
+3. Rê chuột lên một phần tử và nhấn `Shift + Z`: marker đầu tiên đã xong. Nhấn `Esc` để thoát.
 
 <div class="sm-video">
   <iframe src="https://www.youtube-nocookie.com/embed/6NlwbRJomok" title="Video giới thiệu Smart Mark" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
@@ -52,7 +52,7 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 | Phím | Làm gì |
 | --- | --- |
 | `Alt + X` | bật / tắt chế độ Free Draw (kéo để vẽ) |
-| `Shift + X` | chuyển sang chế độ bấm hai góc |
+| `Shift + X` | ghim góc thứ nhất, rồi bấm góc đối diện |
 | `Ctrl + Shift + X` | bấm để xoá marker Free Draw |
 | `Ctrl + Shift + Alt + X` | xoá mọi marker Free Draw |
 
@@ -75,14 +75,14 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 
 ### Chế độ Image {#image-marking}
 
-Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Đánh dấu theo ảnh quét trang, tìm các khối nhìn thấy được và cho bạn chọn bằng cú bấm hoặc bằng một phím.
+Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Chế độ Image quét trang, tìm các khối hình và cho bạn chọn bằng cú bấm chuột hoặc một phím.
 
 <img class="sm-demo" src="/media/image-marking.gif" alt="Chế độ Image" loading="lazy" decoding="async">
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + S` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
-| `Esc` | thoát chế độ và xoá các khung số |
+| `Alt + S` | quét trang và hiện các khối có nhãn (nhấn lần nữa để thoát) |
+| `Esc` | thoát chế độ và bỏ các khung nhãn |
 
 [Hướng dẫn đầy đủ: Chế độ Image](/vi/guide/image-marking)
 

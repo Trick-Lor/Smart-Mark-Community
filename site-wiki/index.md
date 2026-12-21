@@ -1,7 +1,7 @@
 ---
 title: "Smart Mark - Mark and highlight any web page with keyboard shortcuts."
 titleTemplate: false
-description: "Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device."
+description: "Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking."
 outline: [2, 3]
 pageClass: sm-home
 ---
@@ -10,7 +10,7 @@ pageClass: sm-home
 
 <p class="sm-lead">Mark and highlight any web page with keyboard shortcuts.</p>
 
-Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device.
+Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking.
 
 <div class="sm-actions"><a class="sm-button sm-button--brand" href="https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl">Add to Chrome</a><a class="sm-button" href="https://github.com/Trick-Lor/smart-mark-community/issues">Feedback</a><a class="sm-button" href="#quick-start">Quick start</a></div>
 
@@ -34,7 +34,7 @@ Hover over any element on a web page - a button, image, card, or paragraph - and
 
 <img class="sm-demo" src="/media/element-marking.gif" alt="Element Mode" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + Z` | toggle Element mode |
 | `Shift + Z` | place or remove a marker on the hovered element |
@@ -49,10 +49,10 @@ Draw a rectangular marker anywhere on the page, not tied to any element. Drag it
 
 <img class="sm-demo" src="/media/free-draw.gif" alt="Free Draw Mode" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + X` | turn Free Draw mode on or off (drag to draw) |
-| `Shift + X` | switch to two-click corner mode |
+| `Shift + X` | pin the first corner, then click the opposite one |
 | `Ctrl + Shift + X` | click to remove Free Draw markers |
 | `Ctrl + Shift + Alt + X` | remove all Free Draw markers |
 
@@ -64,7 +64,7 @@ Mark a precise rectangular area defined by two elements. The box spans from the 
 
 <img class="sm-demo" src="/media/element-merge.gif" alt="Merge Mode" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + Q` | turn Merge mode on or off; press again after the first click to cancel |
 | `Ctrl + Shift + D` | click to remove any marker |
@@ -75,14 +75,14 @@ Mark a precise rectangular area defined by two elements. The box spans from the 
 
 ### Image Mode {#image-marking}
 
-When a page is one big image, a video, an SVG, or a screenshot, there is no element to hover. Image marking scans the page, finds the visual blocks, and lets you pick them by click or with one key.
+When a page is one big image, a video, an SVG, or a screenshot, there is no element to hover. Image mode scans the page, finds the blocks you can see, and lets you pick them with a click or one key.
 
 <img class="sm-demo" src="/media/image-marking.gif" alt="Image Mode" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
-| `Alt + S` | scan the page and show the numbered blocks (press again to leave) |
-| `Esc` | leave the mode and remove the numbered boxes |
+| `Alt + S` | scan the page and show the labeled blocks (press again to leave) |
+| `Esc` | leave the mode and remove the labeled boxes |
 
 [Full guide: Image Mode](/guide/image-marking)
 
@@ -94,7 +94,7 @@ Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its t
 
 <img class="sm-demo" src="/media/shape-and-fit.gif" alt="Shape and Fit" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + O` | cycle shape: `Rectangle`, `Oval`, `Diamond` |
 | `Alt + W` | cycle fit: `Inscribe`, `Median`, `Circumscribe` |
@@ -109,7 +109,7 @@ Save the markers on a page into a numbered slot, then restore them any time - 10
 
 <img class="sm-demo" src="/media/save-and-load.gif" alt="Save and Load Layouts" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + Alt + 0-9` | save current markers to slot N |
 | `Alt + 0-9` | load markers from slot N (replaces current) |
@@ -122,7 +122,7 @@ Step backward and forward through your marking actions, so a mistake is never mo
 
 <img class="sm-demo" src="/media/history.gif" alt="Undo and Redo" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Z` | undo the last marker action |
 | `Ctrl + Y` | redo the last undone action |
@@ -135,7 +135,7 @@ Remove one marker by clicking it, or clear the whole page at once - works across
 
 <img class="sm-demo" src="/media/cleanup.gif" alt="Remove Markers" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + D` | click to remove any single marker |
 | `Ctrl + Shift + Alt + D` | remove all markers on the page |
@@ -149,7 +149,7 @@ A cookie banner, a sticky header, or a popup covers what you want to mark? Hide 
 
 <img class="sm-demo" src="/media/hide-layer.gif" alt="Hide Layer Mode" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + A` | toggle Hide Layer mode, then click a layer to hide it |
 | `Ctrl + Shift + Alt + A` | show every hidden layer again (one undo step) |
@@ -164,7 +164,7 @@ Select some text, right-click it, and mark exactly that text: as one box around 
 
 <img class="sm-demo" src="/media/mark-text.gif" alt="Mark Selected Text" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Z` | undo the last mark, a whole highlight included |
 | `Ctrl + Alt + ,` | open the Options page to bind the shortcut |
@@ -177,7 +177,7 @@ Write a short label on a marker, attach a longer note to it, and number your mar
 
 <img class="sm-demo" src="/media/labels-notes-steps.gif" alt="Labels, Notes and Steps" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + L` | write a label on the marker under the pointer (or the newest marker) |
 | `Alt + M` | write a note on the marker under the pointer (or the newest marker) |
@@ -192,7 +192,7 @@ Point at something with an arrow, or hide something with a blur or a solid box. 
 
 <img class="sm-demo" src="/media/arrow-redact.gif" alt="Arrow and Redact Modes" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + R` | turn Arrow mode on or off (drag to draw) |
 | `Alt + B` | turn Redact mode on or off (drag to cover) |
@@ -207,7 +207,7 @@ Placed a marker a little off? Switch on Edit mode, then drag the marker to move 
 
 <img class="sm-demo" src="/media/edit-mode.gif" alt="Edit Mode: Move and Resize" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + J` | turn Edit mode on or off |
 | `Ctrl + Z` | undo the last move or resize |
@@ -221,7 +221,7 @@ Change the color of your next markers with one key or one click: eight named pre
 
 <img class="sm-demo" src="/media/marker-palette.gif" alt="Marker Color Palette" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + P` | next marker color preset |
 
@@ -233,7 +233,7 @@ Capture the page with its markers the way you need it: copy the picture to the c
 
 <img class="sm-demo" src="/media/crop-clipboard.gif" alt="Crop, Clipboard and Capture Delay" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + Alt + C` | copy a picture of the page with its markers to the clipboard |
 | `Alt + C` | turn Crop mode on or off (drag a box to capture it) |
@@ -248,7 +248,7 @@ Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown 
 
 <img class="sm-demo" src="/media/guide-export.gif" alt="Step-by-step Guide Export" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + Alt + G` | download the step-by-step guide as a ZIP |
 | `Alt + N` | step numbers on or off |
@@ -261,7 +261,7 @@ Make markers outlast the page: let them follow their element when the layout shi
 
 <img class="sm-demo" src="/media/keep-and-auto-mark.gif" alt="Follow, Keep and Auto-mark" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + Z` | Element mode, where the markers that follow their element, are kept per page or become a rule are made |
 | `Alt + Y` | open the command palette to run Forget the saved markers of this page or Save as auto-mark rule (neither has a default key) |
@@ -274,7 +274,7 @@ Point at a marker or an element and copy one line that a test can use to find it
 
 <img class="sm-demo" src="/media/copy-locator.gif" alt="Copy Locator" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + Alt + L` | copy a locator for the marker or element under the pointer |
 
@@ -286,7 +286,7 @@ Click through a page and Smart Mark turns what you do into numbered markers and 
 
 <img class="sm-demo" src="/media/record-mode.gif" alt="Record Mode and Recordings" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + U` | turn Record mode on or off |
 | `Ctrl + Shift + Alt + R` | export the recording as a ZIP (recording.json and recording.spec.ts) |
@@ -301,7 +301,7 @@ Save a picture of a marked region as a baseline. Later, compare the region with 
 
 <img class="sm-demo" src="/media/visual-compare.gif" alt="Visual Compare" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + Alt + B` | save a baseline picture of the marker's region |
 | `Ctrl + Shift + Alt + V` | compare the region with its baseline |
@@ -315,7 +315,7 @@ Forgot a key? Press one key, type a few letters of the action and press Enter. E
 
 <img class="sm-demo" src="/media/command-palette.gif" alt="Command Palette" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + Y` | open or close the command palette |
 | `Enter` | run the chosen action |
@@ -329,7 +329,7 @@ Set the key combos that fit your hands from the Options page - no reload needed.
 
 <img class="sm-demo" src="/media/custom-shortcuts.gif" alt="Custom Shortcuts" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + ,` | open the popup |
 | `Ctrl + Alt + ,` | open the Options page |
@@ -342,7 +342,7 @@ Download a PNG of the page with your markers drawn on it - ready to paste into a
 
 <img class="sm-demo" src="/media/screenshot-export.gif" alt="Screenshot with Markers" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
 
@@ -354,7 +354,7 @@ Smart Mark stays out of your way: shortcuts pause while you type, a key is only 
 
 <img class="sm-demo" src="/media/site-control.gif" alt="Typing and Site Access" loading="lazy" decoding="async">
 
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + ,` | open the popup (`Disable on this site` is in its footer) |
 | `Ctrl + Alt + ,` | open the Options page (`Site access` section) |

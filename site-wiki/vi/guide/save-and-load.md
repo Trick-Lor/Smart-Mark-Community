@@ -27,11 +27,11 @@ Lưu các marker trên một trang vào một ô có số, rồi khôi phục b�
 | `Ctrl + Shift + Alt + 0-9` | lưu marker hiện tại vào ô N |
 | `Alt + 0-9` | nạp marker từ ô N (thay thế hiện tại) |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 

@@ -27,11 +27,11 @@ Set the key combos that fit your hands from the Options page - no reload needed.
 | `Ctrl + ,` | open the popup |
 | `Ctrl + Alt + ,` | open the Options page |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 

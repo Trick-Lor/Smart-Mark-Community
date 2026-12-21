@@ -33,11 +33,11 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 | `Ctrl + Z` | undo the last step, a hide included |
 | `Esc` | leave Hide Layer mode |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 
@@ -66,7 +66,7 @@ The combos above are the defaults; every one of them can be rebound on the Optio
 ### Tips
 
 - The element stays in the page and keeps its space, so the layout and your markers do not move.
-- Hidden layers stay hidden in image marking (`Alt + S`) and in the screenshot export.
+- Hidden layers stay hidden in Image mode (`Alt + S`) and in the screenshot export.
 - Clearing markers does not show hidden layers again. Reloading the page shows everything again.
 
 :::

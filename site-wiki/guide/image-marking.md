@@ -5,7 +5,7 @@ description: "When a page is one big image, a video, an SVG, or a screenshot, th
 
 # Image Mode
 
-When a page is one big image, a video, an SVG, or a screenshot, there is no element to hover. Image marking scans the page, finds the visual blocks, and lets you pick them by click or with one key.
+When a page is one big image, a video, an SVG, or a screenshot, there is no element to hover. Image mode scans the page, finds the blocks you can see, and lets you pick them with a click or one key.
 
 ::: info
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
@@ -28,14 +28,14 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + S` | scan the page and show the numbered blocks (press again to leave) |
-| `Esc` | leave the mode and remove the numbered boxes |
+| `Alt + S` | scan the page and show the labeled blocks (press again to leave) |
+| `Esc` | leave the mode and remove the labeled boxes |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 

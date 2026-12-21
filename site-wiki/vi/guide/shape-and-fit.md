@@ -33,11 +33,11 @@ description: "Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ô
 | `Alt + ]` | bo góc +1 px |
 | `Alt + [` | bo góc -1 px |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 

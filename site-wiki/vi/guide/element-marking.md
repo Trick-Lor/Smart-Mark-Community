@@ -30,11 +30,11 @@ Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, th�
 | `Ctrl + Shift + Alt + Z` | xoá mọi marker Element |
 | `Esc` | thoát chế độ |
 
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
-::: details Từng bước và mẹo
+::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 

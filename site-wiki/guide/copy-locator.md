@@ -30,11 +30,11 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 | --- | --- |
 | `Ctrl + Shift + Alt + L` | copy a locator for the marker or element under the pointer |
 
-The combos above are the defaults; every one of them can be rebound on the Options page.
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 
-::: details Step by step and tips
+::: details Show the full guide
 
 ### Before you start
 

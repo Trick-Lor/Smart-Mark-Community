@@ -1,15 +1,15 @@
 ---
 title: "About Smart Mark"
-description: "Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device."
+description: "Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking."
 head:
   - - script
     - type: application/ld+json
-    - "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Smart Mark free?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Smart Mark is completely free, with no ads and no accounts.\"}},{\"@type\":\"Question\",\"name\":\"Does it collect my data?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your settings and marker layouts are saved in Chrome's own storage. If Chrome sync is on, Google Chrome copies them between your signed-in browsers; Smart Mark has no server, sends nothing to the developer or any third party, and the extension contains no analytics or tracking.\"}},{\"@type\":\"Question\",\"name\":\"Which browser does it work on?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Google Chrome (Manifest V3). It runs on any normal web page, but not on chrome:// internal pages or the Web Store.\"}},{\"@type\":\"Question\",\"name\":\"Do I have to memorize shortcuts?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The popup lists every shortcut, a toast shows the active mode as you work, and you can change almost any combo on the Options page (the popup shortcut is changed at chrome://extensions/shortcuts, and Esc stays Esc).\"}}]}"
+    - "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Is Smart Mark free?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Smart Mark is completely free, with no ads and no accounts.\"}},{\"@type\":\"Question\",\"name\":\"Does it collect my data?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Your settings and marker layouts are saved in Chrome's own storage. If Chrome sync is on, Google Chrome copies them between your signed-in browsers; Smart Mark has no server, sends nothing to the developer or any third party, and the extension contains no analytics or tracking.\"}},{\"@type\":\"Question\",\"name\":\"Which browser does it work on?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Google Chrome (Manifest V3). It runs on any normal web page, but not on chrome:// internal pages or the Web Store.\"}},{\"@type\":\"Question\",\"name\":\"Do I have to memorize shortcuts?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. The popup shows the keys of the main modes and its search finds every other shortcut, the command palette (`Alt + Y`) finds any command by name, a toast shows the active mode as you work, and you can change almost any combo on the Options page (the popup shortcut is changed at chrome://extensions/shortcuts, and Esc stays Esc).\"}}]}"
 ---
 
 # About Smart Mark
 
-Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device.
+Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking.
 
 ## Privacy {#privacy}
 
@@ -38,4 +38,4 @@ Google Chrome (Manifest V3). It runs on any normal web page, but not on chrome:/
 
 ### Do I have to memorize shortcuts?
 
-No. The popup lists every shortcut, a toast shows the active mode as you work, and you can change almost any combo on the Options page (the popup shortcut is changed at chrome://extensions/shortcuts, and Esc stays Esc).
+No. The popup shows the keys of the main modes and its search finds every other shortcut, the command palette (`Alt + Y`) finds any command by name, a toast shows the active mode as you work, and you can change almost any combo on the Options page (the popup shortcut is changed at chrome://extensions/shortcuts, and Esc stays Esc).
