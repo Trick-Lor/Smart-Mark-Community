@@ -93,48 +93,16 @@
           "link": "/guide/command-palette"
         },
         {
-          "text": "Marker Colors",
-          "link": "/guide/colors"
-        },
-        {
-          "text": "Mode Toasts",
-          "link": "/guide/notifications"
-        },
-        {
           "text": "Custom Shortcuts",
           "link": "/guide/custom-shortcuts"
-        },
-        {
-          "text": "Popup and Options",
-          "link": "/guide/settings"
-        },
-        {
-          "text": "Themes and Language",
-          "link": "/guide/themes"
-        },
-        {
-          "text": "Settings Search",
-          "link": "/guide/settings-search"
-        },
-        {
-          "text": "Profiles and Presets",
-          "link": "/guide/profiles"
         },
         {
           "text": "Screenshot with Markers",
           "link": "/guide/screenshot-export"
         },
         {
-          "text": "Marker Style",
-          "link": "/guide/marker-style"
-        },
-        {
           "text": "Typing and Site Access",
           "link": "/guide/site-control"
-        },
-        {
-          "text": "Diagnostics and Bug Reports",
-          "link": "/guide/diagnostics"
         }
       ]
     },
@@ -237,48 +205,16 @@
           "link": "/vi/guide/command-palette"
         },
         {
-          "text": "Màu marker",
-          "link": "/vi/guide/colors"
-        },
-        {
-          "text": "Toast báo chế độ",
-          "link": "/vi/guide/notifications"
-        },
-        {
           "text": "Phím tắt tuỳ chỉnh",
           "link": "/vi/guide/custom-shortcuts"
-        },
-        {
-          "text": "Popup và Options",
-          "link": "/vi/guide/settings"
-        },
-        {
-          "text": "Theme và ngôn ngữ",
-          "link": "/vi/guide/themes"
-        },
-        {
-          "text": "Tìm kiếm thiết lập",
-          "link": "/vi/guide/settings-search"
-        },
-        {
-          "text": "Profile và preset",
-          "link": "/vi/guide/profiles"
         },
         {
           "text": "Chụp màn hình kèm marker",
           "link": "/vi/guide/screenshot-export"
         },
         {
-          "text": "Kiểu marker",
-          "link": "/vi/guide/marker-style"
-        },
-        {
           "text": "Khi gõ chữ và tắt theo site",
           "link": "/vi/guide/site-control"
-        },
-        {
-          "text": "Chẩn đoán và báo lỗi",
-          "link": "/vi/guide/diagnostics"
         }
       ]
     },

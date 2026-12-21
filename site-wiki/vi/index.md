@@ -1,7 +1,7 @@
 ---
 title: "Smart Mark - Đánh dấu và làm nổi bật mọi trang web bằng phím tắt."
 titleTemplate: false
-description: "Smart Mark giúp bạn đánh dấu và làm nổi bật mọi trang web bằng phím tắt: viền phần tử, vẽ vùng tự do, gộp phần tử, đánh dấu văn bản đã chọn, nhận diện khối ảnh bằng OpenCV, ẩn lớp, thêm nhãn, ghi chú và số bước, vẽ mũi tên và che thông tin, di chuyển và đổi cỡ marker, cắt hoặc chép ảnh chụp, xuất hướng dẫn từng bước, chép locator và ghi lại các bước cho bài test, so sánh một vùng với ảnh chuẩn, lưu bố cục vào 10 ô và xuất ảnh chụp màn hình. Có 12 ngôn ngữ và sáu giao diện; không thu thập dữ liệu, mọi thứ nằm trên máy bạn."
+description: "Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn."
 outline: [2, 3]
 pageClass: sm-home
 ---
@@ -10,7 +10,7 @@ pageClass: sm-home
 
 <p class="sm-lead">Đánh dấu và làm nổi bật mọi trang web bằng phím tắt.</p>
 
-Smart Mark giúp bạn đánh dấu và làm nổi bật mọi trang web bằng phím tắt: viền phần tử, vẽ vùng tự do, gộp phần tử, đánh dấu văn bản đã chọn, nhận diện khối ảnh bằng OpenCV, ẩn lớp, thêm nhãn, ghi chú và số bước, vẽ mũi tên và che thông tin, di chuyển và đổi cỡ marker, cắt hoặc chép ảnh chụp, xuất hướng dẫn từng bước, chép locator và ghi lại các bước cho bài test, so sánh một vùng với ảnh chuẩn, lưu bố cục vào 10 ô và xuất ảnh chụp màn hình. Có 12 ngôn ngữ và sáu giao diện; không thu thập dữ liệu, mọi thứ nằm trên máy bạn.
+Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn.
 
 <div class="sm-actions"><a class="sm-button sm-button--brand" href="https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl">Thêm vào Chrome</a><a class="sm-button" href="https://github.com/Trick-Lor/smart-mark-community/issues">Góp ý</a><a class="sm-button" href="#quick-start">Bắt đầu nhanh</a></div>
 
@@ -291,30 +291,6 @@ Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nh
 
 [Hướng dẫn đầy đủ: Bảng lệnh](/vi/guide/command-palette)
 
-### Màu marker {#colors}
-
-Cho mỗi chế độ đánh dấu một màu riêng, để marker Element, marker Free Draw và marker Merge dễ phân biệt chỉ bằng một cái nhìn.
-
-<img class="sm-demo" src="/media/colors.gif" alt="Màu marker" loading="lazy" decoding="async">
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + Alt + ,` | mở trang Options, nơi có phần màu |
-
-[Hướng dẫn đầy đủ: Màu marker](/vi/guide/colors)
-
-### Toast báo chế độ {#notifications}
-
-Một thẻ nhỏ nổi trên trang xác nhận mỗi lần đổi chế độ và mỗi lần nhấn phím tắt, nên bạn luôn biết cái gì đang bật. Có thể tắt nó hoặc ẩn tổ hợp phím.
-
-<img class="sm-demo" src="/media/notifications.gif" alt="Toast báo chế độ" loading="lazy" decoding="async">
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Alt + T` | bật / tắt toast phím tắt |
-
-[Hướng dẫn đầy đủ: Toast báo chế độ](/vi/guide/notifications)
-
 ### Phím tắt tuỳ chỉnh {#custom-shortcuts}
 
 Đặt tổ hợp phím hợp tay bạn ngay trong trang Options - không cần tải lại. Gần như mọi phím tắt đều đổi được, và phím nào cũng tắt riêng được.
@@ -328,56 +304,6 @@ Một thẻ nhỏ nổi trên trang xác nhận mỗi lần đổi chế độ v
 
 [Hướng dẫn đầy đủ: Phím tắt tuỳ chỉnh](/vi/guide/custom-shortcuts)
 
-### Popup và Options {#settings}
-
-Mở popup gọn để chỉnh nhanh marker, hoặc trang Options đầy đủ cho mọi thứ - màu, hình dạng, ô lưu, thông báo và phím tắt - tất cả không rời bàn phím.
-
-<img class="sm-demo" src="/media/settings.gif" alt="Popup và Options" loading="lazy" decoding="async">
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + ,` | mở popup |
-| `Ctrl + Alt + ,` | mở trang Options |
-
-[Hướng dẫn đầy đủ: Popup và Options](/vi/guide/settings)
-
-### Theme và ngôn ngữ {#themes}
-
-Đổi diện mạo của popup và trang Options, và ngôn ngữ Smart Mark hiển thị. Có sẵn sáu theme, cả sáng lẫn tối, và 12 ngôn ngữ. Marker trên trang web thì giống nhau ở mọi theme.
-
-<img class="sm-demo" src="/media/themes.gif" alt="Theme và ngôn ngữ" loading="lazy" decoding="async">
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + Alt + ,` | mở trang Options, nơi có ô chọn theme |
-
-[Hướng dẫn đầy đủ: Theme và ngôn ngữ](/vi/guide/themes)
-
-### Tìm kiếm thiết lập {#settings-search}
-
-Tìm bất kỳ thiết lập, mục hay phím tắt nào bằng cách gõ một từ hoặc một tổ hợp phím. Dùng được ở cả popup lẫn trang Options, và nó chỉ lọc rồi nhảy tới - không bao giờ tự chạy một hành động.
-
-<img class="sm-demo" src="/media/settings-search.gif" alt="Tìm kiếm thiết lập" loading="lazy" decoding="async">
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + ,` | mở popup |
-| `Ctrl + Alt + ,` | mở trang Options |
-
-[Hướng dẫn đầy đủ: Tìm kiếm thiết lập](/vi/guide/settings-search)
-
-### Profile và preset {#profiles}
-
-Lưu toàn bộ thiết lập của bạn - mọi tuỳ chọn, các ô lưu marker và các preset - thành một profile có tên. Chuyển qua lại giữa các profile, áp một preset như Highlighter, mang thiết lập sang máy khác bằng một file, và hoàn tác thay đổi bạn không ưng.
-
-<img class="sm-demo" src="/media/profiles.gif" alt="Profile và preset" loading="lazy" decoding="async">
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + Alt + ,` | mở trang Options, nơi có mục `Profile` (Profiles) |
-
-[Hướng dẫn đầy đủ: Profile và preset](/vi/guide/profiles)
-
 ### Chụp màn hình kèm marker {#screenshot-export}
 
 Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - sẵn sàng để dán vào báo cáo lỗi, tài liệu hay khung chat.
@@ -389,18 +315,6 @@ Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - 
 | `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
 
 [Hướng dẫn đầy đủ: Chụp màn hình kèm marker](/vi/guide/screenshot-export)
-
-### Kiểu marker {#marker-style}
-
-Quyết định marker trông ra sao và hoạt động thế nào: độ dày nét, nét liền, nét đứt hay nét chấm, độ đậm của nền, lớp phủ tối đến mức nào, toast hiện bao lâu và hoàn tác nhớ bao nhiêu bước. Mọi thay đổi áp dụng ngay.
-
-<img class="sm-demo" src="/media/marker-style.gif" alt="Kiểu marker" loading="lazy" decoding="async">
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + Alt + ,` | mở trang Options, nơi có các dòng chỉnh kiểu |
-
-[Hướng dẫn đầy đủ: Kiểu marker](/vi/guide/marker-style)
 
 ### Khi gõ chữ và tắt theo site {#site-control}
 
@@ -414,18 +328,6 @@ Smart Mark không cản đường bạn: phím tắt tạm nghỉ khi bạn đan
 | `Ctrl + Alt + ,` | mở trang Options (mục `Quyền theo trang` (Site access)) |
 
 [Hướng dẫn đầy đủ: Khi gõ chữ và tắt theo site](/vi/guide/site-control)
-
-### Chẩn đoán và báo lỗi {#diagnostics}
-
-Smart Mark không ghi gì cho tới khi bạn cho phép. Khi có trục trặc, bật Chẩn đoán, làm lại lỗi một lần, rồi chép một báo cáo ngắn để dán vào phần báo lỗi - báo cáo không rời khỏi máy bạn.
-
-<img class="sm-demo" src="/media/diagnostics.gif" alt="Chẩn đoán và báo lỗi" loading="lazy" decoding="async">
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + Alt + ,` | mở trang Options, nơi có mục `Chẩn đoán` (Diagnostics) |
-
-[Hướng dẫn đầy đủ: Chẩn đoán và báo lỗi](/vi/guide/diagnostics)
 
 ## Tìm hiểu thêm {#more}
 

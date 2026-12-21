@@ -10,7 +10,7 @@
 /** Site-level strings (hero text = tagline, hero tagline = description). */
 export const SITE_VI = {
     tagline: "Đánh dấu và làm nổi bật mọi trang web bằng phím tắt.",
-    description: "Smart Mark giúp bạn đánh dấu và làm nổi bật mọi trang web bằng phím tắt: viền phần tử, vẽ vùng tự do, gộp phần tử, đánh dấu văn bản đã chọn, nhận diện khối ảnh bằng OpenCV, ẩn lớp, thêm nhãn, ghi chú và số bước, vẽ mũi tên và che thông tin, di chuyển và đổi cỡ marker, cắt hoặc chép ảnh chụp, xuất hướng dẫn từng bước, chép locator và ghi lại các bước cho bài test, so sánh một vùng với ảnh chuẩn, lưu bố cục vào 10 ô và xuất ảnh chụp màn hình. Có 12 ngôn ngữ và sáu giao diện; không thu thập dữ liệu, mọi thứ nằm trên máy bạn."
+    description: "Đánh dấu mọi trang web bằng phím tắt: viền phần tử, vẽ khung, tìm khối trong ảnh, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước. Mọi thứ nằm trên máy bạn."
 };
 
 /** Fixed page labels used by the generators. */

@@ -1,6 +1,6 @@
 ---
 title: "About Smart Mark"
-description: "Smart Mark lets you mark and highlight any web page with keyboard shortcuts: outline elements, draw areas, merge elements, mark selected text, detect image blocks with OpenCV, hide layers, add labels, notes and numbered steps, draw arrows and redactions, move and resize markers, crop or copy a screenshot, export a step-by-step guide, copy locators and record steps for tests, compare a region with a baseline, save layouts to 10 slots and export a screenshot. 12 languages, six themes, no data collected; everything stays on your device."
+description: "Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device."
 head:
   - - script
     - type: application/ld+json
@@ -9,7 +9,7 @@ head:
 
 # About Smart Mark
 
-Smart Mark lets you mark and highlight any web page with keyboard shortcuts: outline elements, draw areas, merge elements, mark selected text, detect image blocks with OpenCV, hide layers, add labels, notes and numbered steps, draw arrows and redactions, move and resize markers, crop or copy a screenshot, export a step-by-step guide, copy locators and record steps for tests, compare a region with a baseline, save layouts to 10 slots and export a screenshot. 12 languages, six themes, no data collected; everything stays on your device.
+Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device.
 
 ## Privacy {#privacy}
 

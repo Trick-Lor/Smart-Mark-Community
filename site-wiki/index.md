@@ -1,7 +1,7 @@
 ---
 title: "Smart Mark - Mark and highlight any web page with keyboard shortcuts."
 titleTemplate: false
-description: "Smart Mark lets you mark and highlight any web page with keyboard shortcuts: outline elements, draw areas, merge elements, mark selected text, detect image blocks with OpenCV, hide layers, add labels, notes and numbered steps, draw arrows and redactions, move and resize markers, crop or copy a screenshot, export a step-by-step guide, copy locators and record steps for tests, compare a region with a baseline, save layouts to 10 slots and export a screenshot. 12 languages, six themes, no data collected; everything stays on your device."
+description: "Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device."
 outline: [2, 3]
 pageClass: sm-home
 ---
@@ -10,7 +10,7 @@ pageClass: sm-home
 
 <p class="sm-lead">Mark and highlight any web page with keyboard shortcuts.</p>
 
-Smart Mark lets you mark and highlight any web page with keyboard shortcuts: outline elements, draw areas, merge elements, mark selected text, detect image blocks with OpenCV, hide layers, add labels, notes and numbered steps, draw arrows and redactions, move and resize markers, crop or copy a screenshot, export a step-by-step guide, copy locators and record steps for tests, compare a region with a baseline, save layouts to 10 slots and export a screenshot. 12 languages, six themes, no data collected; everything stays on your device.
+Mark any web page with keyboard shortcuts: outline elements, draw boxes, find blocks in images, add labels and numbered steps, then export a screenshot or a step-by-step guide. Everything stays on your device.
 
 <div class="sm-actions"><a class="sm-button sm-button--brand" href="https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl">Add to Chrome</a><a class="sm-button" href="https://github.com/Trick-Lor/smart-mark-community/issues">Feedback</a><a class="sm-button" href="#quick-start">Quick start</a></div>
 
@@ -291,30 +291,6 @@ Forgot a key? Press one key, type a few letters of the action and press Enter. E
 
 [Full guide: Command Palette](/guide/command-palette)
 
-### Marker Colors {#colors}
-
-Give each marking mode its own color, so Element, Free Draw, and Merge markers are easy to tell apart at a glance.
-
-<img class="sm-demo" src="/media/colors.gif" alt="Marker Colors" loading="lazy" decoding="async">
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + Alt + ,` | open the Options page where colors live |
-
-[Full guide: Marker Colors](/guide/colors)
-
-### Mode Toasts {#notifications}
-
-A small floating pill confirms each mode change and shortcut press, so you always know what is active. You can turn it off or hide the key combo.
-
-<img class="sm-demo" src="/media/notifications.gif" alt="Mode Toasts" loading="lazy" decoding="async">
-
-| Keys | Action |
-| --- | --- |
-| `Alt + T` | toggle the shortcut toast on/off |
-
-[Full guide: Mode Toasts](/guide/notifications)
-
 ### Custom Shortcuts {#custom-shortcuts}
 
 Set the key combos that fit your hands from the Options page - no reload needed. Almost every shortcut can be changed, and any one can be switched off.
@@ -328,56 +304,6 @@ Set the key combos that fit your hands from the Options page - no reload needed.
 
 [Full guide: Custom Shortcuts](/guide/custom-shortcuts)
 
-### Popup and Options {#settings}
-
-Open a compact popup for quick marker settings, or the full Options page for everything - colors, shapes, slots, notifications, and shortcuts - all without leaving the keyboard.
-
-<img class="sm-demo" src="/media/settings.gif" alt="Popup and Options" loading="lazy" decoding="async">
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + ,` | open the popup |
-| `Ctrl + Alt + ,` | open the Options page |
-
-[Full guide: Popup and Options](/guide/settings)
-
-### Themes and Language {#themes}
-
-Change the look of the popup and the Options page, and the language Smart Mark speaks. Six themes ship, light and dark; 12 languages. Markers on web pages look the same in all of them.
-
-<img class="sm-demo" src="/media/themes.gif" alt="Themes and Language" loading="lazy" decoding="async">
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + Alt + ,` | open the Options page where the theme select lives |
-
-[Full guide: Themes and Language](/guide/themes)
-
-### Settings Search {#settings-search}
-
-Find any setting, section, or shortcut by typing a word or a key combo. It works in both the popup and the Options page, and it only filters and jumps - it never runs an action.
-
-<img class="sm-demo" src="/media/settings-search.gif" alt="Settings Search" loading="lazy" decoding="async">
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + ,` | open the popup |
-| `Ctrl + Alt + ,` | open the Options page |
-
-[Full guide: Settings Search](/guide/settings-search)
-
-### Profiles and Presets {#profiles}
-
-Save your whole set-up - every setting, your marker slots, and your presets - as a named profile. Switch between profiles, apply a preset such as Highlighter, move a set-up to another computer as a file, and undo a change you regret.
-
-<img class="sm-demo" src="/media/profiles.gif" alt="Profiles and Presets" loading="lazy" decoding="async">
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + Alt + ,` | open the Options page where `Profiles` lives |
-
-[Full guide: Profiles and Presets](/guide/profiles)
-
 ### Screenshot with Markers {#screenshot-export}
 
 Download a PNG of the page with your markers drawn on it - ready to paste into a bug report, a document, or a chat.
@@ -389,18 +315,6 @@ Download a PNG of the page with your markers drawn on it - ready to paste into a
 | `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
 
 [Full guide: Screenshot with Markers](/guide/screenshot-export)
-
-### Marker Style {#marker-style}
-
-Decide how markers look and behave: line width, solid, dashed or dotted lines, fill opacity, how dark the overlay gets, how long a toast stays, and how many steps undo remembers. Every change applies live.
-
-<img class="sm-demo" src="/media/marker-style.gif" alt="Marker Style" loading="lazy" decoding="async">
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + Alt + ,` | open the Options page where the style rows live |
-
-[Full guide: Marker Style](/guide/marker-style)
 
 ### Typing and Site Access {#site-control}
 
@@ -414,18 +328,6 @@ Smart Mark stays out of your way: shortcuts pause while you type, a key is only 
 | `Ctrl + Alt + ,` | open the Options page (`Site access` section) |
 
 [Full guide: Typing and Site Access](/guide/site-control)
-
-### Diagnostics and Bug Reports {#diagnostics}
-
-Smart Mark records nothing until you ask it to. When something misbehaves, switch Diagnostics on, reproduce it once, and copy a short report you can paste into a bug report - it never leaves your device.
-
-<img class="sm-demo" src="/media/diagnostics.gif" alt="Diagnostics and Bug Reports" loading="lazy" decoding="async">
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + Alt + ,` | open the Options page where `Diagnostics` lives |
-
-[Full guide: Diagnostics and Bug Reports](/guide/diagnostics)
 
 ## Learn more {#more}
 
