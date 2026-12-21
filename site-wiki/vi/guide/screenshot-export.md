@@ -11,21 +11,44 @@ Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - 
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
 :::
 
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/screenshot-export-before.jpg" alt="Chụp màn hình kèm marker - Trước" loading="lazy">
+    <figcaption>Trước</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/screenshot-export-after.jpg" alt="Chụp màn hình kèm marker - Sau" loading="lazy">
+    <figcaption>Sau</figcaption>
+  </figure>
+</div>
+
 ![Chụp màn hình kèm marker](/media/screenshot-export.gif)
 
-## Trước khi bắt đầu
+## Dùng nhanh
+
+| Phím | Làm gì |
+| --- | --- |
+| `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+
+## Từng bước và mẹo
+
+::: details Từng bước và mẹo
+
+### Trước khi bắt đầu
 
 - Đã cài Smart Mark.
 - Một trang có ít nhất một marker.
 
-## Từng bước
+### Từng bước
 
 1. Đánh dấu những gì bạn muốn chỉ ra.
 2. Nhấn `Ctrl + Shift + Alt + S`.
 3. Smart Mark dựng ảnh trang cùng các marker và tải về file `smart-mark-<site>-<date>.png`.
 4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không dựng được ảnh trang (xuất ảnh chụp thất bại).
 
-## Mẹo
+### Mẹo
 
 - Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại.
 - Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.
@@ -33,10 +56,4 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 - Lớp bạn đã ẩn vẫn ẩn trong ảnh (xem Chế độ Hide Layer).
 - Ảnh được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên.
 
-## Phím tắt dùng trong bài
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
-
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+:::

@@ -7,30 +7,47 @@ description: "Xoá một marker bằng cách bấm vào nó, hoặc dọn cả t
 
 Xoá một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.
 
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/cleanup-before.jpg" alt="Xoá marker - Trước" loading="lazy">
+    <figcaption>Trước</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/cleanup-after.jpg" alt="Xoá marker - Sau" loading="lazy">
+    <figcaption>Sau</figcaption>
+  </figure>
+</div>
+
 ![Xoá marker](/media/cleanup.gif)
 
-## Trước khi bắt đầu
+## Dùng nhanh
 
-- Có vài marker trên trang.
-
-## Từng bước
-
-1. Nhấn `Ctrl + Shift + D`, rồi bấm vào bất kỳ marker nào để xoá riêng nó.
-2. Nhấn `Ctrl + Shift + Alt + D` để xoá mọi marker trên trang cùng lúc.
-3. Nhấn `Ctrl + Shift + D` lần nữa, hoặc `Esc`, để rời chế độ xoá. Các marker bạn không bấm vẫn còn.
-
-## Mẹo
-
-- Khi trên trang không có marker nào, `Ctrl + Shift + D` và `Ctrl + Shift + Alt + D` không làm gì và được nhường cho trang như bình thường; trong bảng lệnh chúng bị làm xám.
-- Mỗi chế độ đánh dấu còn có phím xoá riêng: xem Chế độ Element và Chế độ Free Draw.
-- Xoá marker không làm hiện lại các lớp bạn đã ẩn; dùng `Ctrl + Shift + Alt + A` cho việc đó (xem Chế độ Hide Layer).
-
-## Phím tắt dùng trong bài
-
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + D` | bấm để xoá một marker bất kỳ |
 | `Ctrl + Shift + Alt + D` | xoá mọi marker trên trang |
 | `Esc` | thoát chế độ xoá |
 
 Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+
+## Từng bước và mẹo
+
+::: details Từng bước và mẹo
+
+### Trước khi bắt đầu
+
+- Có vài marker trên trang.
+
+### Từng bước
+
+1. Nhấn `Ctrl + Shift + D`, rồi bấm vào bất kỳ marker nào để xoá riêng nó.
+2. Nhấn `Ctrl + Shift + Alt + D` để xoá mọi marker trên trang cùng lúc.
+3. Nhấn `Ctrl + Shift + D` lần nữa, hoặc `Esc`, để rời chế độ xoá. Các marker bạn không bấm vẫn còn.
+
+### Mẹo
+
+- Khi trên trang không có marker nào, `Ctrl + Shift + D` và `Ctrl + Shift + Alt + D` không làm gì và được nhường cho trang như bình thường; trong bảng lệnh chúng bị làm xám.
+- Mỗi chế độ đánh dấu còn có phím xoá riêng: xem Chế độ Element và Chế độ Free Draw.
+- Xoá marker không làm hiện lại các lớp bạn đã ẩn; dùng `Ctrl + Shift + Alt + A` cho việc đó (xem Chế độ Hide Layer).
+
+:::

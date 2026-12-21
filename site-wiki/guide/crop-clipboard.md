@@ -11,49 +11,22 @@ Capture the page with its markers the way you need it: copy the picture to the c
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
 :::
 
-_Video coming soon._
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/crop-clipboard-before.jpg" alt="Crop, Clipboard and Capture Delay - Before" loading="lazy">
+    <figcaption>Before</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/crop-clipboard-after.jpg" alt="Crop, Clipboard and Capture Delay - After" loading="lazy">
+    <figcaption>After</figcaption>
+  </figure>
+</div>
 
-## Before you start
+![Crop, Clipboard and Capture Delay](/media/crop-clipboard.gif)
 
-- Smart Mark installed.
-- A page with at least one marker on it.
+## Quick use
 
-## Copy to the clipboard
-
-1. Mark what you want to point out.
-2. Press `Ctrl + Shift + Alt + C`. A toast says Rendering the page..., then Screenshot copied.
-3. Paste the picture into a chat, a document or a bug report.
-4. `Ctrl + Shift + Alt + S` downloads the same picture as a file instead (see Screenshot with Markers).
-
-## When the clipboard says no
-
-- A page or the browser can refuse the clipboard: a page that is not secure, a page policy that blocks it, a window that lost focus, or a picture that took too long to render after your key press.
-- Then Smart Mark saves the picture as a file and the toast says Could not copy here - saved as a file instead. Look in your downloads.
-
-## Crop one region
-
-1. Press `Alt + C` to turn on Crop mode. A toast says Crop: ON.
-2. Drag a box over the part you want and release. Only that region is exported, cut from the same rendering, with your markers on it.
-3. A box smaller than 8 px on a side exports nothing. After one capture the mode ends.
-4. Where it goes: Options > `Marker Configuration` > `Crop mode saves to`: `File` (default, a `...-region.png` download) or `Clipboard`.
-
-## Wait before capturing
-
-- Options > `Marker Configuration` > `Export` > `Capture delay`: `Off` (default), `3 seconds`, `5 seconds` or `10 seconds`.
-- It applies to the screenshot download and the clipboard copy. Crop mode and the guide export do not wait.
-- A toast counts Capturing in 3, 2, 1, then renders. Use the time to open a menu or hover something. `Esc` cancels (Capture canceled) and nothing is saved; switching Smart Mark off for the site cancels it too. A second press of the key during the countdown only shows the count again.
-- Copying to the clipboard works with a delay of about 3 seconds. At 5 seconds or more the browser refuses and the picture is saved as a file, unless you click or press a key during the countdown.
-
-## Tips
-
-- A menu that opens only on mouse hover (CSS `:hover`) is not in the picture, because the picture is drawn from a copy of the page without hover. A menu you opened with a click is.
-- The picture is made inside your browser and nothing is uploaded.
-- A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, cannot be captured: the toast says Screenshot export failed.
-- A redaction is always covered in the picture, whatever mode is on.
-
-## Shortcuts used here
-
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + Alt + C` | copy a picture of the page with its markers to the clipboard |
 | `Alt + C` | turn Crop mode on or off (drag a box to capture it) |
@@ -61,3 +34,47 @@ _Video coming soon._
 | `Esc` | cancel a countdown |
 
 The combos above are the defaults; every one of them can be rebound on the Options page.
+
+## Step by step and tips
+
+::: details Step by step and tips
+
+### Before you start
+
+- Smart Mark installed.
+- A page with at least one marker on it.
+
+### Copy to the clipboard
+
+1. Mark what you want to point out.
+2. Press `Ctrl + Shift + Alt + C`. A toast says Rendering the page..., then Screenshot copied.
+3. Paste the picture into a chat, a document or a bug report.
+4. `Ctrl + Shift + Alt + S` downloads the same picture as a file instead (see Screenshot with Markers).
+
+### When the clipboard says no
+
+- A page or the browser can refuse the clipboard: a page that is not secure, a page policy that blocks it, a window that lost focus, or a picture that took too long to render after your key press.
+- Then Smart Mark saves the picture as a file and the toast says Could not copy here - saved as a file instead. Look in your downloads.
+
+### Crop one region
+
+1. Press `Alt + C` to turn on Crop mode. A toast says Crop: ON.
+2. Drag a box over the part you want and release. Only that region is exported, cut from the same rendering, with your markers on it.
+3. A box smaller than 8 px on a side exports nothing. After one capture the mode ends.
+4. Where it goes: Options > `Marker Configuration` > `Crop mode saves to`: `File` (default, a `...-region.png` download) or `Clipboard`.
+
+### Wait before capturing
+
+- Options > `Marker Configuration` > `Export` > `Capture delay`: `Off` (default), `3 seconds`, `5 seconds` or `10 seconds`.
+- It applies to the screenshot download and the clipboard copy. Crop mode and the guide export do not wait.
+- A toast counts Capturing in 3, 2, 1, then renders. Use the time to open a menu or hover something. `Esc` cancels (Capture canceled) and nothing is saved; switching Smart Mark off for the site cancels it too. A second press of the key during the countdown only shows the count again.
+- Copying to the clipboard works with a delay of about 3 seconds. At 5 seconds or more the browser refuses and the picture is saved as a file, unless you click or press a key during the countdown.
+
+### Tips
+
+- A menu that opens only on mouse hover (CSS `:hover`) is not in the picture, because the picture is drawn from a copy of the page without hover. A menu you opened with a click is.
+- The picture is made inside your browser and nothing is uploaded.
+- A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, cannot be captured: the toast says Screenshot export failed.
+- A redaction is always covered in the picture, whatever mode is on.
+
+:::

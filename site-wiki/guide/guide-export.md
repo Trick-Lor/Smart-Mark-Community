@@ -11,39 +11,56 @@ Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown 
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
 :::
 
-_Video coming soon._
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/guide-export-before.jpg" alt="Step-by-step Guide Export - Before" loading="lazy">
+    <figcaption>Before</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/guide-export-after.jpg" alt="Step-by-step Guide Export - After" loading="lazy">
+    <figcaption>After</figcaption>
+  </figure>
+</div>
 
-## Before you start
+![Step-by-step Guide Export](/media/guide-export.gif)
+
+## Quick use
+
+| Keys | What it does |
+| --- | --- |
+| `Ctrl + Shift + Alt + G` | download the step-by-step guide as a ZIP |
+| `Alt + N` | step numbers on or off |
+
+The combos above are the defaults; every one of them can be rebound on the Options page.
+
+## Step by step and tips
+
+::: details Step by step and tips
+
+### Before you start
 
 - Smart Mark installed.
 - A page with markers, ideally numbered and with labels or notes (see Labels, Notes and Steps).
 
-## Step by step
+### Step by step
 
 1. Press `Alt + N` to switch step numbers on, then mark the things in the order you want people to follow.
 2. Optional: write a label (`Alt + L`) and a note (`Alt + M`) on each marker.
 3. Press `Ctrl + Shift + Alt + G`.
 4. Smart Mark downloads `smart-mark-guide-<site>-<date>.zip` and a toast says Guide saved.
 
-## What is in the ZIP
+### What is in the ZIP
 
 - `guide.md`: a title, the page address without its query and hash, the date, the page picture, the numbered steps in order (each with its label, close-up and note), then the unnumbered markers that carry a label or a note.
 - `page.png`: the page with its markers.
 - `step-1.png`, `step-2.png` and so on: one close-up per step, the marker plus 60 px around it.
 - Text from the page and text you typed is escaped, so it cannot break the Markdown.
 
-## Tips
+### Tips
 
 - With nothing to say on the page (no numbers, labels or notes), a toast tells you and nothing is downloaded.
 - The ZIP is built inside your browser. Nothing is uploaded.
 - A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, is refused with the Screenshot export failed toast. Redactions are always covered in the pictures.
 - Capture delay and Crop mode do not apply to the guide export.
 
-## Shortcuts used here
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + Shift + Alt + G` | download the step-by-step guide as a ZIP |
-| `Alt + N` | step numbers on or off |
-
-The combos above are the defaults; every one of them can be rebound on the Options page.
+:::

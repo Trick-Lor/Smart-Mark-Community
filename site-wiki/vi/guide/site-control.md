@@ -11,39 +11,56 @@ Smart Mark không cản đường bạn: phím tắt tạm nghỉ khi bạn đan
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
 :::
 
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/site-control-before.jpg" alt="Khi gõ chữ và tắt theo site - Trước" loading="lazy">
+    <figcaption>Trước</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/site-control-after.jpg" alt="Khi gõ chữ và tắt theo site - Sau" loading="lazy">
+    <figcaption>Sau</figcaption>
+  </figure>
+</div>
+
 ![Khi gõ chữ và tắt theo site](/media/site-control.gif)
 
-## Trước khi bắt đầu
+## Dùng nhanh
+
+| Phím | Làm gì |
+| --- | --- |
+| `Ctrl + ,` | mở popup (`Tắt trên trang này` (Disable on this site) nằm ở chân popup) |
+| `Ctrl + Alt + ,` | mở trang Options (mục `Quyền theo trang` (Site access)) |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+
+## Từng bước và mẹo
+
+::: details Từng bước và mẹo
+
+### Trước khi bắt đầu
 
 - Đã cài Smart Mark.
 
-## Khi bạn đang gõ chữ
+### Khi bạn đang gõ chữ
 
 - Khi con trỏ nằm trong ô nhập, vùng văn bản hay trình soạn thảo, mọi phím tắt của Smart Mark được nhường cho trang. `Ctrl + Z` hoàn tác chữ bạn gõ như bình thường.
 - `Esc` vẫn thoát chế độ đánh dấu.
 
-## Chỉ khi có việc để làm
+### Chỉ khi có việc để làm
 
 - `Ctrl + Z` và `Ctrl + Y` chỉ bị giữ lại khi có lịch sử marker để hoàn tác hoặc làm lại.
 - Các phím xoá tất cả chỉ bị giữ lại khi trang có marker tương ứng.
 - Các phím vào chế độ xoá (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xoá đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh vào chế độ xoá bị làm xám kèm lý do; `Shift + X` không có trong bảng lệnh.
 - Ngoài ra trang nhận phím như bình thường và không có toast nào hiện lên.
 
-## Tắt Smart Mark trên một site
+### Tắt Smart Mark trên một site
 
 1. Mở popup và dùng `Tắt trên trang này` (Disable on this site) ở chân popup, hoặc
 2. mở trang Options, mở rộng mục `Quyền theo trang` (Site access), gõ tên miền rồi nhấn `Thêm` (Add). Xoá một site cũng ở danh sách đó.
 3. Trên site có trong danh sách và các tên miền con của nó, mọi phím tắt đều tắt. Marker đã có trên trang vẫn hiển thị, và thay đổi áp dụng không cần tải lại.
 
-## Tắt riêng một phím tắt
+### Tắt riêng một phím tắt
 
 - Trong Options > `Phím tắt` (Keyboard Shortcuts), bỏ chọn ô của một phím tắt để tắt riêng phím đó. Tổ hợp phím của nó vẫn được giữ để dùng sau và hiện bị gạch ngang.
 
-## Phím tắt dùng trong bài
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + ,` | mở popup (`Tắt trên trang này` (Disable on this site) nằm ở chân popup) |
-| `Ctrl + Alt + ,` | mở trang Options (mục `Quyền theo trang` (Site access)) |
-
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+:::

@@ -11,14 +11,39 @@ description: "Đặt marker lệch một chút?"
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
 :::
 
-_Video sẽ có sớm._
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/edit-mode-before.jpg" alt="Chế độ Edit: di chuyển và đổi cỡ - Trước" loading="lazy">
+    <figcaption>Trước</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/edit-mode-after.jpg" alt="Chế độ Edit: di chuyển và đổi cỡ - Sau" loading="lazy">
+    <figcaption>Sau</figcaption>
+  </figure>
+</div>
 
-## Trước khi bắt đầu
+![Chế độ Edit: di chuyển và đổi cỡ](/media/edit-mode.gif)
+
+## Dùng nhanh
+
+| Phím | Làm gì |
+| --- | --- |
+| `Alt + J` | bật / tắt chế độ Edit |
+| `Ctrl + Z` | hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi |
+| `Esc` | thoát chế độ Edit |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+
+## Từng bước và mẹo
+
+::: details Từng bước và mẹo
+
+### Trước khi bắt đầu
 
 - Đã cài Smart Mark.
 - Trên trang có ít nhất một marker.
 
-## Từng bước
+### Từng bước
 
 1. Nhấn `Alt + J` để bật chế độ Edit. Một toast báo chế độ đã bật. Khi trên trang chưa có marker, phím này dành cho trang.
 2. Rê chuột lên một marker. Marker nhỏ nhất dưới con trỏ hiện khung nét đứt và các tay nắm.
@@ -27,25 +52,17 @@ _Video sẽ có sớm._
 5. Mũi tên có một tay nắm tròn ở mỗi đầu: kéo một đầu để chỉnh hướng mũi tên (dài ít nhất 8 px). Rê sát đường mũi tên để chọn nó.
 6. Nhấn `Esc` hoặc `Alt + J` để thoát chế độ.
 
-## Cần biết
+### Cần biết
 
 - Vùng tô chữ tạo bằng Mark Selected Text (một dải cho mỗi dòng) không có tay nắm; nó chỉ di chuyển được.
 - Nhãn, huy hiệu bước và ghi chú đi theo marker, và marker được vẽ lại ở cỡ mới theo đúng hình dạng và kiểu của nó.
 - Trang không nhận các lần nhấn chuột khi chế độ Edit đang bật.
 - Nếu bạn nhấn `Esc` khi đang kéo, nét kéo bị bỏ và marker quay về chỗ cũ.
 
-## Mẹo
+### Mẹo
 
 - Mỗi lần kéo xong là một bước hoàn tác: `Ctrl + Z` đưa marker về chỗ cũ.
 - Ô lưu, profile và ảnh chụp màn hình dùng vị trí và cỡ mới của marker.
 - Khi `Bám theo phần tử` (Follow the element) đang bật (xem Bám theo, giữ lại và tự đánh dấu), một lần di chuyển trong chế độ Edit được tính: marker giữ đúng chỗ bạn đặt.
 
-## Phím tắt dùng trong bài
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Alt + J` | bật / tắt chế độ Edit |
-| `Ctrl + Z` | hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi |
-| `Esc` | thoát chế độ Edit |
-
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+:::

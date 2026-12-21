@@ -32,6 +32,8 @@ Each block below sums up one feature; the link at the end of a block opens its f
 
 Hover over any element on a web page - a button, image, card, or paragraph - and drop a clean box marker that hugs that element. Great for pointing things out in screenshots, bug reports, and tutorials.
 
+<img class="sm-demo" src="/media/element-marking.gif" alt="Element Mode" loading="lazy" decoding="async">
+
 | Keys | Action |
 | --- | --- |
 | `Alt + Z` | toggle Element mode |
@@ -44,6 +46,8 @@ Hover over any element on a web page - a button, image, card, or paragraph - and
 ### Free Draw Mode {#free-draw}
 
 Draw a rectangular marker anywhere on the page, not tied to any element. Drag it out freely, or click two opposite corners for precision.
+
+<img class="sm-demo" src="/media/free-draw.gif" alt="Free Draw Mode" loading="lazy" decoding="async">
 
 | Keys | Action |
 | --- | --- |
@@ -58,6 +62,8 @@ Draw a rectangular marker anywhere on the page, not tied to any element. Drag it
 
 Mark a precise rectangular area defined by two elements. The box spans from the first element's top-left corner to the second element's bottom-right corner - perfect for marking a whole section that covers several elements.
 
+<img class="sm-demo" src="/media/element-merge.gif" alt="Merge Mode" loading="lazy" decoding="async">
+
 | Keys | Action |
 | --- | --- |
 | `Alt + Q` | turn Merge mode on or off; press again after the first click to cancel |
@@ -67,22 +73,11 @@ Mark a precise rectangular area defined by two elements. The box spans from the 
 
 [Full guide: Merge Mode](/guide/element-merge)
 
-### Shape and Fit {#shape-and-fit}
-
-Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its target, on the fly with the keyboard. The change applies to the markers you draw next, in any marking mode.
-
-| Keys | Action |
-| --- | --- |
-| `Alt + O` | cycle shape: `Rectangle`, `Oval`, `Diamond` |
-| `Alt + W` | cycle fit: `Inscribe`, `Median`, `Circumscribe` |
-| `Alt + =` | offset +5 px (coarse) |
-| `Alt + -` | offset -5 px (coarse) |
-
-[Full guide: Shape and Fit](/guide/shape-and-fit)
-
 ### Image Mode {#image-marking}
 
 When a page is one big image, a video, an SVG, or a screenshot, there is no element to hover. Image marking scans the page, finds the visual blocks, and lets you pick them by click or with one key.
+
+<img class="sm-demo" src="/media/image-marking.gif" alt="Image Mode" loading="lazy" decoding="async">
 
 | Keys | Action |
 | --- | --- |
@@ -92,6 +87,21 @@ When a page is one big image, a video, an SVG, or a screenshot, there is no elem
 [Full guide: Image Mode](/guide/image-marking)
 
 ## Smaller features {#smaller-features}
+
+### Shape and Fit {#shape-and-fit}
+
+Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its target, on the fly with the keyboard. The change applies to the markers you draw next, in any marking mode.
+
+<img class="sm-demo" src="/media/shape-and-fit.gif" alt="Shape and Fit" loading="lazy" decoding="async">
+
+| Keys | Action |
+| --- | --- |
+| `Alt + O` | cycle shape: `Rectangle`, `Oval`, `Diamond` |
+| `Alt + W` | cycle fit: `Inscribe`, `Median`, `Circumscribe` |
+| `Alt + =` | offset +5 px (coarse) |
+| `Alt + -` | offset -5 px (coarse) |
+
+[Full guide: Shape and Fit](/guide/shape-and-fit)
 
 ### Save and Load Layouts {#save-and-load}
 
@@ -165,6 +175,8 @@ Select some text, right-click it, and mark exactly that text: as one box around 
 
 Write a short label on a marker, attach a longer note to it, and number your markers 1, 2, 3 so a page reads as a list of steps. Handy for bug reports and how-to pages.
 
+<img class="sm-demo" src="/media/labels-notes-steps.gif" alt="Labels, Notes and Steps" loading="lazy" decoding="async">
+
 | Keys | Action |
 | --- | --- |
 | `Alt + L` | write a label on the marker under the pointer (or the newest marker) |
@@ -177,6 +189,8 @@ Write a short label on a marker, attach a longer note to it, and number your mar
 ### Arrow and Redact Modes {#arrow-redact}
 
 Point at something with an arrow, or hide something with a blur or a solid box. Both are drawn with one drag and are ordinary markers: undo, slots and the screenshot export treat them like any other.
+
+<img class="sm-demo" src="/media/arrow-redact.gif" alt="Arrow and Redact Modes" loading="lazy" decoding="async">
 
 | Keys | Action |
 | --- | --- |
@@ -191,6 +205,8 @@ Point at something with an arrow, or hide something with a blur or a solid box. 
 
 Placed a marker a little off? Switch on Edit mode, then drag the marker to move it or drag a handle to resize it, with no need to remove it and draw it again.
 
+<img class="sm-demo" src="/media/edit-mode.gif" alt="Edit Mode: Move and Resize" loading="lazy" decoding="async">
+
 | Keys | Action |
 | --- | --- |
 | `Alt + J` | turn Edit mode on or off |
@@ -203,6 +219,8 @@ Placed a marker a little off? Switch on Edit mode, then drag the marker to move 
 
 Change the color of your next markers with one key or one click: eight named presets, plus the custom colors you used last.
 
+<img class="sm-demo" src="/media/marker-palette.gif" alt="Marker Color Palette" loading="lazy" decoding="async">
+
 | Keys | Action |
 | --- | --- |
 | `Alt + P` | next marker color preset |
@@ -212,6 +230,8 @@ Change the color of your next markers with one key or one click: eight named pre
 ### Crop, Clipboard and Capture Delay {#crop-clipboard}
 
 Capture the page with its markers the way you need it: copy the picture to the clipboard, cut out only one region, or wait a few seconds first so you can open a menu.
+
+<img class="sm-demo" src="/media/crop-clipboard.gif" alt="Crop, Clipboard and Capture Delay" loading="lazy" decoding="async">
 
 | Keys | Action |
 | --- | --- |
@@ -226,6 +246,8 @@ Capture the page with its markers the way you need it: copy the picture to the c
 
 Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown guide, a picture of the page and a close-up picture of every numbered step.
 
+<img class="sm-demo" src="/media/guide-export.gif" alt="Step-by-step Guide Export" loading="lazy" decoding="async">
+
 | Keys | Action |
 | --- | --- |
 | `Ctrl + Shift + Alt + G` | download the step-by-step guide as a ZIP |
@@ -236,6 +258,8 @@ Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown 
 ### Follow, Keep and Auto-mark {#keep-and-auto-mark}
 
 Make markers outlast the page: let them follow their element when the layout shifts, keep a page's markers for your next visit, or save a rule that marks the same elements every time a page opens.
+
+<img class="sm-demo" src="/media/keep-and-auto-mark.gif" alt="Follow, Keep and Auto-mark" loading="lazy" decoding="async">
 
 | Keys | Action |
 | --- | --- |
@@ -248,6 +272,8 @@ Make markers outlast the page: let them follow their element when the layout shi
 
 Point at a marker or an element and copy one line that a test can use to find it again: a Playwright assertion, a Playwright locator, a CSS selector or an XPath.
 
+<img class="sm-demo" src="/media/copy-locator.gif" alt="Copy Locator" loading="lazy" decoding="async">
+
 | Keys | Action |
 | --- | --- |
 | `Ctrl + Shift + Alt + L` | copy a locator for the marker or element under the pointer |
@@ -257,6 +283,8 @@ Point at a marker or an element and copy one line that a test can use to find it
 ### Record Mode and Recordings {#record-mode}
 
 Click through a page and Smart Mark turns what you do into numbered markers and test steps. Export them as files for a test, or import a recording file and see its steps as markers on the page.
+
+<img class="sm-demo" src="/media/record-mode.gif" alt="Record Mode and Recordings" loading="lazy" decoding="async">
 
 | Keys | Action |
 | --- | --- |
@@ -271,6 +299,8 @@ Click through a page and Smart Mark turns what you do into numbered markers and 
 
 Save a picture of a marked region as a baseline. Later, compare the region with it: Smart Mark says whether it changed and shows where.
 
+<img class="sm-demo" src="/media/visual-compare.gif" alt="Visual Compare" loading="lazy" decoding="async">
+
 | Keys | Action |
 | --- | --- |
 | `Ctrl + Shift + Alt + B` | save a baseline picture of the marker's region |
@@ -282,6 +312,8 @@ Save a picture of a marked region as a baseline. Later, compare the region with 
 ### Command Palette {#command-palette}
 
 Forgot a key? Press one key, type a few letters of the action and press Enter. Every Smart Mark action is in one searchable list, including those that have no shortcut.
+
+<img class="sm-demo" src="/media/command-palette.gif" alt="Command Palette" loading="lazy" decoding="async">
 
 | Keys | Action |
 | --- | --- |

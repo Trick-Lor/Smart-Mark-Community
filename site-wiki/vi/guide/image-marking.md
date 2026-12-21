@@ -11,27 +11,51 @@ Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh ch�
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
 :::
 
-_Video sẽ có sớm._
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/image-marking-before.jpg" alt="Chế độ Image - Trước" loading="lazy">
+    <figcaption>Trước</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/image-marking-after.jpg" alt="Chế độ Image - Sau" loading="lazy">
+    <figcaption>Sau</figcaption>
+  </figure>
+</div>
 
-## Trước khi bắt đầu
+![Chế độ Image](/media/image-marking.gif)
+
+## Dùng nhanh
+
+| Phím | Làm gì |
+| --- | --- |
+| `Alt + S` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
+| `Esc` | thoát chế độ và xoá các khung số |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+
+## Từng bước và mẹo
+
+::: details Từng bước và mẹo
+
+### Trước khi bắt đầu
 
 - Cài Smart Mark và ghim biểu tượng của nó.
 - Mở một trang web bình thường.
 
-## Từng bước
+### Từng bước
 
 1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Capturing page 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.
 2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. No blocks found hoặc Page analysis failed nghĩa là không có gì để chọn; thử đổi thiết lập nhận diện.
 3. Bấm vào một khối, hoặc bấm phím nhãn của nó, để đặt marker lên khối đó. Chọn bao nhiêu khối cũng được; bấm lại một khối đã đánh dấu để bỏ marker của nó.
 4. Nhấn `Esc` để thoát chế độ. Các khung nhãn biến mất, marker của bạn vẫn còn.
 
-## Chọn bằng phím
+### Chọn bằng phím
 
 - Các khối đang thấy trên màn hình được gắn nhãn theo thứ tự đọc (trên xuống, rồi trái sang phải) và gắn lại khi bạn cuộn.
 - Mặc định chín khối đầu mang nhãn `1`-`9`, các khối sau mang chữ `A`-`Z` (bỏ qua I và O). Bấm một phím là chọn ngay.
 - Thích dùng số? Đặt `Kiểu nhãn` (Label style) thành `Số (1, 2 ... 10, 11)` (Numbers (1, 2 ... 10, 11)) trong trang Options. Khi đó, nếu có hơn 9 khối trên màn hình, gõ nhanh hai chữ số: `1` rồi `5` chọn khối 15; gõ riêng `0` chọn khối 10.
 
-## Tinh chỉnh việc nhận diện
+### Tinh chỉnh việc nhận diện
 
 - Mở trang Options và mở rộng mục `Nhận diện ảnh` (Image Detection).
 - Các thanh trượt `Chi tiết` (Detail), `Khử nhiễu` (Denoise), `Độ nhạy màu` (Color sensitivity) (1-5) và `Cỡ khối tối thiểu` (Min block size) quyết định thế nào thì tính là một khối. `Tham số nâng cao` (Advanced parameters) hiện các giá trị gốc; `Đặt lại nhận diện` (Reset detection) trả tất cả về như cũ.
@@ -39,18 +63,11 @@ _Video sẽ có sớm._
 - `Hiệu ứng nhận diện` (Detection animation), `Tốc độ quét` (Scan speed), `Hiện dần` (Reveal animation) (khối hiện dần theo vạch quét, hoặc hiện hết một lần lúc xong), `Cỡ huy hiệu` (Badge size), `Nhãn phím tắt` (Hotkey labels) và `Kiểu nhãn` (Label style) đổi cách hiển thị lúc quét và cách bạn chọn khối.
 - Thử thiết lập trên ảnh của chính bạn: trong khung xem trước, dùng `Nạp ảnh` (Load image), hoặc thả hay dán một ảnh chụp màn hình.
 
-## Mẹo
+### Mẹo
 
 - Marker tạo ở đây là marker bình thường: hoàn tác, làm lại, ô lưu và xoá tất cả đều dùng được.
 - Lớp bạn đã ẩn vẫn ẩn khi quét, nên hãy ẩn banner trước nếu nó che chỗ bạn cần (xem Chế độ Hide Layer).
 - Việc phân tích chạy ngay trong trình duyệt của bạn. Ảnh của trang không bao giờ được tải lên đâu cả.
 - Rời chế độ Image quá 60 giây thì lần `Alt + S` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn.
 
-## Phím tắt dùng trong bài
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Alt + S` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
-| `Esc` | thoát chế độ và xoá các khung số |
-
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+:::

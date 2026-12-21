@@ -7,30 +7,47 @@ description: "Remove one marker by clicking it, or clear the whole page at once 
 
 Remove one marker by clicking it, or clear the whole page at once - works across every marking mode.
 
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/cleanup-before.jpg" alt="Remove Markers - Before" loading="lazy">
+    <figcaption>Before</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/cleanup-after.jpg" alt="Remove Markers - After" loading="lazy">
+    <figcaption>After</figcaption>
+  </figure>
+</div>
+
 ![Remove Markers](/media/cleanup.gif)
 
-## Before you start
+## Quick use
 
-- Have some markers on the page.
-
-## Step by step
-
-1. Press `Ctrl + Shift + D`, then click any marker to remove just that one.
-2. Press `Ctrl + Shift + Alt + D` to clear all markers on the page at once.
-3. Press `Ctrl + Shift + D` again, or `Esc`, to leave the remove mode. The markers you did not click stay.
-
-## Tips
-
-- With no marker on the page `Ctrl + Shift + D` and `Ctrl + Shift + Alt + D` do nothing and go to the page as usual; in the command palette they are greyed out.
-- Each marking mode also has its own remove shortcuts: see Element Mode and Free Draw.
-- Clearing markers does not bring back layers you hid; use `Ctrl + Shift + Alt + A` for that (see Hide Layer Mode).
-
-## Shortcuts used here
-
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + D` | click to remove any single marker |
 | `Ctrl + Shift + Alt + D` | remove all markers on the page |
 | `Esc` | exit remove mode |
 
 The combos above are the defaults; every one of them can be rebound on the Options page.
+
+## Step by step and tips
+
+::: details Step by step and tips
+
+### Before you start
+
+- Have some markers on the page.
+
+### Step by step
+
+1. Press `Ctrl + Shift + D`, then click any marker to remove just that one.
+2. Press `Ctrl + Shift + Alt + D` to clear all markers on the page at once.
+3. Press `Ctrl + Shift + D` again, or `Esc`, to leave the remove mode. The markers you did not click stay.
+
+### Tips
+
+- With no marker on the page `Ctrl + Shift + D` and `Ctrl + Shift + Alt + D` do nothing and go to the page as usual; in the command palette they are greyed out.
+- Each marking mode also has its own remove shortcuts: see Element Mode and Free Draw.
+- Clearing markers does not bring back layers you hid; use `Ctrl + Shift + Alt + A` for that (see Hide Layer Mode).
+
+:::

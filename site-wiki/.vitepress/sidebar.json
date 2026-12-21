@@ -16,10 +16,6 @@
           "link": "/guide/element-merge"
         },
         {
-          "text": "Shape and Fit",
-          "link": "/guide/shape-and-fit"
-        },
-        {
           "text": "Image Mode",
           "link": "/guide/image-marking"
         }
@@ -28,6 +24,10 @@
     {
       "text": "Smaller features",
       "items": [
+        {
+          "text": "Shape and Fit",
+          "link": "/guide/shape-and-fit"
+        },
         {
           "text": "Save and Load Layouts",
           "link": "/guide/save-and-load"
@@ -128,10 +128,6 @@
           "link": "/vi/guide/element-merge"
         },
         {
-          "text": "Hình dạng và cách ôm",
-          "link": "/vi/guide/shape-and-fit"
-        },
-        {
           "text": "Chế độ Image",
           "link": "/vi/guide/image-marking"
         }
@@ -140,6 +136,10 @@
     {
       "text": "Tính năng nhỏ",
       "items": [
+        {
+          "text": "Hình dạng và cách ôm",
+          "link": "/vi/guide/shape-and-fit"
+        },
         {
           "text": "Lưu và nạp bố cục",
           "link": "/vi/guide/save-and-load"

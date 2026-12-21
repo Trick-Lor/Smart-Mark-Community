@@ -11,44 +11,61 @@ Trỏ vào một marker hoặc một phần tử và chép một dòng để bà
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
 :::
 
-_Video sẽ có sớm._
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/copy-locator-before.jpg" alt="Chép locator - Trước" loading="lazy">
+    <figcaption>Trước</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/copy-locator-after.jpg" alt="Chép locator - Sau" loading="lazy">
+    <figcaption>Sau</figcaption>
+  </figure>
+</div>
 
-## Trước khi bắt đầu
+![Chép locator](/media/copy-locator.gif)
+
+## Dùng nhanh
+
+| Phím | Làm gì |
+| --- | --- |
+| `Ctrl + Shift + Alt + L` | chép locator của marker hoặc phần tử dưới con trỏ |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+
+## Từng bước và mẹo
+
+::: details Từng bước và mẹo
+
+### Trước khi bắt đầu
 
 - Đã cài Smart Mark.
 - Một trang có phần tử bạn muốn tìm lại từ bài test.
 
-## Từng bước
+### Từng bước
 
 1. Rê chuột lên một marker hoặc một phần tử trên trang.
 2. Nhấn `Ctrl + Shift + Alt + L`.
 3. Một dòng được chép vào clipboard và một toast hiện nó (cắt ở 80 ký tự).
 4. Dán vào bài test của bạn.
 
-## Nó trỏ vào đâu
+### Nó trỏ vào đâu
 
 - Marker nhỏ nhất dưới con trỏ được tạo bằng chế độ Element, dùng các locator đã lưu lúc marker được tạo.
 - Nếu không, là phần tử trang đang nằm dưới con trỏ.
 - Không có gì để trỏ: một toast báo không tìm thấy locator.
 
-## Chọn định dạng
+### Chọn định dạng
 
 - Options > `Cấu hình marker` (Marker Configuration) > `Locator` (Locators) > `Định dạng locator` (Locator format): `Playwright assertion` (mặc định), `Playwright locator`, `CSS selector` hoặc `XPath`.
 - Dòng mặc định trông như `await expect(page.getByRole('button', { name: 'Save', exact: true })).toBeVisible();`. Định dạng locator bỏ phần `await expect(...)`.
 - Smart Mark chọn cách đầu tiên chỉ khớp đúng phần tử đó: thuộc tính test id (như `data-testid`), vai trò kèm tên, label, placeholder, alt text, title, chữ ngắn của chính phần tử (tối đa 40 ký tự), rồi đến đường dẫn CSS. Cách nào không khớp gì hoặc khớp nhiều phần tử thì bị bỏ qua.
 - Dấu nháy và dấu gạch chéo ngược được escape cho đúng định dạng bạn chọn.
 
-## Giới hạn
+### Giới hạn
 
 - CSS selector không có dạng cho vai trò hay label, và XPath không có dạng cho vai trò. Dạng chữ của CSS `tag:text-is("x")` chỉ chạy trong Playwright.
 - Phần tử nằm trong shadow root không có XPath: một toast báo vậy và không chép gì.
 - Nếu trang hoặc trình duyệt từ chối clipboard, toast hiện dòng đó (cắt ở 240 ký tự) để bạn tự bôi đen và chép.
 - Dòng nào có chứa ký tự xuống dòng hoặc ký tự điều khiển khác thì không bao giờ được chép: Smart Mark dùng dạng kế tiếp mà nó viết được, và khi không còn dạng nào thì toast báo không tìm thấy locator.
 
-## Phím tắt dùng trong bài
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Ctrl + Shift + Alt + L` | chép locator của marker hoặc phần tử dưới con trỏ |
-
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+:::

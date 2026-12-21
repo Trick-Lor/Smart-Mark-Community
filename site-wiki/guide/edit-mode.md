@@ -11,14 +11,39 @@ Placed a marker a little off? Switch on Edit mode, then drag the marker to move 
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
 :::
 
-_Video coming soon._
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/edit-mode-before.jpg" alt="Edit Mode: Move and Resize - Before" loading="lazy">
+    <figcaption>Before</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/edit-mode-after.jpg" alt="Edit Mode: Move and Resize - After" loading="lazy">
+    <figcaption>After</figcaption>
+  </figure>
+</div>
 
-## Before you start
+![Edit Mode: Move and Resize](/media/edit-mode.gif)
+
+## Quick use
+
+| Keys | What it does |
+| --- | --- |
+| `Alt + J` | turn Edit mode on or off |
+| `Ctrl + Z` | undo the last move or resize |
+| `Esc` | leave Edit mode |
+
+The combos above are the defaults; every one of them can be rebound on the Options page.
+
+## Step by step and tips
+
+::: details Step by step and tips
+
+### Before you start
 
 - Smart Mark installed.
 - At least one marker on the page.
 
-## Step by step
+### Step by step
 
 1. Press `Alt + J` to turn on Edit mode. A toast says Edit: ON. With no marker on the page the key goes to the page.
 2. Point at a marker. The smallest marker under the pointer shows a dashed frame and handles.
@@ -27,25 +52,17 @@ _Video coming soon._
 5. An arrow has a round handle on each end: drag one to re-aim the arrow (at least 8 px long). Point close to the line to select an arrow.
 6. Press `Esc` or `Alt + J` to leave the mode.
 
-## Good to know
+### Good to know
 
 - A highlight made with Mark Selected Text (one band per line) has no handles; it can only be moved.
 - The label, step badge and note follow the marker, and the marker is redrawn at its new size with its own shape and style.
 - The page receives none of the mouse presses while Edit mode is on.
 - If you press `Esc` while still dragging, the drag is dropped and the marker goes back to where it was.
 
-## Tips
+### Tips
 
 - Each finished drag is one undo step: `Ctrl + Z` puts the marker back where it was.
 - Slots, profiles and the screenshot export use the marker's new place and size.
 - With Follow the element on (see Follow, Keep and Auto-mark), a move in Edit mode counts: the marker keeps the place you gave it.
 
-## Shortcuts used here
-
-| Keys | Action |
-| --- | --- |
-| `Alt + J` | turn Edit mode on or off |
-| `Ctrl + Z` | undo the last move or resize |
-| `Esc` | leave Edit mode |
-
-The combos above are the defaults; every one of them can be rebound on the Options page.
+:::

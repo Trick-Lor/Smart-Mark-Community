@@ -7,31 +7,48 @@ description: "Set the key combos that fit your hands from the Options page - no 
 
 Set the key combos that fit your hands from the Options page - no reload needed. Almost every shortcut can be changed, and any one can be switched off.
 
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/custom-shortcuts-before.jpg" alt="Custom Shortcuts - Before" loading="lazy">
+    <figcaption>Before</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/custom-shortcuts-after.jpg" alt="Custom Shortcuts - After" loading="lazy">
+    <figcaption>After</figcaption>
+  </figure>
+</div>
+
 ![Custom Shortcuts](/media/custom-shortcuts.gif)
 
-## Before you start
+## Quick use
+
+| Keys | What it does |
+| --- | --- |
+| `Ctrl + ,` | open the popup |
+| `Ctrl + Alt + ,` | open the Options page |
+
+The combos above are the defaults; every one of them can be rebound on the Options page.
+
+## Step by step and tips
+
+::: details Step by step and tips
+
+### Before you start
 
 - Open the Options page (`Ctrl + Alt + ,`).
 
-## Step by step
+### Step by step
 
 1. Open the Options page and expand `Keyboard Shortcuts`.
 2. Click `Edit` on any row, then press the new key combo.
 3. Smart Mark checks it against reserved system combos and other rows, then saves it.
 4. Use `Reset all to defaults` to undo every override at once.
 
-## Tips
+### Tips
 
 - `Esc` cannot be rebound. The popup shortcut `Ctrl + ,` belongs to Chrome: change it at chrome://extensions/shortcuts.
 - Some actions ship without a key (for example Toggle combo display); `Edit` gives them one.
 - Untick a row's checkbox to switch that shortcut off; its combo is kept and shown struck through.
 - The popup and options shortcut lists always show your live combos.
 
-## Shortcuts used here
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + ,` | open the popup |
-| `Ctrl + Alt + ,` | open the Options page |
-
-The combos above are the defaults; every one of them can be rebound on the Options page.
+:::

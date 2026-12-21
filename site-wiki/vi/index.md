@@ -32,7 +32,9 @@ Mỗi mục bên dưới tóm tắt một tính năng; bấm liên kết ở cu�
 
 Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, thẻ hay đoạn văn - rồi thả một marker hình hộp ôm sát phần tử đó. Rất hợp để chỉ điểm trong ảnh chụp màn hình, báo lỗi và bài hướng dẫn.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/element-marking.gif" alt="Chế độ Element" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + Z` | bật / tắt chế độ Element |
 | `Shift + Z` | đặt hoặc bỏ marker trên phần tử đang rê |
@@ -45,7 +47,9 @@ Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, th�
 
 Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ thuộc phần tử nào. Kéo thả tự do, hoặc bấm hai góc đối diện để chính xác hơn.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/free-draw.gif" alt="Chế độ Free Draw" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + X` | bật / tắt chế độ Free Draw (kéo để vẽ) |
 | `Shift + X` | chuyển sang chế độ bấm hai góc |
@@ -58,7 +62,9 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 
 Đánh dấu chính xác một vùng chữ nhật xác định bởi hai phần tử. Hộp trải từ góc trên trái của phần tử thứ nhất tới góc dưới phải của phần tử thứ hai - lý tưởng để đánh dấu cả một khu vực gồm nhiều phần tử.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/element-merge.gif" alt="Chế độ Merge" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + Q` | bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để huỷ |
 | `Ctrl + Shift + D` | bấm để xoá bất kỳ marker nào |
@@ -67,24 +73,13 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 
 [Hướng dẫn đầy đủ: Chế độ Merge](/vi/guide/element-merge)
 
-### Hình dạng và cách ôm {#shape-and-fit}
-
-Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ôm sát mục tiêu ngay bằng bàn phím. Thay đổi áp dụng cho các marker bạn vẽ tiếp theo, ở mọi chế độ đánh dấu.
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Alt + O` | xoay vòng hình dạng: `Chữ nhật` (Rectangle), `Oval`, `Thoi` (Diamond) |
-| `Alt + W` | xoay vòng cách ôm: `Inscribe`, `Median`, `Circumscribe` |
-| `Alt + =` | lề +5 px (thô) |
-| `Alt + -` | lề -5 px (thô) |
-
-[Hướng dẫn đầy đủ: Hình dạng và cách ôm](/vi/guide/shape-and-fit)
-
 ### Chế độ Image {#image-marking}
 
 Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Đánh dấu theo ảnh quét trang, tìm các khối nhìn thấy được và cho bạn chọn bằng cú bấm hoặc bằng một phím.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/image-marking.gif" alt="Chế độ Image" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + S` | quét trang và hiện các khối có số (nhấn lần nữa để thoát) |
 | `Esc` | thoát chế độ và xoá các khung số |
@@ -93,13 +88,28 @@ Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh ch�
 
 ## Tính năng nhỏ {#smaller-features}
 
+### Hình dạng và cách ôm {#shape-and-fit}
+
+Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ôm sát mục tiêu ngay bằng bàn phím. Thay đổi áp dụng cho các marker bạn vẽ tiếp theo, ở mọi chế độ đánh dấu.
+
+<img class="sm-demo" src="/media/shape-and-fit.gif" alt="Hình dạng và cách ôm" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
+| --- | --- |
+| `Alt + O` | xoay vòng hình dạng: `Chữ nhật` (Rectangle), `Oval`, `Thoi` (Diamond) |
+| `Alt + W` | xoay vòng cách ôm: `Inscribe`, `Median`, `Circumscribe` |
+| `Alt + =` | lề +5 px (thô) |
+| `Alt + -` | lề -5 px (thô) |
+
+[Hướng dẫn đầy đủ: Hình dạng và cách ôm](/vi/guide/shape-and-fit)
+
 ### Lưu và nạp bố cục {#save-and-load}
 
 Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.
 
 <img class="sm-demo" src="/media/save-and-load.gif" alt="Lưu và nạp bố cục" loading="lazy" decoding="async">
 
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + Alt + 0-9` | lưu marker hiện tại vào ô N |
 | `Alt + 0-9` | nạp marker từ ô N (thay thế hiện tại) |
@@ -112,7 +122,7 @@ Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay ch�
 
 <img class="sm-demo" src="/media/history.gif" alt="Hoàn tác và làm lại" loading="lazy" decoding="async">
 
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Z` | hoàn tác thao tác marker vừa rồi |
 | `Ctrl + Y` | làm lại thao tác vừa hoàn tác |
@@ -125,7 +135,7 @@ Xoá một marker bằng cách bấm vào nó, hoặc dọn cả trang một l�
 
 <img class="sm-demo" src="/media/cleanup.gif" alt="Xoá marker" loading="lazy" decoding="async">
 
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + D` | bấm để xoá một marker bất kỳ |
 | `Ctrl + Shift + Alt + D` | xoá mọi marker trên trang |
@@ -139,7 +149,7 @@ Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn �
 
 <img class="sm-demo" src="/media/hide-layer.gif" alt="Chế độ Hide Layer" loading="lazy" decoding="async">
 
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + A` | bật / tắt chế độ Hide Layer, rồi bấm vào một lớp để ẩn nó |
 | `Ctrl + Shift + Alt + A` | cho mọi lớp đã ẩn hiện lại (một bước hoàn tác) |
@@ -154,7 +164,7 @@ Bôi đen một đoạn chữ, chuột phải, rồi đánh dấu đúng đoạn
 
 <img class="sm-demo" src="/media/mark-text.gif" alt="Đánh dấu chữ đã bôi đen" loading="lazy" decoding="async">
 
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Z` | hoàn tác lần đánh dấu vừa rồi, kể cả cả một đoạn tô |
 | `Ctrl + Alt + ,` | mở trang Options để gán phím |
@@ -165,7 +175,9 @@ Bôi đen một đoạn chữ, chuột phải, rồi đánh dấu đúng đoạn
 
 Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đánh số marker 1, 2, 3 để trang đọc như một danh sách các bước. Rất tiện cho báo lỗi và bài hướng dẫn.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/labels-notes-steps.gif" alt="Nhãn, ghi chú và số bước" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + L` | viết nhãn lên marker đang trỏ (hoặc marker mới nhất) |
 | `Alt + M` | viết ghi chú lên marker đang trỏ (hoặc marker mới nhất) |
@@ -178,7 +190,9 @@ Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đán
 
 Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ hay hộp đặc. Cả hai vẽ bằng một lần kéo và là marker bình thường: hoàn tác, ô lưu và ảnh chụp màn hình đối xử với chúng như mọi marker khác.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/arrow-redact.gif" alt="Chế độ Arrow và Redact" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + R` | bật / tắt chế độ Arrow (kéo để vẽ) |
 | `Alt + B` | bật / tắt chế độ Redact (kéo để che) |
@@ -191,7 +205,9 @@ Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ h
 
 Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xoá rồi vẽ lại.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/edit-mode.gif" alt="Chế độ Edit: di chuyển và đổi cỡ" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + J` | bật / tắt chế độ Edit |
 | `Ctrl + Z` | hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi |
@@ -203,7 +219,9 @@ Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ h
 
 Đổi màu các marker kế tiếp bằng một phím hoặc một cú click: tám màu có sẵn có tên, cùng những màu tự chọn bạn dùng gần đây.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/marker-palette.gif" alt="Bảng màu marker" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + P` | đổi sang màu marker có sẵn kế tiếp |
 
@@ -213,7 +231,9 @@ Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ h
 
 Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, cắt riêng một vùng, hoặc chờ vài giây trước để kịp mở một menu.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/crop-clipboard.gif" alt="Crop, clipboard và độ trễ khi chụp" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + Alt + C` | chép ảnh trang kèm marker vào clipboard |
 | `Alt + C` | bật / tắt chế độ Crop (kéo một hộp để chụp) |
@@ -226,7 +246,9 @@ Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, c�
 
 Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một phím tải về file ZIP gồm hướng dẫn Markdown, ảnh cả trang và ảnh cận cảnh của từng bước đã đánh số.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/guide-export.gif" alt="Xuất hướng dẫn từng bước" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + Alt + G` | tải hướng dẫn từng bước về thành file ZIP |
 | `Alt + N` | bật / tắt đánh số bước |
@@ -237,7 +259,9 @@ Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một ph�
 
 Cho marker sống lâu hơn trang: để chúng bám theo phần tử khi bố cục xê dịch, giữ marker của một trang cho lần ghé sau, hoặc lưu một quy tắc đánh dấu lại đúng các phần tử đó mỗi lần trang mở ra.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/keep-and-auto-mark.gif" alt="Bám theo, giữ lại và tự đánh dấu" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + Z` | chế độ Element, nơi tạo các marker để bám theo phần tử, giữ theo trang hoặc thành quy tắc |
 | `Alt + Y` | mở bảng lệnh để chạy Quên marker đã lưu của trang này hoặc Lưu thành quy tắc tự đánh dấu (hai lệnh này không có phím mặc định) |
@@ -248,7 +272,9 @@ Cho marker sống lâu hơn trang: để chúng bám theo phần tử khi bố c
 
 Trỏ vào một marker hoặc một phần tử và chép một dòng để bài test dùng tìm lại nó: Playwright assertion, Playwright locator, CSS selector hoặc XPath.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/copy-locator.gif" alt="Chép locator" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + Alt + L` | chép locator của marker hoặc phần tử dưới con trỏ |
 
@@ -258,7 +284,9 @@ Trỏ vào một marker hoặc một phần tử và chép một dòng để bà
 
 Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thành marker đánh số và các bước test. Xuất chúng ra file cho bài test, hoặc nhập một file ghi lại và xem các bước của nó thành marker trên trang.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/record-mode.gif" alt="Chế độ Record và file ghi lại" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + U` | bật / tắt chế độ Record |
 | `Ctrl + Shift + Alt + R` | xuất bản ghi thành file ZIP (recording.json và recording.spec.ts) |
@@ -271,7 +299,9 @@ Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thàn
 
 Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn. Về sau, so vùng đó với ảnh chuẩn: Smart Mark cho biết nó có đổi không và đổi ở đâu.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/visual-compare.gif" alt="So sánh trực quan" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + Alt + B` | lưu ảnh chuẩn của vùng marker |
 | `Ctrl + Shift + Alt + V` | so vùng với ảnh chuẩn của nó |
@@ -283,7 +313,9 @@ Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn. Về sau, so 
 
 Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nhấn Enter. Mọi lệnh của Smart Mark nằm trong một danh sách tìm kiếm được, kể cả những lệnh không có phím tắt.
 
-| Phím | Tác dụng |
+<img class="sm-demo" src="/media/command-palette.gif" alt="Bảng lệnh" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
 | --- | --- |
 | `Alt + Y` | mở hoặc đóng bảng lệnh |
 | `Enter` | chạy lệnh đang chọn |
@@ -297,7 +329,7 @@ Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nh
 
 <img class="sm-demo" src="/media/custom-shortcuts.gif" alt="Phím tắt tuỳ chỉnh" loading="lazy" decoding="async">
 
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + ,` | mở popup |
 | `Ctrl + Alt + ,` | mở trang Options |
@@ -310,7 +342,7 @@ Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - 
 
 <img class="sm-demo" src="/media/screenshot-export.gif" alt="Chụp màn hình kèm marker" loading="lazy" decoding="async">
 
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
 
@@ -322,7 +354,7 @@ Smart Mark không cản đường bạn: phím tắt tạm nghỉ khi bạn đan
 
 <img class="sm-demo" src="/media/site-control.gif" alt="Khi gõ chữ và tắt theo site" loading="lazy" decoding="async">
 
-| Phím | Tác dụng |
+| Phím | Làm gì |
 | --- | --- |
 | `Ctrl + ,` | mở popup (`Tắt trên trang này` (Disable on this site) nằm ở chân popup) |
 | `Ctrl + Alt + ,` | mở trang Options (mục `Quyền theo trang` (Site access)) |

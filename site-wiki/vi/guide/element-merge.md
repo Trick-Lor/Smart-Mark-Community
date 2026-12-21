@@ -7,14 +7,40 @@ description: "Đánh dấu chính xác một vùng chữ nhật xác định b�
 
 Đánh dấu chính xác một vùng chữ nhật xác định bởi hai phần tử. Hộp trải từ góc trên trái của phần tử thứ nhất tới góc dưới phải của phần tử thứ hai - lý tưởng để đánh dấu cả một khu vực gồm nhiều phần tử.
 
-_Video sẽ có sớm._
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/element-merge-before.jpg" alt="Chế độ Merge - Trước" loading="lazy">
+    <figcaption>Trước</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/element-merge-after.jpg" alt="Chế độ Merge - Sau" loading="lazy">
+    <figcaption>Sau</figcaption>
+  </figure>
+</div>
 
-## Trước khi bắt đầu
+![Chế độ Merge](/media/element-merge.gif)
+
+## Dùng nhanh
+
+| Phím | Làm gì |
+| --- | --- |
+| `Alt + Q` | bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để huỷ |
+| `Ctrl + Shift + D` | bấm để xoá bất kỳ marker nào |
+| `Ctrl + Shift + Alt + D` | xoá mọi marker trên trang |
+| `Esc` | thoát chế độ |
+
+Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+
+## Từng bước và mẹo
+
+::: details Từng bước và mẹo
+
+### Trước khi bắt đầu
 
 - Cài Smart Mark và ghim biểu tượng của nó.
 - Mở một trang web bình thường.
 
-## Từng bước
+### Từng bước
 
 1. Nhấn `Alt + Q` để bật chế độ Merge.
 2. Bấm phần tử thứ nhất. Smart Mark ghi lại góc trên trái của nó và bắt đầu một hộp động.
@@ -23,37 +49,28 @@ _Video sẽ có sớm._
 5. Đổi ý sau lần bấm đầu? Nhấn `Alt + Q` lần nữa, hoặc `Esc`, để huỷ.
 6. Nhấn `Esc` để thoát khi xong.
 
-## Điều chỉnh (tuỳ chọn)
+### Điều chỉnh (tuỳ chọn)
 
 - `Alt + O` đổi hình dạng, `Alt + W` đổi cách ôm, `Alt + =` / `Alt + -` nới hoặc thu hộp 5 px, `Alt + ]` / `Alt + [` bo góc (xem Hình dạng và cách ôm).
 - Mở trang Options để đặt màu cho Merge.
 
-## Hoàn tác và dọn dẹp
+### Hoàn tác và dọn dẹp
 
 - `Ctrl + Z` hoàn tác marker vừa đặt, `Ctrl + Y` làm lại.
 - `Ctrl + Shift + D`, rồi bấm vào một marker để xoá riêng nó. Nhấn `Ctrl + Shift + D` lần nữa, hoặc `Esc`, để thoát chế độ xoá.
 - `Ctrl + Shift + Alt + D` xoá mọi marker trên trang.
 - Khi trên trang không có marker nào, hai phím này không làm gì và được nhường cho trang như bình thường.
 
-## Lưu lại
+### Lưu lại
 
 - `Ctrl + Shift + Alt + 0-9` lưu các marker hiện tại vào ô 0-9.
 - `Alt + 0-9` nạp lại marker từ một ô.
 
-## Mẹo
+### Mẹo
 
 - Dùng khi hộp của một phần tử quá nhỏ - chọn phần tử đầu và phần tử cuối để bao trọn cả vùng.
 - Viền cam ở lần bấm thứ hai cho thấy đúng khoảng trước khi bạn chốt.
 - Marker Merge tính là marker Element: `Ctrl + Shift + Z` và `Ctrl + Shift + Alt + Z` cũng xoá được nó.
 - Có thứ đang che phần tử bạn cần? Giữ `Alt` rồi click vào nó để ẩn trước, giống hệt ở Chế độ Element (Ẩn thứ đang che).
 
-## Phím tắt dùng trong bài
-
-| Phím | Tác dụng |
-| --- | --- |
-| `Alt + Q` | bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để huỷ |
-| `Ctrl + Shift + D` | bấm để xoá bất kỳ marker nào |
-| `Ctrl + Shift + Alt + D` | xoá mọi marker trên trang |
-| `Esc` | thoát chế độ |
-
-Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.
+:::

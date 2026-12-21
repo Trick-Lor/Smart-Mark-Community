@@ -11,21 +11,44 @@ Download a PNG of the page with your markers drawn on it - ready to paste into a
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
 :::
 
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/screenshot-export-before.jpg" alt="Screenshot with Markers - Before" loading="lazy">
+    <figcaption>Before</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/screenshot-export-after.jpg" alt="Screenshot with Markers - After" loading="lazy">
+    <figcaption>After</figcaption>
+  </figure>
+</div>
+
 ![Screenshot with Markers](/media/screenshot-export.gif)
 
-## Before you start
+## Quick use
+
+| Keys | What it does |
+| --- | --- |
+| `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
+
+The combos above are the defaults; every one of them can be rebound on the Options page.
+
+## Step by step and tips
+
+::: details Step by step and tips
+
+### Before you start
 
 - Smart Mark installed.
 - A page with at least one marker on it.
 
-## Step by step
+### Step by step
 
 1. Mark what you want to point out.
 2. Press `Ctrl + Shift + Alt + S`.
 3. Smart Mark renders the page together with its markers and downloads `smart-mark-<site>-<date>.png`.
 4. A toast confirms the download, or tells you when the page could not be rendered (Screenshot export failed).
 
-## Tips
+### Tips
 
 - A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, is refused with the Screenshot export failed toast.
 - A redaction is always covered in the picture, whatever mode is on.
@@ -33,10 +56,4 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 - Layers you hid stay hidden in the picture (see Hide Layer Mode).
 - The image is made inside your browser. Nothing is uploaded.
 
-## Shortcuts used here
-
-| Keys | Action |
-| --- | --- |
-| `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
-
-The combos above are the defaults; every one of them can be rebound on the Options page.
+:::

@@ -11,40 +11,57 @@ Forgot a key? Press one key, type a few letters of the action and press Enter. E
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
 :::
 
-_Video coming soon._
+<div class="sm-before-after">
+  <figure>
+    <img src="/media/command-palette-before.jpg" alt="Command Palette - Before" loading="lazy">
+    <figcaption>Before</figcaption>
+  </figure>
+  <figure>
+    <img src="/media/command-palette-after.jpg" alt="Command Palette - After" loading="lazy">
+    <figcaption>After</figcaption>
+  </figure>
+</div>
 
-## Before you start
+![Command Palette](/media/command-palette.gif)
 
-- Smart Mark installed.
-- Open any normal web page.
+## Quick use
 
-## Step by step
-
-1. Press `Alt + Y`. A search box opens near the top of the page.
-2. Type part of an action's name or group, or a key such as `alt+z`. Names appear in your Smart Mark language.
-3. Move with the arrow keys and press `Enter` to run the action, or click a row. The box closes.
-4. `Esc`, a click outside the box, or `Alt + Y` again closes it without running anything. When nothing matches, it says No command matches.
-
-## What the list shows
-
-- Every action that works on a page, with its group and its current key. Actions with no key are in the list too; this is the easy way to run Save as auto-mark rule, Forget saved markers and Discard recording.
-- An action that cannot run right now is greyed out with the reason (Nothing to undo, No markers on this page, No recorded steps, and similar). The arrow keys skip it.
-- The 20 slot rows appear only when your words match them.
-- Left out: the popup key (it belongs to Chrome), `Esc`, the palette itself, and actions that need the pointer position to aim, such as marking the hovered element.
-
-## Good to know
-
-- While the box is open it takes every key and click: the page sees no typed key, and a click on a row, or the second click of a double click on it, never marks or hides what is under it. The current mode stays on.
-- An action run from the palette goes through the same checks as its key. A site you switched off stays off, but a shortcut you switched off in Options still runs from the palette.
-- Label, note, copy locator and the baselines use the pointer's place from before the box opened.
-- The palette follows your light or dark system setting and nothing about it is stored.
-
-## Shortcuts used here
-
-| Keys | Action |
+| Keys | What it does |
 | --- | --- |
 | `Alt + Y` | open or close the command palette |
 | `Enter` | run the chosen action |
 | `Esc` | close the palette without running |
 
 The combos above are the defaults; every one of them can be rebound on the Options page.
+
+## Step by step and tips
+
+::: details Step by step and tips
+
+### Before you start
+
+- Smart Mark installed.
+- Open any normal web page.
+
+### Step by step
+
+1. Press `Alt + Y`. A search box opens near the top of the page.
+2. Type part of an action's name or group, or a key such as `alt+z`. Names appear in your Smart Mark language.
+3. Move with the arrow keys and press `Enter` to run the action, or click a row. The box closes.
+4. `Esc`, a click outside the box, or `Alt + Y` again closes it without running anything. When nothing matches, it says No command matches.
+
+### What the list shows
+
+- Every action that works on a page, with its group and its current key. Actions with no key are in the list too; this is the easy way to run Save as auto-mark rule, Forget saved markers and Discard recording.
+- An action that cannot run right now is greyed out with the reason (Nothing to undo, No markers on this page, No recorded steps, and similar). The arrow keys skip it.
+- The 20 slot rows appear only when your words match them.
+- Left out: the popup key (it belongs to Chrome), `Esc`, the palette itself, and actions that need the pointer position to aim, such as marking the hovered element.
+
+### Good to know
+
+- While the box is open it takes every key and click: the page sees no typed key, and a click on a row, or the second click of a double click on it, never marks or hides what is under it. The current mode stays on.
+- An action run from the palette goes through the same checks as its key. A site you switched off stays off, but a shortcut you switched off in Options still runs from the palette.
+- Label, note, copy locator and the baselines use the pointer's place from before the box opened.
+- The palette follows your light or dark system setting and nothing about it is stored.
+
+:::

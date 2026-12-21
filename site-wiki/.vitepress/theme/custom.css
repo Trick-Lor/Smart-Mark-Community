@@ -215,6 +215,32 @@ html[data-sm-theme="vscode"] {
   --sm-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.36);
 }
 
+/* Before / after pictures of a guide page: side by side, stacked on a narrow screen */
+.vp-doc .sm-before-after {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 16px 0;
+}
+.vp-doc .sm-before-after figure {
+  margin: 0;
+}
+.vp-doc .sm-before-after img {
+  width: 100%;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+}
+.vp-doc .sm-before-after figcaption {
+  margin-top: 4px;
+  font-weight: 600;
+  text-align: center;
+}
+@media (max-width: 640px) {
+  .vp-doc .sm-before-after {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Display type: headings, site title and sidebar group titles follow the theme */
 .vp-doc h1,
 .vp-doc h2,

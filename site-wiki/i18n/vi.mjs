@@ -16,9 +16,12 @@ export const SITE_VI = {
 /** Fixed page labels used by the generators. */
 export const LABELS_VI = {
     beforeYouStart : "Trước khi bắt đầu",
-    shortcuts      : "Phím tắt dùng trong bài",
+    shortcuts      : "Dùng nhanh",
     keys           : "Phím",
-    action         : "Tác dụng",
+    action         : "Làm gì",
+    beforeShot     : "Trước",
+    afterShot      : "Sau",
+    details        : "Từng bước và mẹo",
     videoSoon      : "Video sẽ có sớm.",
     sinceNote      : "Có từ Smart Mark {version}. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.",
     rebindNote     : "Các tổ hợp phím trên là mặc định; bạn có thể đổi từng phím trong trang Options.",
