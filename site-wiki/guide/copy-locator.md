@@ -7,8 +7,13 @@ description: "Point at a marker or an element and copy one line that a test can 
 
 Point at a marker or an element and copy one line that a test can use to find it again: a Playwright assertion, a Playwright locator, a CSS selector or an XPath.
 
-::: info
-Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
+::: warning Keys off by default
+1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
+2. Tick the row of each key in the table below. It works at once, no reload.
+
+Or skip the keys: open the command palette (`Alt + Y`), type the tool's name, press `Enter`.
+
+Needs Smart Mark 1.1.0 or later.
 :::
 
 <div class="sm-before-after">
@@ -30,7 +35,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 | --- | --- |
 | `Ctrl + Shift + Alt + L` | copy a locator for the marker or element under the pointer |
 
-These keys start switched off. Switch them on in Options > `Keyboard Shortcuts`, or run the tool from the command palette (`Alt + Y`).
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 

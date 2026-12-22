@@ -7,8 +7,13 @@ description: "Click through a page and Smart Mark turns what you do into numbere
 
 Click through a page and Smart Mark turns what you do into numbered markers and test steps. Export them as files for a test, or import a recording file and see its steps as markers on the page.
 
-::: info
-Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
+::: warning Keys off by default
+1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
+2. Tick the row of each key in the table below. It works at once, no reload.
+
+Or skip the keys: open the command palette (`Alt + Y`), type the tool's name, press `Enter`.
+
+Needs Smart Mark 1.1.0 or later.
 :::
 
 <div class="sm-before-after">
@@ -33,7 +38,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 | `Ctrl + Shift + Alt + I` | import a recording file; its steps become numbered markers |
 | `Esc` | stop recording |
 
-These keys start switched off. Switch them on in Options > `Keyboard Shortcuts`, or run the tool from the command palette (`Alt + Y`).
+The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
 ## Step by step and tips
 

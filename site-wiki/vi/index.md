@@ -114,22 +114,37 @@ Bôi đen một đoạn chữ, chuột phải, rồi đánh dấu đúng đoạn
 
 [Hướng dẫn đầy đủ: Đánh dấu chữ đã bôi đen](/vi/guide/mark-text)
 
-### Chế độ Arrow và Redact {#arrow-redact}
+### Chế độ Arrow {#arrow-mode}
 
-Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ hay hộp đặc. Cả hai vẽ bằng một lần kéo và là marker bình thường: hoàn tác, ô lưu và ảnh chụp màn hình đối xử với chúng như mọi marker khác.
+Chỉ vào một thứ bằng mũi tên: kéo một lần từ điểm đầu tới đầu mũi tên. Mũi tên là marker bình thường, nên hoàn tác, ô lưu và ảnh chụp màn hình đối xử với nó như mọi marker khác.
 
-<img class="sm-demo" src="/media/arrow-redact.gif" alt="Chế độ Arrow và Redact" loading="lazy" decoding="async">
+<img class="sm-demo" src="/media/arrow-mode.gif" alt="Chế độ Arrow" loading="lazy" decoding="async">
 
 | Phím | Làm gì |
 | --- | --- |
 | `Alt + R` | bật / tắt chế độ Arrow (kéo để vẽ) |
-| `Alt + B` | bật / tắt chế độ Redact (kéo để che) |
-| `Ctrl + Shift + X` | bấm để xóa một mũi tên hay một vùng Redact |
+| `Ctrl + Shift + X` | bấm để xóa một mũi tên |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
 _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
-[Hướng dẫn đầy đủ: Chế độ Arrow và Redact](/vi/guide/arrow-redact)
+[Hướng dẫn đầy đủ: Chế độ Arrow](/vi/guide/arrow-mode)
+
+### Chế độ Redact {#redact-mode}
+
+Che một thứ bằng vùng làm mờ hoặc hộp đặc: kéo một lần lên nó. Hộp che nó trên trang và trong mọi ảnh Smart Mark tạo ra.
+
+<img class="sm-demo" src="/media/redact-mode.gif" alt="Chế độ Redact" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
+| --- | --- |
+| `Alt + B` | bật / tắt chế độ Redact (kéo để che) |
+| `Ctrl + Shift + X` | bấm để xóa một vùng Redact |
+| `Esc` | bỏ nét đang kéo và thoát chế độ |
+
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
+
+[Hướng dẫn đầy đủ: Chế độ Redact](/vi/guide/redact-mode)
 
 ### Chế độ Edit: di chuyển và đổi cỡ {#edit-mode}
 

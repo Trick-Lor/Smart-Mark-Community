@@ -7,8 +7,13 @@ description: "Bạn cứ thao tác trên trang, Smart Mark biến những gì b�
 
 Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thành marker đánh số và các bước test. Xuất chúng ra file cho bài test, hoặc nhập một file ghi lại và xem các bước của nó thành marker trên trang.
 
-::: info
-Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
+::: warning Phím tắt sẵn
+1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
+2. Tick dòng của từng phím trong bảng bên dưới. Có tác dụng ngay, không cần tải lại trang.
+
+Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
+
+Cần Smart Mark 1.1.0 trở lên.
 :::
 
 <div class="sm-before-after">
@@ -33,7 +38,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Ctrl + Shift + Alt + I` | nhập một file ghi lại; các bước của nó thành marker đánh số |
 | `Esc` | dừng ghi |
 
-Các phím này tắt sẵn. Bật trong Options > `Phím tắt` (Keyboard Shortcuts), hoặc chạy công cụ từ bảng lệnh (`Alt + Y`).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 

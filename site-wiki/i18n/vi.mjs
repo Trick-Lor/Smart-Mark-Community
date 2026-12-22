@@ -26,7 +26,13 @@ export const LABELS_VI = {
     videoSoon      : "Video sẽ có sớm.",
     sinceNote      : "Có từ Smart Mark {version}. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.",
     rebindNote     : "Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).",
-    keysOffNote    : "Các phím này tắt sẵn. Bật trong Options > {{ui:UI_SECTION_SHORTCUTS}}, hoặc chạy công cụ từ bảng lệnh (`Alt + Y`).",
+    keysOffTitle   : "Phím tắt sẵn",
+    keysOffSteps   : [
+        "Mở Options (`Ctrl + Alt + ,`) > {{ui:UI_SECTION_SHORTCUTS}}.",
+        "Tick dòng của từng phím trong bảng bên dưới. Có tác dụng ngay, không cần tải lại trang.",
+        "Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`."
+    ],
+    keysOffSince   : "Cần Smart Mark {version} trở lên.",
     keysOffShort   : "Phím tắt sẵn: bật trong Options > {{ui:UI_SECTION_SHORTCUTS}}.",
     groups         : {
         mark     : "Đánh dấu",
@@ -38,7 +44,6 @@ export const LABELS_VI = {
     },
     nav            : {
         "mark-text"         : "Chữ đã bôi đen",
-        "arrow-redact"      : "Arrow và Redact",
         "edit-mode"         : "Chế độ Edit",
         "labels-notes-steps": "Nhãn và số bước",
         "marker-palette"    : "Màu marker",
@@ -389,8 +394,8 @@ export const FEATURES_VI = {
                 heading: "Từng bước",
                 lines: [
                     "1. Bôi đen đoạn chữ bằng chuột.",
-                    "2. Chuột phải lên đó và mở mục Smart Mark.",
-                    "3. Chọn Đánh dấu chữ: khung bao (một marker quanh đoạn chữ) hoặc Đánh dấu chữ: tô từng dòng (mỗi dòng một dải màu).",
+                    "2. Chuột phải lên đó và chọn mục Smart Mark. Tên mục cho biết nó sẽ làm gì, lúc đầu là Đánh dấu chữ: khung bao (một marker quanh đoạn chữ).",
+                    "3. Muốn tô một dải màu lên từng dòng thì đổi kiểu mặc định một lần: Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_TEXT}} > {{ui:UI_TEXT_STYLE_LABEL}}. Khi đó mục sẽ ghi Đánh dấu chữ: tô từng dòng.",
                     "4. Đoạn chữ được đánh dấu, vùng bôi đen tự bỏ, và một toast xác nhận."
                 ]
             },
@@ -399,7 +404,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Lệnh Đánh dấu chữ đã bôi đen mặc định chưa có phím tắt. Gán phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, ví dụ `Alt + I`.",
                     "- Phím tắt dùng kiểu mặc định: Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_TEXT}} > {{ui:UI_TEXT_STYLE_LABEL}} ({{ui:LABEL_TEXT_STYLE_BOX}} hoặc {{ui:LABEL_TEXT_STYLE_LINES}}).",
-                    "- Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+I)."
+                    "- Khi đã gán, mục chuột phải hiện luôn phím đó, ví dụ Smart Mark - Đánh dấu chữ: khung bao (Alt+I)."
                 ]
             },
             {
@@ -466,9 +471,9 @@ export const FEATURES_VI = {
         ],
         shortcutDescs: ["viết nhãn lên marker đang trỏ (hoặc marker mới nhất)", "viết ghi chú lên marker đang trỏ (hoặc marker mới nhất)", "bật / tắt đánh số bước", "bỏ nhãn hoặc ghi chú đang sửa"]
     },
-    "arrow-redact": {
-        title  : "Chế độ Arrow và Redact",
-        summary: "Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ hay hộp đặc. Cả hai vẽ bằng một lần kéo và là marker bình thường: hoàn tác, ô lưu và ảnh chụp màn hình đối xử với chúng như mọi marker khác.",
+    "arrow-mode": {
+        title  : "Chế độ Arrow",
+        summary: "Chỉ vào một thứ bằng mũi tên: kéo một lần từ điểm đầu tới đầu mũi tên. Mũi tên là marker bình thường, nên hoàn tác, ô lưu và ảnh chụp màn hình đối xử với nó như mọi marker khác.",
         before : BEFORE_COMMON,
         sections: [
             {
@@ -481,6 +486,23 @@ export const FEATURES_VI = {
                     "5. Mũi tên lấy màu, độ dày và kiểu nét hiện tại của marker. {{ui:UI_ARROW_HEAD_LABEL}} trong Options > {{ui:UI_SECTION_MARKER_CONFIG}} quyết định đầu mũi tên: {{ui:UI_ARROW_HEAD_END}} (mặc định), {{ui:UI_ARROW_HEAD_BOTH}} hoặc {{ui:UI_ARROW_HEAD_NONE}}. Mũi tên giữ nguyên kiểu lúc nó được vẽ."
                 ]
             },
+            {
+                heading: "Dùng như mọi marker",
+                lines: [
+                    "- `Ctrl + Z` hoàn tác, `Ctrl + Y` làm lại. `Ctrl + Shift + X`, rồi click, xóa một cái; `Ctrl + Shift + Alt + X` xóa mọi marker Free Draw, kể cả mũi tên và vùng Redact; `Ctrl + Shift + Alt + D` dọn sạch trang. Khi trên trang không có marker Free Draw, mũi tên hay vùng Redact nào, `Ctrl + Shift + X` và `Ctrl + Shift + Alt + X` không làm gì và được nhường cho trang.",
+                    "- Ô lưu, profile và ảnh chụp màn hình đều có mũi tên.",
+                    "- Mũi tên có thể mang nhãn (`Alt + L`); nó không nhận số bước.",
+                    "- Di chuyển, đổi cỡ hoặc chỉnh hướng nó trong chế độ Edit (xem Chế độ Edit: di chuyển và đổi cỡ)."
+                ]
+            }
+        ],
+        shortcutDescs: ["bật / tắt chế độ Arrow (kéo để vẽ)", "bấm để xóa một mũi tên", "bỏ nét đang kéo và thoát chế độ"]
+    },
+    "redact-mode": {
+        title  : "Chế độ Redact",
+        summary: "Che một thứ bằng vùng làm mờ hoặc hộp đặc: kéo một lần lên nó. Hộp che nó trên trang và trong mọi ảnh Smart Mark tạo ra.",
+        before : BEFORE_COMMON,
+        sections: [
             {
                 heading: "Che bằng Redact",
                 lines: [
@@ -501,13 +523,13 @@ export const FEATURES_VI = {
                 heading: "Dùng như mọi marker",
                 lines: [
                     "- `Ctrl + Z` hoàn tác, `Ctrl + Y` làm lại. `Ctrl + Shift + X`, rồi click, xóa một cái; `Ctrl + Shift + Alt + X` xóa mọi marker Free Draw, kể cả mũi tên và vùng Redact; `Ctrl + Shift + Alt + D` dọn sạch trang. Khi trên trang không có marker Free Draw, mũi tên hay vùng Redact nào, `Ctrl + Shift + X` và `Ctrl + Shift + Alt + X` không làm gì và được nhường cho trang.",
-                    "- Ô lưu, profile và ảnh chụp màn hình đều có chúng.",
-                    "- Mũi tên có thể mang nhãn (`Alt + L`); mũi tên và vùng Redact đều không nhận số bước.",
-                    "- Di chuyển, đổi cỡ hoặc chỉnh hướng chúng trong chế độ Edit (xem Chế độ Edit: di chuyển và đổi cỡ)."
+                    "- Ô lưu, profile và ảnh chụp màn hình đều có vùng Redact.",
+                    "- Vùng Redact không nhận số bước.",
+                    "- Di chuyển hoặc đổi cỡ nó trong chế độ Edit (xem Chế độ Edit: di chuyển và đổi cỡ)."
                 ]
             }
         ],
-        shortcutDescs: ["bật / tắt chế độ Arrow (kéo để vẽ)", "bật / tắt chế độ Redact (kéo để che)", "bấm để xóa một mũi tên hay một vùng Redact", "bỏ nét đang kéo và thoát chế độ"]
+        shortcutDescs: ["bật / tắt chế độ Redact (kéo để che)", "bấm để xóa một vùng Redact", "bỏ nét đang kéo và thoát chế độ"]
     },
     "edit-mode": {
         title  : "Chế độ Edit: di chuyển và đổi cỡ",

@@ -114,22 +114,37 @@ Select some text, right-click it, and mark exactly that text: as one box around 
 
 [Full guide: Mark Selected Text](/guide/mark-text)
 
-### Arrow and Redact Modes {#arrow-redact}
+### Arrow Mode {#arrow-mode}
 
-Point at something with an arrow, or hide something with a blur or a solid box. Both are drawn with one drag and are ordinary markers: undo, slots and the screenshot export treat them like any other.
+Point at something with an arrow: one drag from the start to the tip. An arrow is an ordinary marker, so undo, slots and the screenshot export treat it like any other.
 
-<img class="sm-demo" src="/media/arrow-redact.gif" alt="Arrow and Redact Modes" loading="lazy" decoding="async">
+<img class="sm-demo" src="/media/arrow-mode.gif" alt="Arrow Mode" loading="lazy" decoding="async">
 
 | Keys | What it does |
 | --- | --- |
 | `Alt + R` | turn Arrow mode on or off (drag to draw) |
-| `Alt + B` | turn Redact mode on or off (drag to cover) |
-| `Ctrl + Shift + X` | click to remove an arrow or a redaction |
+| `Ctrl + Shift + X` | click to remove an arrow |
 | `Esc` | drop the drag in progress and leave the mode |
 
 _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
-[Full guide: Arrow and Redact Modes](/guide/arrow-redact)
+[Full guide: Arrow Mode](/guide/arrow-mode)
+
+### Redact Mode {#redact-mode}
+
+Hide something with a blur or a solid box: one drag over it. The box covers it on the page and in every picture Smart Mark makes.
+
+<img class="sm-demo" src="/media/redact-mode.gif" alt="Redact Mode" loading="lazy" decoding="async">
+
+| Keys | What it does |
+| --- | --- |
+| `Alt + B` | turn Redact mode on or off (drag to cover) |
+| `Ctrl + Shift + X` | click to remove a redaction |
+| `Esc` | drop the drag in progress and leave the mode |
+
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
+
+[Full guide: Redact Mode](/guide/redact-mode)
 
 ### Edit Mode: Move and Resize {#edit-mode}
 

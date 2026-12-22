@@ -29,8 +29,12 @@
           "link": "/guide/mark-text"
         },
         {
-          "text": "Arrow and Redact",
-          "link": "/guide/arrow-redact"
+          "text": "Arrow Mode",
+          "link": "/guide/arrow-mode"
+        },
+        {
+          "text": "Redact Mode",
+          "link": "/guide/redact-mode"
         },
         {
           "text": "Edit Mode",
@@ -167,8 +171,12 @@
           "link": "/vi/guide/mark-text"
         },
         {
-          "text": "Arrow và Redact",
-          "link": "/vi/guide/arrow-redact"
+          "text": "Chế độ Arrow",
+          "link": "/vi/guide/arrow-mode"
+        },
+        {
+          "text": "Chế độ Redact",
+          "link": "/vi/guide/redact-mode"
         },
         {
           "text": "Chế độ Edit",

@@ -7,8 +7,13 @@ description: "Đặt marker lệch một chút?"
 
 Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xóa rồi vẽ lại.
 
-::: info
-Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
+::: warning Phím tắt sẵn
+1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
+2. Tick dòng của từng phím trong bảng bên dưới. Có tác dụng ngay, không cần tải lại trang.
+
+Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
+
+Cần Smart Mark 1.1.0 trở lên.
 :::
 
 <div class="sm-before-after">
@@ -32,7 +37,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Ctrl + Z` | hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi |
 | `Esc` | thoát chế độ Edit |
 
-Các phím này tắt sẵn. Bật trong Options > `Phím tắt` (Keyboard Shortcuts), hoặc chạy công cụ từ bảng lệnh (`Alt + Y`).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
 ## Từng bước và mẹo
 
