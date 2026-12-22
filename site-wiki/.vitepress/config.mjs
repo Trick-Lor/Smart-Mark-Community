@@ -117,7 +117,7 @@ export default defineConfig({
               button: { buttonText: "Tìm kiếm", buttonAriaLabel: "Tìm kiếm" },
               modal: {
                 displayDetails: "Hiện chi tiết",
-                resetButtonTitle: "Xoá ô tìm kiếm",
+                resetButtonTitle: "Xóa ô tìm kiếm",
                 backButtonTitle: "Đóng",
                 noResultsText: "Không có kết quả cho",
                 footer: {
