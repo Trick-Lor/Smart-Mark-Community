@@ -29,10 +29,11 @@ export const LABELS_VI = {
     keysOffTitle   : "Phím tắt sẵn",
     keysOffSteps   : [
         "Mở Options (`Ctrl + Alt + ,`) > {{ui:UI_SECTION_SHORTCUTS}}.",
-        "Tick dòng của từng phím trong bảng bên dưới. Có tác dụng ngay, không cần tải lại trang.",
+        "Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.",
         "Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`."
     ],
     keysOffSince   : "Cần Smart Mark {version} trở lên.",
+    keysOffAlt     : "Các dòng cần tick trong Options, mục Phím tắt",
     keysOffShort   : "Phím tắt sẵn: bật trong Options > {{ui:UI_SECTION_SHORTCUTS}}.",
     groups         : {
         mark     : "Đánh dấu",

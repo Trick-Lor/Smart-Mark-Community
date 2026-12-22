@@ -9,7 +9,9 @@ Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn. Về sau, so 
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick dòng của từng phím trong bảng bên dưới. Có tác dụng ngay, không cần tải lại trang.
+2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.
+
+![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/visual-compare.vi.png)
 
 Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
 

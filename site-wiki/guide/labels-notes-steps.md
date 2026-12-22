@@ -9,7 +9,9 @@ Write a short label on a marker, attach a longer note to it, and number your mar
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the row of each key in the table below. It works at once, no reload.
+2. Tick the box in front of each row ringed in the picture. It works at once, no reload.
+
+![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/labels-notes-steps.en.png)
 
 Or skip the keys: open the command palette (`Alt + Y`), type the tool's name, press `Enter`.
 
