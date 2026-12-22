@@ -20,7 +20,7 @@ Smart Mark không có máy chủ, không analytics và không theo dõi. Thiết
 - [Kho cộng đồng trên GitHub](https://github.com/Trick-Lor/smart-mark-community)
 - [Báo lỗi hoặc góp ý](https://github.com/Trick-Lor/smart-mark-community/issues)
 - [Chính sách quyền riêng tư (tiếng Anh)](https://github.com/Trick-Lor/smart-mark-community/blob/main/privacy.md)
-- [Video giới thiệu trên YouTube](https://www.youtube.com/watch?v=6NlwbRJomok)
+- [Video giới thiệu trên YouTube](https://www.youtube.com/watch?v=iL5Mvub_Avs)
 
 ## Câu hỏi thường gặp {#faq}
 

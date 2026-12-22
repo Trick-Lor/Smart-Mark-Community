@@ -21,7 +21,7 @@ Outline elements, draw boxes, pick out blocks on pages that are one big picture,
 3. Hover an element and press `Shift + Z` - that is your first marker. Press `Esc` to exit.
 
 <div class="sm-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/6NlwbRJomok" title="Smart Mark demo" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/iL5Mvub_Avs" title="Smart Mark demo" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 ## Core features {#core-features}

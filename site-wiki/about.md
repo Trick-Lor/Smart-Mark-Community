@@ -20,7 +20,7 @@ Smart Mark has no server, no analytics and no tracking. Your settings and saved 
 - [Community repository on GitHub](https://github.com/Trick-Lor/smart-mark-community)
 - [Report a bug or suggest an idea](https://github.com/Trick-Lor/smart-mark-community/issues)
 - [Privacy policy](https://github.com/Trick-Lor/smart-mark-community/blob/main/privacy.md)
-- [Promo video on YouTube](https://www.youtube.com/watch?v=6NlwbRJomok)
+- [Promo video on YouTube](https://www.youtube.com/watch?v=iL5Mvub_Avs)
 
 ## Frequently asked questions {#faq}
 

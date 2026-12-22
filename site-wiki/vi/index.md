@@ -21,7 +21,7 @@ Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn h�
 3. Rê chuột lên một phần tử và nhấn `Shift + Z`: marker đầu tiên đã xong. Nhấn `Esc` để thoát.
 
 <div class="sm-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/6NlwbRJomok" title="Video giới thiệu Smart Mark" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/iL5Mvub_Avs" title="Video giới thiệu Smart Mark" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 ## Tính năng chính {#core-features}
