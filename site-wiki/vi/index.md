@@ -24,7 +24,7 @@ Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn h�
   <iframe src="https://www.youtube-nocookie.com/embed/iL5Mvub_Avs" title="Video giới thiệu Smart Mark" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 </div>
 
-## Tính năng chính {#core-features}
+## Đánh dấu {#mark}
 
 Mỗi mục bên dưới tóm tắt một tính năng; bấm liên kết ở cuối mục để xem hướng dẫn đầy đủ.
 
@@ -86,63 +86,6 @@ Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh ch�
 
 [Hướng dẫn đầy đủ: Chế độ Image](/vi/guide/image-marking)
 
-## Tính năng nhỏ {#smaller-features}
-
-### Hình dạng và cách ôm {#shape-and-fit}
-
-Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ôm sát mục tiêu ngay bằng bàn phím. Thay đổi áp dụng cho các marker bạn vẽ tiếp theo, ở mọi chế độ đánh dấu.
-
-<img class="sm-demo" src="/media/shape-and-fit.gif" alt="Hình dạng và cách ôm" loading="lazy" decoding="async">
-
-| Phím | Làm gì |
-| --- | --- |
-| `Alt + O` | xoay vòng hình dạng: `Chữ nhật` (Rectangle), `Oval`, `Thoi` (Diamond) |
-| `Alt + W` | xoay vòng cách ôm: `Inscribe`, `Median`, `Circumscribe` |
-| `Alt + =` | lề +5 px (thô) |
-| `Alt + -` | lề -5 px (thô) |
-
-[Hướng dẫn đầy đủ: Hình dạng và cách ôm](/vi/guide/shape-and-fit)
-
-### Lưu và nạp bố cục {#save-and-load}
-
-Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.
-
-<img class="sm-demo" src="/media/save-and-load.gif" alt="Lưu và nạp bố cục" loading="lazy" decoding="async">
-
-| Phím | Làm gì |
-| --- | --- |
-| `Ctrl + Shift + Alt + 0-9` | lưu marker hiện tại vào ô N |
-| `Alt + 0-9` | nạp marker từ ô N (thay thế hiện tại) |
-
-[Hướng dẫn đầy đủ: Lưu và nạp bố cục](/vi/guide/save-and-load)
-
-### Hoàn tác và làm lại {#history}
-
-Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay chỉ cách một phím bấm.
-
-<img class="sm-demo" src="/media/history.gif" alt="Hoàn tác và làm lại" loading="lazy" decoding="async">
-
-| Phím | Làm gì |
-| --- | --- |
-| `Ctrl + Z` | hoàn tác thao tác marker vừa rồi |
-| `Ctrl + Y` | làm lại thao tác vừa hoàn tác |
-
-[Hướng dẫn đầy đủ: Hoàn tác và làm lại](/vi/guide/history)
-
-### Xóa marker {#cleanup}
-
-Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.
-
-<img class="sm-demo" src="/media/cleanup.gif" alt="Xóa marker" loading="lazy" decoding="async">
-
-| Phím | Làm gì |
-| --- | --- |
-| `Ctrl + Shift + D` | bấm để xóa một marker bất kỳ |
-| `Ctrl + Shift + Alt + D` | xóa mọi marker trên trang |
-| `Esc` | thoát chế độ xóa |
-
-[Hướng dẫn đầy đủ: Xóa marker](/vi/guide/cleanup)
-
 ### Chế độ Hide Layer {#hide-layer}
 
 Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xóa.
@@ -170,21 +113,6 @@ Bôi đen một đoạn chữ, chuột phải, rồi đánh dấu đúng đoạn
 | `Ctrl + Alt + ,` | mở trang Options để gán phím |
 
 [Hướng dẫn đầy đủ: Đánh dấu chữ đã bôi đen](/vi/guide/mark-text)
-
-### Nhãn, ghi chú và số bước {#labels-notes-steps}
-
-Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đánh số marker 1, 2, 3 để trang đọc như một danh sách các bước. Rất tiện cho báo lỗi và bài hướng dẫn.
-
-<img class="sm-demo" src="/media/labels-notes-steps.gif" alt="Nhãn, ghi chú và số bước" loading="lazy" decoding="async">
-
-| Phím | Làm gì |
-| --- | --- |
-| `Alt + L` | viết nhãn lên marker đang trỏ (hoặc marker mới nhất) |
-| `Alt + M` | viết ghi chú lên marker đang trỏ (hoặc marker mới nhất) |
-| `Alt + N` | bật / tắt đánh số bước |
-| `Esc` | bỏ nhãn hoặc ghi chú đang sửa |
-
-[Hướng dẫn đầy đủ: Nhãn, ghi chú và số bước](/vi/guide/labels-notes-steps)
 
 ### Chế độ Arrow và Redact {#arrow-redact}
 
@@ -215,6 +143,23 @@ Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ h
 
 [Hướng dẫn đầy đủ: Chế độ Edit: di chuyển và đổi cỡ](/vi/guide/edit-mode)
 
+## Giải thích {#explain}
+
+### Nhãn, ghi chú và số bước {#labels-notes-steps}
+
+Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đánh số marker 1, 2, 3 để trang đọc như một danh sách các bước. Rất tiện cho báo lỗi và bài hướng dẫn.
+
+<img class="sm-demo" src="/media/labels-notes-steps.gif" alt="Nhãn, ghi chú và số bước" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
+| --- | --- |
+| `Alt + L` | viết nhãn lên marker đang trỏ (hoặc marker mới nhất) |
+| `Alt + M` | viết ghi chú lên marker đang trỏ (hoặc marker mới nhất) |
+| `Alt + N` | bật / tắt đánh số bước |
+| `Esc` | bỏ nhãn hoặc ghi chú đang sửa |
+
+[Hướng dẫn đầy đủ: Nhãn, ghi chú và số bước](/vi/guide/labels-notes-steps)
+
 ### Bảng màu marker {#marker-palette}
 
 Đổi màu các marker kế tiếp bằng một phím hoặc một cú click: tám màu có sẵn có tên, cùng những màu tự chọn bạn dùng gần đây.
@@ -226,6 +171,35 @@ Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ h
 | `Alt + P` | đổi sang màu marker có sẵn kế tiếp |
 
 [Hướng dẫn đầy đủ: Bảng màu marker](/vi/guide/marker-palette)
+
+### Hình dạng và cách ôm {#shape-and-fit}
+
+Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ôm sát mục tiêu ngay bằng bàn phím. Thay đổi áp dụng cho các marker bạn vẽ tiếp theo, ở mọi chế độ đánh dấu.
+
+<img class="sm-demo" src="/media/shape-and-fit.gif" alt="Hình dạng và cách ôm" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
+| --- | --- |
+| `Alt + O` | xoay vòng hình dạng: `Chữ nhật` (Rectangle), `Oval`, `Thoi` (Diamond) |
+| `Alt + W` | xoay vòng cách ôm: `Inscribe`, `Median`, `Circumscribe` |
+| `Alt + =` | lề +5 px (thô) |
+| `Alt + -` | lề -5 px (thô) |
+
+[Hướng dẫn đầy đủ: Hình dạng và cách ôm](/vi/guide/shape-and-fit)
+
+## Chụp và xuất {#capture}
+
+### Chụp màn hình kèm marker {#screenshot-export}
+
+Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - sẵn sàng để dán vào báo cáo lỗi, tài liệu hay khung chat.
+
+<img class="sm-demo" src="/media/screenshot-export.gif" alt="Chụp màn hình kèm marker" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
+| --- | --- |
+| `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
+
+[Hướng dẫn đầy đủ: Chụp màn hình kèm marker](/vi/guide/screenshot-export)
 
 ### Crop, clipboard và độ trễ khi chụp {#crop-clipboard}
 
@@ -255,6 +229,48 @@ Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một ph�
 
 [Hướng dẫn đầy đủ: Xuất hướng dẫn từng bước](/vi/guide/guide-export)
 
+## Quản lý marker {#manage}
+
+### Hoàn tác và làm lại {#history}
+
+Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay chỉ cách một phím bấm.
+
+<img class="sm-demo" src="/media/history.gif" alt="Hoàn tác và làm lại" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
+| --- | --- |
+| `Ctrl + Z` | hoàn tác thao tác marker vừa rồi |
+| `Ctrl + Y` | làm lại thao tác vừa hoàn tác |
+
+[Hướng dẫn đầy đủ: Hoàn tác và làm lại](/vi/guide/history)
+
+### Xóa marker {#cleanup}
+
+Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.
+
+<img class="sm-demo" src="/media/cleanup.gif" alt="Xóa marker" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
+| --- | --- |
+| `Ctrl + Shift + D` | bấm để xóa một marker bất kỳ |
+| `Ctrl + Shift + Alt + D` | xóa mọi marker trên trang |
+| `Esc` | thoát chế độ xóa |
+
+[Hướng dẫn đầy đủ: Xóa marker](/vi/guide/cleanup)
+
+### Lưu và nạp bố cục {#save-and-load}
+
+Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.
+
+<img class="sm-demo" src="/media/save-and-load.gif" alt="Lưu và nạp bố cục" loading="lazy" decoding="async">
+
+| Phím | Làm gì |
+| --- | --- |
+| `Ctrl + Shift + Alt + 0-9` | lưu marker hiện tại vào ô N |
+| `Alt + 0-9` | nạp marker từ ô N (thay thế hiện tại) |
+
+[Hướng dẫn đầy đủ: Lưu và nạp bố cục](/vi/guide/save-and-load)
+
 ### Bám theo, giữ lại và tự đánh dấu {#keep-and-auto-mark}
 
 Cho marker sống lâu hơn trang: để chúng bám theo phần tử khi bố cục xê dịch, giữ marker của một trang cho lần ghé sau, hoặc lưu một quy tắc đánh dấu lại đúng các phần tử đó mỗi lần trang mở ra.
@@ -267,6 +283,8 @@ Cho marker sống lâu hơn trang: để chúng bám theo phần tử khi bố c
 | `Alt + Y` | mở bảng lệnh để chạy Quên marker đã lưu của trang này hoặc Lưu thành quy tắc tự đánh dấu (hai lệnh này không có phím mặc định) |
 
 [Hướng dẫn đầy đủ: Bám theo, giữ lại và tự đánh dấu](/vi/guide/keep-and-auto-mark)
+
+## Cho tester {#test}
 
 ### Chép locator {#copy-locator}
 
@@ -309,6 +327,8 @@ Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn. Về sau, so 
 
 [Hướng dẫn đầy đủ: So sánh trực quan](/vi/guide/visual-compare)
 
+## Tùy biến {#customize}
+
 ### Bảng lệnh {#command-palette}
 
 Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nhấn Enter. Mọi lệnh của Smart Mark nằm trong một danh sách tìm kiếm được, kể cả những lệnh không có phím tắt.
@@ -335,18 +355,6 @@ Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nh
 | `Ctrl + Alt + ,` | mở trang Options |
 
 [Hướng dẫn đầy đủ: Phím tắt tùy chỉnh](/vi/guide/custom-shortcuts)
-
-### Chụp màn hình kèm marker {#screenshot-export}
-
-Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - sẵn sàng để dán vào báo cáo lỗi, tài liệu hay khung chat.
-
-<img class="sm-demo" src="/media/screenshot-export.gif" alt="Chụp màn hình kèm marker" loading="lazy" decoding="async">
-
-| Phím | Làm gì |
-| --- | --- |
-| `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
-
-[Hướng dẫn đầy đủ: Chụp màn hình kèm marker](/vi/guide/screenshot-export)
 
 ### Khi gõ chữ và tắt theo site {#site-control}
 

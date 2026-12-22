@@ -24,7 +24,7 @@ Outline elements, draw boxes, pick out blocks on pages that are one big picture,
   <iframe src="https://www.youtube-nocookie.com/embed/iL5Mvub_Avs" title="Smart Mark demo" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 </div>
 
-## Core features {#core-features}
+## Mark {#mark}
 
 Each block below sums up one feature; the link at the end of a block opens its full guide.
 
@@ -86,63 +86,6 @@ When a page is one big image, a video, an SVG, or a screenshot, there is no elem
 
 [Full guide: Image Mode](/guide/image-marking)
 
-## Smaller features {#smaller-features}
-
-### Shape and Fit {#shape-and-fit}
-
-Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its target, on the fly with the keyboard. The change applies to the markers you draw next, in any marking mode.
-
-<img class="sm-demo" src="/media/shape-and-fit.gif" alt="Shape and Fit" loading="lazy" decoding="async">
-
-| Keys | What it does |
-| --- | --- |
-| `Alt + O` | cycle shape: `Rectangle`, `Oval`, `Diamond` |
-| `Alt + W` | cycle fit: `Inscribe`, `Median`, `Circumscribe` |
-| `Alt + =` | offset +5 px (coarse) |
-| `Alt + -` | offset -5 px (coarse) |
-
-[Full guide: Shape and Fit](/guide/shape-and-fit)
-
-### Save and Load Layouts {#save-and-load}
-
-Save the markers on a page into a numbered slot, then restore them any time - 10 slots in total, shared by every page. Great for reusable review checklists or coming back to a page later.
-
-<img class="sm-demo" src="/media/save-and-load.gif" alt="Save and Load Layouts" loading="lazy" decoding="async">
-
-| Keys | What it does |
-| --- | --- |
-| `Ctrl + Shift + Alt + 0-9` | save current markers to slot N |
-| `Alt + 0-9` | load markers from slot N (replaces current) |
-
-[Full guide: Save and Load Layouts](/guide/save-and-load)
-
-### Undo and Redo {#history}
-
-Step backward and forward through your marking actions, so a mistake is never more than one keypress away.
-
-<img class="sm-demo" src="/media/history.gif" alt="Undo and Redo" loading="lazy" decoding="async">
-
-| Keys | What it does |
-| --- | --- |
-| `Ctrl + Z` | undo the last marker action |
-| `Ctrl + Y` | redo the last undone action |
-
-[Full guide: Undo and Redo](/guide/history)
-
-### Remove Markers {#cleanup}
-
-Remove one marker by clicking it, or clear the whole page at once - works across every marking mode.
-
-<img class="sm-demo" src="/media/cleanup.gif" alt="Remove Markers" loading="lazy" decoding="async">
-
-| Keys | What it does |
-| --- | --- |
-| `Ctrl + Shift + D` | click to remove any single marker |
-| `Ctrl + Shift + Alt + D` | remove all markers on the page |
-| `Esc` | exit remove mode |
-
-[Full guide: Remove Markers](/guide/cleanup)
-
 ### Hide Layer Mode {#hide-layer}
 
 A cookie banner, a sticky header, or a popup covers what you want to mark? Hide it with one click, mark what is under it, and bring it back when you are done. Nothing on the page is deleted.
@@ -170,21 +113,6 @@ Select some text, right-click it, and mark exactly that text: as one box around 
 | `Ctrl + Alt + ,` | open the Options page to bind the shortcut |
 
 [Full guide: Mark Selected Text](/guide/mark-text)
-
-### Labels, Notes and Steps {#labels-notes-steps}
-
-Write a short label on a marker, attach a longer note to it, and number your markers 1, 2, 3 so a page reads as a list of steps. Handy for bug reports and how-to pages.
-
-<img class="sm-demo" src="/media/labels-notes-steps.gif" alt="Labels, Notes and Steps" loading="lazy" decoding="async">
-
-| Keys | What it does |
-| --- | --- |
-| `Alt + L` | write a label on the marker under the pointer (or the newest marker) |
-| `Alt + M` | write a note on the marker under the pointer (or the newest marker) |
-| `Alt + N` | step numbers on or off |
-| `Esc` | drop the label or note you are editing |
-
-[Full guide: Labels, Notes and Steps](/guide/labels-notes-steps)
 
 ### Arrow and Redact Modes {#arrow-redact}
 
@@ -215,6 +143,23 @@ Placed a marker a little off? Switch on Edit mode, then drag the marker to move 
 
 [Full guide: Edit Mode: Move and Resize](/guide/edit-mode)
 
+## Explain {#explain}
+
+### Labels, Notes and Steps {#labels-notes-steps}
+
+Write a short label on a marker, attach a longer note to it, and number your markers 1, 2, 3 so a page reads as a list of steps. Handy for bug reports and how-to pages.
+
+<img class="sm-demo" src="/media/labels-notes-steps.gif" alt="Labels, Notes and Steps" loading="lazy" decoding="async">
+
+| Keys | What it does |
+| --- | --- |
+| `Alt + L` | write a label on the marker under the pointer (or the newest marker) |
+| `Alt + M` | write a note on the marker under the pointer (or the newest marker) |
+| `Alt + N` | step numbers on or off |
+| `Esc` | drop the label or note you are editing |
+
+[Full guide: Labels, Notes and Steps](/guide/labels-notes-steps)
+
 ### Marker Color Palette {#marker-palette}
 
 Change the color of your next markers with one key or one click: eight named presets, plus the custom colors you used last.
@@ -226,6 +171,35 @@ Change the color of your next markers with one key or one click: eight named pre
 | `Alt + P` | next marker color preset |
 
 [Full guide: Marker Color Palette](/guide/marker-palette)
+
+### Shape and Fit {#shape-and-fit}
+
+Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its target, on the fly with the keyboard. The change applies to the markers you draw next, in any marking mode.
+
+<img class="sm-demo" src="/media/shape-and-fit.gif" alt="Shape and Fit" loading="lazy" decoding="async">
+
+| Keys | What it does |
+| --- | --- |
+| `Alt + O` | cycle shape: `Rectangle`, `Oval`, `Diamond` |
+| `Alt + W` | cycle fit: `Inscribe`, `Median`, `Circumscribe` |
+| `Alt + =` | offset +5 px (coarse) |
+| `Alt + -` | offset -5 px (coarse) |
+
+[Full guide: Shape and Fit](/guide/shape-and-fit)
+
+## Capture {#capture}
+
+### Screenshot with Markers {#screenshot-export}
+
+Download a PNG of the page with your markers drawn on it - ready to paste into a bug report, a document, or a chat.
+
+<img class="sm-demo" src="/media/screenshot-export.gif" alt="Screenshot with Markers" loading="lazy" decoding="async">
+
+| Keys | What it does |
+| --- | --- |
+| `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
+
+[Full guide: Screenshot with Markers](/guide/screenshot-export)
 
 ### Crop, Clipboard and Capture Delay {#crop-clipboard}
 
@@ -255,6 +229,48 @@ Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown 
 
 [Full guide: Step-by-step Guide Export](/guide/guide-export)
 
+## Manage markers {#manage}
+
+### Undo and Redo {#history}
+
+Step backward and forward through your marking actions, so a mistake is never more than one keypress away.
+
+<img class="sm-demo" src="/media/history.gif" alt="Undo and Redo" loading="lazy" decoding="async">
+
+| Keys | What it does |
+| --- | --- |
+| `Ctrl + Z` | undo the last marker action |
+| `Ctrl + Y` | redo the last undone action |
+
+[Full guide: Undo and Redo](/guide/history)
+
+### Remove Markers {#cleanup}
+
+Remove one marker by clicking it, or clear the whole page at once - works across every marking mode.
+
+<img class="sm-demo" src="/media/cleanup.gif" alt="Remove Markers" loading="lazy" decoding="async">
+
+| Keys | What it does |
+| --- | --- |
+| `Ctrl + Shift + D` | click to remove any single marker |
+| `Ctrl + Shift + Alt + D` | remove all markers on the page |
+| `Esc` | exit remove mode |
+
+[Full guide: Remove Markers](/guide/cleanup)
+
+### Save and Load Layouts {#save-and-load}
+
+Save the markers on a page into a numbered slot, then restore them any time - 10 slots in total, shared by every page. Great for reusable review checklists or coming back to a page later.
+
+<img class="sm-demo" src="/media/save-and-load.gif" alt="Save and Load Layouts" loading="lazy" decoding="async">
+
+| Keys | What it does |
+| --- | --- |
+| `Ctrl + Shift + Alt + 0-9` | save current markers to slot N |
+| `Alt + 0-9` | load markers from slot N (replaces current) |
+
+[Full guide: Save and Load Layouts](/guide/save-and-load)
+
 ### Follow, Keep and Auto-mark {#keep-and-auto-mark}
 
 Make markers outlast the page: let them follow their element when the layout shifts, keep a page's markers for your next visit, or save a rule that marks the same elements every time a page opens.
@@ -267,6 +283,8 @@ Make markers outlast the page: let them follow their element when the layout shi
 | `Alt + Y` | open the command palette to run Forget the saved markers of this page or Save as auto-mark rule (neither has a default key) |
 
 [Full guide: Follow, Keep and Auto-mark](/guide/keep-and-auto-mark)
+
+## For testers {#test}
 
 ### Copy Locator {#copy-locator}
 
@@ -309,6 +327,8 @@ Save a picture of a marked region as a baseline. Later, compare the region with 
 
 [Full guide: Visual Compare](/guide/visual-compare)
 
+## Customize {#customize}
+
 ### Command Palette {#command-palette}
 
 Forgot a key? Press one key, type a few letters of the action and press Enter. Every Smart Mark action is in one searchable list, including those that have no shortcut.
@@ -335,18 +355,6 @@ Set the key combos that fit your hands from the Options page - no reload needed.
 | `Ctrl + Alt + ,` | open the Options page |
 
 [Full guide: Custom Shortcuts](/guide/custom-shortcuts)
-
-### Screenshot with Markers {#screenshot-export}
-
-Download a PNG of the page with your markers drawn on it - ready to paste into a bug report, a document, or a chat.
-
-<img class="sm-demo" src="/media/screenshot-export.gif" alt="Screenshot with Markers" loading="lazy" decoding="async">
-
-| Keys | What it does |
-| --- | --- |
-| `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
-
-[Full guide: Screenshot with Markers](/guide/screenshot-export)
 
 ### Typing and Site Access {#site-control}
 

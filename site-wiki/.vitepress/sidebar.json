@@ -1,7 +1,8 @@
 {
   "en": [
     {
-      "text": "Core features",
+      "text": "Mark",
+      "collapsed": false,
       "items": [
         {
           "text": "Element Mode",
@@ -18,20 +19,65 @@
         {
           "text": "Image Mode",
           "link": "/guide/image-marking"
+        },
+        {
+          "text": "Hide Layer Mode",
+          "link": "/guide/hide-layer"
+        },
+        {
+          "text": "Selected Text",
+          "link": "/guide/mark-text"
+        },
+        {
+          "text": "Arrow and Redact",
+          "link": "/guide/arrow-redact"
+        },
+        {
+          "text": "Edit Mode",
+          "link": "/guide/edit-mode"
         }
       ]
     },
     {
-      "text": "Smaller features",
+      "text": "Explain",
+      "collapsed": false,
       "items": [
+        {
+          "text": "Labels and Steps",
+          "link": "/guide/labels-notes-steps"
+        },
+        {
+          "text": "Colors",
+          "link": "/guide/marker-palette"
+        },
         {
           "text": "Shape and Fit",
           "link": "/guide/shape-and-fit"
+        }
+      ]
+    },
+    {
+      "text": "Capture",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Screenshot",
+          "link": "/guide/screenshot-export"
         },
         {
-          "text": "Save and Load Layouts",
-          "link": "/guide/save-and-load"
+          "text": "Crop and Clipboard",
+          "link": "/guide/crop-clipboard"
         },
+        {
+          "text": "Guide Export",
+          "link": "/guide/guide-export"
+        }
+      ]
+    },
+    {
+      "text": "Manage markers",
+      "collapsed": true,
+      "items": [
         {
           "text": "Undo and Redo",
           "link": "/guide/history"
@@ -41,67 +87,47 @@
           "link": "/guide/cleanup"
         },
         {
-          "text": "Hide Layer Mode",
-          "link": "/guide/hide-layer"
+          "text": "Save and Load",
+          "link": "/guide/save-and-load"
         },
         {
-          "text": "Mark Selected Text",
-          "link": "/guide/mark-text"
-        },
-        {
-          "text": "Labels, Notes and Steps",
-          "link": "/guide/labels-notes-steps"
-        },
-        {
-          "text": "Arrow and Redact Modes",
-          "link": "/guide/arrow-redact"
-        },
-        {
-          "text": "Edit Mode: Move and Resize",
-          "link": "/guide/edit-mode"
-        },
-        {
-          "text": "Marker Color Palette",
-          "link": "/guide/marker-palette"
-        },
-        {
-          "text": "Crop, Clipboard and Capture Delay",
-          "link": "/guide/crop-clipboard"
-        },
-        {
-          "text": "Step-by-step Guide Export",
-          "link": "/guide/guide-export"
-        },
-        {
-          "text": "Follow, Keep and Auto-mark",
+          "text": "Keep and Auto-mark",
           "link": "/guide/keep-and-auto-mark"
-        },
+        }
+      ]
+    },
+    {
+      "text": "For testers",
+      "collapsed": true,
+      "items": [
         {
           "text": "Copy Locator",
           "link": "/guide/copy-locator"
         },
         {
-          "text": "Record Mode and Recordings",
+          "text": "Record Mode",
           "link": "/guide/record-mode"
         },
         {
           "text": "Visual Compare",
           "link": "/guide/visual-compare"
-        },
+        }
+      ]
+    },
+    {
+      "text": "Customize",
+      "collapsed": true,
+      "items": [
         {
           "text": "Command Palette",
           "link": "/guide/command-palette"
         },
         {
-          "text": "Custom Shortcuts",
+          "text": "Shortcuts",
           "link": "/guide/custom-shortcuts"
         },
         {
-          "text": "Screenshot with Markers",
-          "link": "/guide/screenshot-export"
-        },
-        {
-          "text": "Typing and Site Access",
+          "text": "Site Access",
           "link": "/guide/site-control"
         }
       ]
@@ -113,7 +139,8 @@
   ],
   "vi": [
     {
-      "text": "Tính năng chính",
+      "text": "Đánh dấu",
+      "collapsed": false,
       "items": [
         {
           "text": "Chế độ Element",
@@ -130,20 +157,65 @@
         {
           "text": "Chế độ Image",
           "link": "/vi/guide/image-marking"
+        },
+        {
+          "text": "Chế độ Hide Layer",
+          "link": "/vi/guide/hide-layer"
+        },
+        {
+          "text": "Chữ đã bôi đen",
+          "link": "/vi/guide/mark-text"
+        },
+        {
+          "text": "Arrow và Redact",
+          "link": "/vi/guide/arrow-redact"
+        },
+        {
+          "text": "Chế độ Edit",
+          "link": "/vi/guide/edit-mode"
         }
       ]
     },
     {
-      "text": "Tính năng nhỏ",
+      "text": "Giải thích",
+      "collapsed": false,
       "items": [
+        {
+          "text": "Nhãn và số bước",
+          "link": "/vi/guide/labels-notes-steps"
+        },
+        {
+          "text": "Màu marker",
+          "link": "/vi/guide/marker-palette"
+        },
         {
           "text": "Hình dạng và cách ôm",
           "link": "/vi/guide/shape-and-fit"
+        }
+      ]
+    },
+    {
+      "text": "Chụp và xuất",
+      "collapsed": false,
+      "items": [
+        {
+          "text": "Chụp màn hình",
+          "link": "/vi/guide/screenshot-export"
         },
         {
-          "text": "Lưu và nạp bố cục",
-          "link": "/vi/guide/save-and-load"
+          "text": "Crop và clipboard",
+          "link": "/vi/guide/crop-clipboard"
         },
+        {
+          "text": "Xuất hướng dẫn",
+          "link": "/vi/guide/guide-export"
+        }
+      ]
+    },
+    {
+      "text": "Quản lý marker",
+      "collapsed": true,
+      "items": [
         {
           "text": "Hoàn tác và làm lại",
           "link": "/vi/guide/history"
@@ -153,67 +225,47 @@
           "link": "/vi/guide/cleanup"
         },
         {
-          "text": "Chế độ Hide Layer",
-          "link": "/vi/guide/hide-layer"
+          "text": "Lưu và nạp bố cục",
+          "link": "/vi/guide/save-and-load"
         },
         {
-          "text": "Đánh dấu chữ đã bôi đen",
-          "link": "/vi/guide/mark-text"
-        },
-        {
-          "text": "Nhãn, ghi chú và số bước",
-          "link": "/vi/guide/labels-notes-steps"
-        },
-        {
-          "text": "Chế độ Arrow và Redact",
-          "link": "/vi/guide/arrow-redact"
-        },
-        {
-          "text": "Chế độ Edit: di chuyển và đổi cỡ",
-          "link": "/vi/guide/edit-mode"
-        },
-        {
-          "text": "Bảng màu marker",
-          "link": "/vi/guide/marker-palette"
-        },
-        {
-          "text": "Crop, clipboard và độ trễ khi chụp",
-          "link": "/vi/guide/crop-clipboard"
-        },
-        {
-          "text": "Xuất hướng dẫn từng bước",
-          "link": "/vi/guide/guide-export"
-        },
-        {
-          "text": "Bám theo, giữ lại và tự đánh dấu",
+          "text": "Giữ lại và tự đánh dấu",
           "link": "/vi/guide/keep-and-auto-mark"
-        },
+        }
+      ]
+    },
+    {
+      "text": "Cho tester",
+      "collapsed": true,
+      "items": [
         {
           "text": "Chép locator",
           "link": "/vi/guide/copy-locator"
         },
         {
-          "text": "Chế độ Record và file ghi lại",
+          "text": "Chế độ Record",
           "link": "/vi/guide/record-mode"
         },
         {
           "text": "So sánh trực quan",
           "link": "/vi/guide/visual-compare"
-        },
+        }
+      ]
+    },
+    {
+      "text": "Tùy biến",
+      "collapsed": true,
+      "items": [
         {
           "text": "Bảng lệnh",
           "link": "/vi/guide/command-palette"
         },
         {
-          "text": "Phím tắt tùy chỉnh",
+          "text": "Phím tắt",
           "link": "/vi/guide/custom-shortcuts"
         },
         {
-          "text": "Chụp màn hình kèm marker",
-          "link": "/vi/guide/screenshot-export"
-        },
-        {
-          "text": "Khi gõ chữ và tắt theo site",
+          "text": "Tắt theo site",
           "link": "/vi/guide/site-control"
         }
       ]
