@@ -5,7 +5,7 @@ description: "Đặt marker lệch một chút?"
 
 # Chế độ Edit: di chuyển và đổi cỡ
 
-Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xoá rồi vẽ lại.
+Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xóa rồi vẽ lại.
 
 ::: info
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.

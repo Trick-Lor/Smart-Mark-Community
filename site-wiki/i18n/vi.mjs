@@ -77,13 +77,13 @@ const undoSection = (removeOneKeys, removeAllKeys, what, extraLines = []) => ({
     heading: "Hoàn tác và dọn dẹp",
     lines: [
         "- `Ctrl + Z` hoàn tác marker vừa đặt, `Ctrl + Y` làm lại.",
-        `- \`${removeOneKeys}\`, rồi bấm vào một marker để xoá riêng nó. Nhấn \`${removeOneKeys}\` lần nữa, hoặc \`Esc\`, để thoát chế độ xoá.`,
+        `- \`${removeOneKeys}\`, rồi bấm vào một marker để xóa riêng nó. Nhấn \`${removeOneKeys}\` lần nữa, hoặc \`Esc\`, để thoát chế độ xóa.`,
         `- \`${removeAllKeys}\` ${what}.`,
         ...extraLines
     ]
 });
 const shapeSection = (colorTarget) => ({
-    heading: "Chỉnh hình marker (tuỳ chọn)",
+    heading: "Chỉnh hình marker (tùy chọn)",
     lines: [
         "- `Alt + O` - đổi hình dạng: {{ui:UI_SHAPE_RECTANGLE}}, {{ui:UI_SHAPE_OVAL}} hoặc {{ui:UI_SHAPE_DIAMOND}}.",
         "- `Alt + W` - đổi cách ôm: {{ui:UI_FIT_INSCRIBE}}, {{ui:UI_FIT_MEDIAN}} hoặc {{ui:UI_FIT_CIRCUMSCRIBE}}.",
@@ -126,7 +126,7 @@ export const FEATURES_VI = {
                 ]
             },
             shapeSection("chế độ Element"),
-            undoSection("Ctrl + Shift + Z", "Ctrl + Shift + Alt + Z", "xoá mọi marker Element cùng lúc", ["- Marker tạo bằng chế độ Merge cũng tính là marker Element, nên hai phím này xoá cả chúng.", "- Khi trên trang không có marker Element nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
+            undoSection("Ctrl + Shift + Z", "Ctrl + Shift + Alt + Z", "xóa mọi marker Element cùng lúc", ["- Marker tạo bằng chế độ Merge cũng tính là marker Element, nên hai phím này xóa cả chúng.", "- Khi trên trang không có marker Element nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
             SAVE_SECTION,
             {
                 heading: "Mẹo",
@@ -136,7 +136,7 @@ export const FEATURES_VI = {
                 ]
             }
         ],
-        shortcutDescs: ["bật / tắt chế độ Element", "đặt hoặc bỏ marker trên phần tử đang rê", "bấm để xoá marker Element", "xoá mọi marker Element", "thoát chế độ"]
+        shortcutDescs: ["bật / tắt chế độ Element", "đặt hoặc bỏ marker trên phần tử đang rê", "bấm để xóa marker Element", "xóa mọi marker Element", "thoát chế độ"]
     },
     "free-draw": {
         title  : "Chế độ Free Draw",
@@ -154,7 +154,7 @@ export const FEATURES_VI = {
                 ]
             },
             shapeSection("Free Draw"),
-            undoSection("Ctrl + Shift + X", "Ctrl + Shift + Alt + X", "xoá mọi marker Free Draw cùng lúc", ["- Khi trên trang không có marker Free Draw nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
+            undoSection("Ctrl + Shift + X", "Ctrl + Shift + Alt + X", "xóa mọi marker Free Draw cùng lúc", ["- Khi trên trang không có marker Free Draw nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
             SAVE_SECTION,
             {
                 heading: "Mẹo",
@@ -164,7 +164,7 @@ export const FEATURES_VI = {
                 ]
             }
         ],
-        shortcutDescs: ["bật / tắt chế độ Free Draw (kéo để vẽ)", "ghim góc thứ nhất, rồi bấm góc đối diện", "bấm để xoá marker Free Draw", "xoá mọi marker Free Draw", "thoát chế độ"]
+        shortcutDescs: ["bật / tắt chế độ Free Draw (kéo để vẽ)", "ghim góc thứ nhất, rồi bấm góc đối diện", "bấm để xóa marker Free Draw", "xóa mọi marker Free Draw", "thoát chế độ"]
     },
     "element-merge": {
         title  : "Chế độ Merge",
@@ -178,30 +178,30 @@ export const FEATURES_VI = {
                     "2. Bấm phần tử thứ nhất. Smart Mark ghi lại góc trên trái của nó và bắt đầu một hộp động.",
                     "3. Rê sang phần tử thứ hai. Viền cam cho thấy khoảng sẽ được đánh dấu.",
                     "4. Bấm phần tử thứ hai. Marker giờ phủ vùng từ góc trên trái của phần tử một tới góc dưới phải của phần tử hai.",
-                    "5. Đổi ý sau lần bấm đầu? Nhấn `Alt + Q` lần nữa, hoặc `Esc`, để huỷ.",
+                    "5. Đổi ý sau lần bấm đầu? Nhấn `Alt + Q` lần nữa, hoặc `Esc`, để hủy.",
                     "6. Nhấn `Esc` để thoát khi xong."
                 ]
             },
             {
-                heading: "Điều chỉnh (tuỳ chọn)",
+                heading: "Điều chỉnh (tùy chọn)",
                 lines: [
                     "- `Alt + O` đổi hình dạng, `Alt + W` đổi cách ôm, `Alt + =` / `Alt + -` nới hoặc thu hộp 5 px, `Alt + ]` / `Alt + [` bo góc (xem Hình dạng và cách ôm).",
                     "- Mở trang Options để đặt màu cho Merge."
                 ]
             },
-            undoSection("Ctrl + Shift + D", "Ctrl + Shift + Alt + D", "xoá mọi marker trên trang", ["- Khi trên trang không có marker nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
+            undoSection("Ctrl + Shift + D", "Ctrl + Shift + Alt + D", "xóa mọi marker trên trang", ["- Khi trên trang không có marker nào, hai phím này không làm gì và được nhường cho trang như bình thường."]),
             SAVE_SECTION,
             {
                 heading: "Mẹo",
                 lines: [
                     "- Dùng khi hộp của một phần tử quá nhỏ - chọn phần tử đầu và phần tử cuối để bao trọn cả vùng.",
                     "- Viền cam ở lần bấm thứ hai cho thấy đúng khoảng trước khi bạn chốt.",
-                    "- Marker Merge tính là marker Element: `Ctrl + Shift + Z` và `Ctrl + Shift + Alt + Z` cũng xoá được nó.",
+                    "- Marker Merge tính là marker Element: `Ctrl + Shift + Z` và `Ctrl + Shift + Alt + Z` cũng xóa được nó.",
                     "- Có thứ đang che phần tử bạn cần? Giữ `Alt` rồi click vào nó để ẩn trước, giống hệt ở Chế độ Element (Ẩn thứ đang che)."
                 ]
             }
         ],
-        shortcutDescs: ["bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để huỷ", "bấm để xoá bất kỳ marker nào", "xoá mọi marker trên trang", "thoát chế độ"]
+        shortcutDescs: ["bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để hủy", "bấm để xóa bất kỳ marker nào", "xóa mọi marker trên trang", "thoát chế độ"]
     },
     "shape-and-fit": {
         title  : "Hình dạng và cách ôm",
@@ -247,7 +247,7 @@ export const FEATURES_VI = {
             {
                 heading: "Quản lý ô lưu",
                 lines: [
-                    "- Options > {{ui:UI_SECTION_SLOTS}}: dấu x trên một ô xoá ô đó; {{ui:UI_SLOTS_DELETE_ALL}} xoá mọi ô sau khi bạn xác nhận.",
+                    "- Options > {{ui:UI_SECTION_SLOTS}}: dấu x trên một ô xóa ô đó; {{ui:UI_SLOTS_DELETE_ALL}} xóa mọi ô sau khi bạn xác nhận.",
                     "- {{ui:UI_SLOTS_CONFIRM_LABEL}}: khi bật, lưu vào ô đã có marker phải nhấn lần hai trong vòng 3 giây; lần nhấn đầu chỉ hiện toast.",
                     "- {{ui:UI_SLOTS_COUNT_LABEL}} (1-10) đặt số ô hiện trong popup và Options. Ô bị ẩn vẫn giữ phím tắt và dữ liệu."
                 ]
@@ -256,7 +256,7 @@ export const FEATURES_VI = {
                 heading: "Khi nào marker mất",
                 lines: [
                     "- Marker chưa lưu sẽ mất khi bạn tải lại trang hoặc rời trang. Hãy lưu vào ô trước.",
-                    "- Cuộn trang hay trang thay đổi không làm marker dịch đi hay mất; chỉ Clear, hoàn tác hoặc tải lại mới xoá nó.",
+                    "- Cuộn trang hay trang thay đổi không làm marker dịch đi hay mất; chỉ Clear, hoàn tác hoặc tải lại mới xóa nó.",
                     "- Một ô nạp được trên mọi trang. Nếu ô được lưu ở trang khác, một toast cho biết trang đó."
                 ]
             },
@@ -273,14 +273,14 @@ export const FEATURES_VI = {
     "history": {
         title  : "Hoàn tác và làm lại",
         summary: "Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay chỉ cách một phím bấm.",
-        before : ["Đặt hoặc xoá vài marker trước."],
+        before : ["Đặt hoặc xóa vài marker trước."],
         sections: [
             {
                 heading: "Từng bước",
                 lines: [
                     "1. Nhấn `Ctrl + Z` để hoàn tác thao tác marker vừa rồi.",
                     "2. Nhấn `Ctrl + Y` để làm lại.",
-                    "3. Hoàn tác và làm lại áp dụng cho việc tạo và xoá marker, nạp một ô lưu và ẩn một lớp."
+                    "3. Hoàn tác và làm lại áp dụng cho việc tạo và xóa marker, nạp một ô lưu và ẩn một lớp."
                 ]
             },
             {
@@ -294,32 +294,32 @@ export const FEATURES_VI = {
         shortcutDescs: ["hoàn tác thao tác marker vừa rồi", "làm lại thao tác vừa hoàn tác"]
     },
     "cleanup": {
-        title  : "Xoá marker",
-        summary: "Xoá một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.",
+        title  : "Xóa marker",
+        summary: "Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.",
         before : ["Có vài marker trên trang."],
         sections: [
             {
                 heading: "Từng bước",
                 lines: [
-                    "1. Nhấn `Ctrl + Shift + D`, rồi bấm vào bất kỳ marker nào để xoá riêng nó.",
-                    "2. Nhấn `Ctrl + Shift + Alt + D` để xoá mọi marker trên trang cùng lúc.",
-                    "3. Nhấn `Ctrl + Shift + D` lần nữa, hoặc `Esc`, để rời chế độ xoá. Các marker bạn không bấm vẫn còn."
+                    "1. Nhấn `Ctrl + Shift + D`, rồi bấm vào bất kỳ marker nào để xóa riêng nó.",
+                    "2. Nhấn `Ctrl + Shift + Alt + D` để xóa mọi marker trên trang cùng lúc.",
+                    "3. Nhấn `Ctrl + Shift + D` lần nữa, hoặc `Esc`, để rời chế độ xóa. Các marker bạn không bấm vẫn còn."
                 ]
             },
             {
                 heading: "Mẹo",
                 lines: [
                     "- Khi trên trang không có marker nào, `Ctrl + Shift + D` và `Ctrl + Shift + Alt + D` không làm gì và được nhường cho trang như bình thường; trong bảng lệnh chúng bị làm xám.",
-                    "- Mỗi chế độ đánh dấu còn có phím xoá riêng: xem Chế độ Element và Chế độ Free Draw.",
-                    "- Xoá marker không làm hiện lại các lớp bạn đã ẩn; dùng `Ctrl + Shift + Alt + A` cho việc đó (xem Chế độ Hide Layer)."
+                    "- Mỗi chế độ đánh dấu còn có phím xóa riêng: xem Chế độ Element và Chế độ Free Draw.",
+                    "- Xóa marker không làm hiện lại các lớp bạn đã ẩn; dùng `Ctrl + Shift + Alt + A` cho việc đó (xem Chế độ Hide Layer)."
                 ]
             }
         ],
-        shortcutDescs: ["bấm để xoá một marker bất kỳ", "xoá mọi marker trên trang", "thoát chế độ xoá"]
+        shortcutDescs: ["bấm để xóa một marker bất kỳ", "xóa mọi marker trên trang", "thoát chế độ xóa"]
     },
     "hide-layer": {
         title  : "Chế độ Hide Layer",
-        summary: "Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xoá.",
+        summary: "Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xóa.",
         before : ["Đã cài Smart Mark.", "Một trang có thứ gì đó che phần bạn muốn đánh dấu."],
         sections: [
             {
@@ -352,7 +352,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Phần tử vẫn nằm trong trang và giữ chỗ của nó, nên bố cục và marker của bạn không dịch đi.",
                     "- Lớp đã ẩn vẫn ẩn ở chế độ Image (`Alt + S`) và khi chụp ảnh trang.",
-                    "- Xoá marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại."
+                    "- Xóa marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại."
                 ]
             }
         ],
@@ -402,7 +402,7 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Rê chuột lên một marker rồi nhấn `Alt + L`. Nếu con trỏ không nằm trên marker nào, Smart Mark dùng marker mới nhất. Một ô nhập một dòng hiện ra ở chỗ nhãn sẽ nằm.",
                     "2. Gõ tối đa 80 ký tự.",
-                    "3. Nhấn `Enter` hoặc click ra ngoài trang, kể cả khi một chế độ đánh dấu đang bật, để giữ chữ. `Esc` bỏ phần đang sửa. Giữ lại một nhãn rỗng thì nhãn bị xoá.",
+                    "3. Nhấn `Enter` hoặc click ra ngoài trang, kể cả khi một chế độ đánh dấu đang bật, để giữ chữ. `Esc` bỏ phần đang sửa. Giữ lại một nhãn rỗng thì nhãn bị xóa.",
                     "4. Khi ô nhập đang có focus, không phím tắt Smart Mark nào chạy và trang không nhận phím nào của bạn.",
                     "5. Khi trên trang chưa có marker nào, `Alt + L` vẫn dành cho trang như bình thường."
                 ]
@@ -411,7 +411,7 @@ export const FEATURES_VI = {
                 heading: "Thêm ghi chú",
                 lines: [
                     "1. Rê chuột lên một marker rồi nhấn `Alt + M`. Một ô văn bản mở ra dưới góc trên bên phải của marker.",
-                    "2. Gõ tối đa 500 ký tự. `Enter` xuống dòng; `Ctrl + Enter` hoặc click ra ngoài để giữ ghi chú; `Esc` bỏ phần đang sửa. Giữ lại một ghi chú rỗng thì ghi chú bị xoá.",
+                    "2. Gõ tối đa 500 ký tự. `Enter` xuống dòng; `Ctrl + Enter` hoặc click ra ngoài để giữ ghi chú; `Esc` bỏ phần đang sửa. Giữ lại một ghi chú rỗng thì ghi chú bị xóa.",
                     "3. Marker có ghi chú hiện một huy hiệu tròn nhỏ ở góc trên bên phải. Rê chuột lên huy hiệu để đọc ghi chú, click để sửa.",
                     "4. Ghi chú không được vẽ vào ảnh chụp màn hình; nó đi vào bản xuất hướng dẫn (xem Xuất hướng dẫn từng bước)."
                 ]
@@ -421,7 +421,7 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Nhấn `Alt + N` để bật đánh số bước. Một toast báo đã bật. Việc này chỉ có hiệu lực trong lần tải trang này.",
                     "2. Đặt marker bằng bất kỳ chế độ nào. Mỗi marker mới nhận số kế tiếp trong một huy hiệu tròn ở góc trên bên trái.",
-                    "3. Xoá một marker có số thì các số khép khoảng trống lại; hoàn tác thì mở khoảng trống ra.",
+                    "3. Xóa một marker có số thì các số khép khoảng trống lại; hoàn tác thì mở khoảng trống ra.",
                     "4. Nhấn `Alt + N` lần nữa để tắt đánh số. Marker nạp từ một ô giữ nguyên số cũ và không được đánh số thêm khi nạp. Mũi tên và vùng Redact không bao giờ nhận số."
                 ]
             },
@@ -436,7 +436,7 @@ export const FEATURES_VI = {
             {
                 heading: "Mẹo",
                 lines: [
-                    "- Nhãn, ghi chú và số thuộc về marker: chúng được lưu trong ô và profile, và hoàn tác, làm lại, xoá tác động lên chúng cùng marker. Sửa một nhãn là một bước hoàn tác.",
+                    "- Nhãn, ghi chú và số thuộc về marker: chúng được lưu trong ô và profile, và hoàn tác, làm lại, xóa tác động lên chúng cùng marker. Sửa một nhãn là một bước hoàn tác.",
                     "- Nhãn và số được vẽ vào ảnh chụp màn hình; ghi chú thì không.",
                     "- Đổi màu marker bằng `Alt + P` (xem Bảng màu marker): nhãn và huy hiệu bước mới sẽ lấy màu đó."
                 ]
@@ -478,18 +478,18 @@ export const FEATURES_VI = {
             {
                 heading: "Dùng như mọi marker",
                 lines: [
-                    "- `Ctrl + Z` hoàn tác, `Ctrl + Y` làm lại. `Ctrl + Shift + X`, rồi click, xoá một cái; `Ctrl + Shift + Alt + X` xoá mọi marker Free Draw, kể cả mũi tên và vùng Redact; `Ctrl + Shift + Alt + D` dọn sạch trang. Khi trên trang không có marker Free Draw, mũi tên hay vùng Redact nào, `Ctrl + Shift + X` và `Ctrl + Shift + Alt + X` không làm gì và được nhường cho trang.",
+                    "- `Ctrl + Z` hoàn tác, `Ctrl + Y` làm lại. `Ctrl + Shift + X`, rồi click, xóa một cái; `Ctrl + Shift + Alt + X` xóa mọi marker Free Draw, kể cả mũi tên và vùng Redact; `Ctrl + Shift + Alt + D` dọn sạch trang. Khi trên trang không có marker Free Draw, mũi tên hay vùng Redact nào, `Ctrl + Shift + X` và `Ctrl + Shift + Alt + X` không làm gì và được nhường cho trang.",
                     "- Ô lưu, profile và ảnh chụp màn hình đều có chúng.",
                     "- Mũi tên có thể mang nhãn (`Alt + L`); mũi tên và vùng Redact đều không nhận số bước.",
                     "- Di chuyển, đổi cỡ hoặc chỉnh hướng chúng trong chế độ Edit (xem Chế độ Edit: di chuyển và đổi cỡ)."
                 ]
             }
         ],
-        shortcutDescs: ["bật / tắt chế độ Arrow (kéo để vẽ)", "bật / tắt chế độ Redact (kéo để che)", "bấm để xoá một mũi tên hay một vùng Redact", "bỏ nét đang kéo và thoát chế độ"]
+        shortcutDescs: ["bật / tắt chế độ Arrow (kéo để vẽ)", "bật / tắt chế độ Redact (kéo để che)", "bấm để xóa một mũi tên hay một vùng Redact", "bỏ nét đang kéo và thoát chế độ"]
     },
     "edit-mode": {
         title  : "Chế độ Edit: di chuyển và đổi cỡ",
-        summary: "Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xoá rồi vẽ lại.",
+        summary: "Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xóa rồi vẽ lại.",
         before : ["Đã cài Smart Mark.", "Trên trang có ít nhất một marker."],
         sections: [
             {
@@ -589,7 +589,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_EXPORT}} > {{ui:UI_CAPTURE_DELAY_LABEL}}: {{ui:UI_CAPTURE_DELAY_OFF}} (mặc định), {{ui:UI_CAPTURE_DELAY_3}}, {{ui:UI_CAPTURE_DELAY_5}} hoặc {{ui:UI_CAPTURE_DELAY_10}}.",
                     "- Độ trễ áp dụng cho việc tải ảnh về và chép vào clipboard. Chế độ Crop và xuất hướng dẫn không chờ.",
-                    "- Một toast đếm ngược 3, 2, 1 rồi mới dựng ảnh. Dùng thời gian đó để mở một menu hoặc rê chuột lên thứ gì đó. `Esc` huỷ (toast báo đã huỷ chụp) và không lưu gì; tắt Smart Mark cho site đó cũng huỷ lần đếm. Nhấn phím lần nữa trong lúc đếm chỉ hiện lại số đếm.",
+                    "- Một toast đếm ngược 3, 2, 1 rồi mới dựng ảnh. Dùng thời gian đó để mở một menu hoặc rê chuột lên thứ gì đó. `Esc` hủy (toast báo đã hủy chụp) và không lưu gì; tắt Smart Mark cho site đó cũng hủy lần đếm. Nhấn phím lần nữa trong lúc đếm chỉ hiện lại số đếm.",
                     "- Chép vào clipboard chạy được với độ trễ khoảng 3 giây. Từ 5 giây trở lên trình duyệt từ chối và ảnh được lưu thành file, trừ khi bạn click hoặc nhấn một phím trong lúc đếm ngược."
                 ]
             },
@@ -603,7 +603,7 @@ export const FEATURES_VI = {
                 ]
             }
         ],
-        shortcutDescs: ["chép ảnh trang kèm marker vào clipboard", "bật / tắt chế độ Crop (kéo một hộp để chụp)", "tải ảnh về thành file PNG", "huỷ lần đếm ngược"]
+        shortcutDescs: ["chép ảnh trang kèm marker vào clipboard", "bật / tắt chế độ Crop (kéo một hộp để chụp)", "tải ảnh về thành file PNG", "hủy lần đếm ngược"]
     },
     "guide-export": {
         title  : "Xuất hướng dẫn từng bước",
@@ -614,7 +614,7 @@ export const FEATURES_VI = {
                 heading: "Từng bước",
                 lines: [
                     "1. Nhấn `Alt + N` để bật đánh số bước, rồi đánh dấu các thứ theo thứ tự bạn muốn người đọc làm theo.",
-                    "2. Tuỳ chọn: viết một nhãn (`Alt + L`) và một ghi chú (`Alt + M`) lên từng marker.",
+                    "2. Tùy chọn: viết một nhãn (`Alt + L`) và một ghi chú (`Alt + M`) lên từng marker.",
                     "3. Nhấn `Ctrl + Shift + Alt + G`.",
                     "4. Smart Mark tải về `smart-mark-guide-<site>-<date>.zip` và một toast báo đã lưu hướng dẫn."
                 ]
@@ -650,7 +650,7 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Mở Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_LAYOUT}} và bật {{ui:UI_FOLLOW_ELEMENT_LABEL}} (mặc định là tắt).",
                     "2. Marker tạo bằng chế độ Element nhớ nó đã được tạo trên phần tử nào. Sau khi đổi cỡ cửa sổ, một lần cuộn dừng lại, trang thay đổi hoặc một ảnh tải xong, marker chuyển tới hộp mới của phần tử. Nhãn, huy hiệu và ghi chú đi theo.",
-                    "3. Nếu phần tử không còn, marker đứng yên tại chỗ cũ và Smart Mark tìm lại phần tử đó sau 2 đến 16 giây, không phải ngay lập tức. Không có gì bị xoá.",
+                    "3. Nếu phần tử không còn, marker đứng yên tại chỗ cũ và Smart Mark tìm lại phần tử đó sau 2 đến 16 giây, không phải ngay lập tức. Không có gì bị xóa.",
                     "4. Marker Free Draw, Merge, Image, vùng tô chữ, mũi tên và Redact không thuộc phần tử nào, nên không bao giờ bám theo.",
                     "5. Một lần bám theo không phải là một bước hoàn tác."
                 ]
@@ -674,8 +674,8 @@ export const FEATURES_VI = {
                     "2. Chạy lệnh Lưu marker Element thành quy tắc tự đánh dấu. Lệnh không có phím mặc định: gán một phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, hoặc chạy từ bảng lệnh (`Alt + Y`).",
                     "3. Một toast cho biết bao nhiêu marker đã vào quy tắc và bao nhiêu bị bỏ ra ngoài. Hộp vẽ tay, mũi tên, vùng Redact, vùng tô chữ, marker Merge và Image không thuộc phần tử nào nên bị bỏ ra. Một quy tắc chứa tối đa 30 marker.",
                     "4. Từ giờ, trang nào có địa chỉ khớp quy tắc sẽ có các marker đó trên các phần tử đó mà không cần nhấn phím, kèm một toast báo đã đặt. Phần tử xuất hiện muộn được đánh dấu khi nó xuất hiện (Smart Mark theo dõi khoảng 30 giây).",
-                    "5. Việc đặt marker của quy tắc không tạo bước hoàn tác. Marker bạn xoá sẽ vắng mặt cho tới khi trang được tải lại.",
-                    "6. Quản lý quy tắc trong Options > {{ui:UI_SECTION_SITES}} > {{ui:UI_GROUP_AUTO_MARK}}: mỗi quy tắc một hàng với tên, mẫu địa chỉ và số marker, một công tắc ({{ui:LABEL_RULE_ON}}), {{ui:LABEL_RULE_EDIT}} và {{ui:LABEL_RULE_DELETE}}, cùng nút {{ui:UI_RULES_DELETE_ALL}}, nút này cũng xoá cả những mục quy tắc mà phiên bản này không đọc được (nếu không thì chúng được giữ nguyên)."
+                    "5. Việc đặt marker của quy tắc không tạo bước hoàn tác. Marker bạn xóa sẽ vắng mặt cho tới khi trang được tải lại.",
+                    "6. Quản lý quy tắc trong Options > {{ui:UI_SECTION_SITES}} > {{ui:UI_GROUP_AUTO_MARK}}: mỗi quy tắc một hàng với tên, mẫu địa chỉ và số marker, một công tắc ({{ui:LABEL_RULE_ON}}), {{ui:LABEL_RULE_EDIT}} và {{ui:LABEL_RULE_DELETE}}, cùng nút {{ui:UI_RULES_DELETE_ALL}}, nút này cũng xóa cả những mục quy tắc mà phiên bản này không đọc được (nếu không thì chúng được giữ nguyên)."
                 ]
             },
             {
@@ -683,7 +683,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Mẫu là một địa chỉ không có `?` hay `#`, ví dụ `https://example.com/docs/*`.",
                     "- Một `*` đứng một mình trong đường dẫn khớp một đoạn; `*` ở cuối khớp phần còn lại; `*.` trước tên miền khớp site đó và các subdomain của nó. Không có biểu thức chính quy.",
-                    "- Mẫu được chuẩn hoá khi lưu: cổng mặc định như `:443` bị bỏ và đường dẫn có ký tự không phải ASCII được viết theo cách trình duyệt viết. Đường dẫn có đoạn `..` bị từ chối.",
+                    "- Mẫu được chuẩn hóa khi lưu: cổng mặc định như `:443` bị bỏ và đường dẫn có ký tự không phải ASCII được viết theo cách trình duyệt viết. Đường dẫn có đoạn `..` bị từ chối.",
                     "- Site bạn đã tắt trong Quyền theo trang vẫn tắt, quy tắc cũng vậy."
                 ]
             },
@@ -692,7 +692,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Marker tạo bằng chế độ Element nhớ cách tìm lại phần tử của nó. Việc đó có thể gồm những mẩu ngắn chữ của chính phần tử (tối đa 40 ký tự), vai trò và tên của nó, hoặc một test id. Quy tắc lưu những thứ này cùng mẫu địa chỉ và các nhãn, ghi chú bạn đã viết.",
                     "- Quy tắc nằm trong bộ nhớ đồng bộ của Chrome (khoảng 8 KB cho mọi quy tắc, tối đa 20 quy tắc), nên khi đồng bộ Chrome bật, chính Chrome sao chép chúng sang các trình duyệt khác bạn đã đăng nhập. Smart Mark không gửi gì đi đâu.",
-                    "- Giữ marker theo trang lưu các địa chỉ trang (site và đường dẫn) cùng marker trong bộ nhớ của Chrome, chỉ trên máy này. Xoá chúng bằng các lệnh ở trên bất cứ lúc nào.",
+                    "- Giữ marker theo trang lưu các địa chỉ trang (site và đường dẫn) cùng marker trong bộ nhớ của Chrome, chỉ trên máy này. Xóa chúng bằng các lệnh ở trên bất cứ lúc nào.",
                     "- Giữ marker theo trang không bao giờ giữ marker của quy tắc, nên chúng không quay về hai lần."
                 ]
             }
@@ -756,7 +756,7 @@ export const FEATURES_VI = {
                     "1. Nhấn `Alt + U` để bật chế độ Record. Một toast cảnh báo rằng tải trang mới sẽ kết thúc bản ghi, và một huy hiệu \"đang ghi - số bước\" kèm chấm đỏ nằm ở góc trên bên phải. Huy hiệu không có trong ảnh chụp màn hình và chuột đi xuyên qua nó.",
                     "2. Dùng trang như bình thường. Smart Mark chỉ quan sát; trang vẫn nhận mọi sự kiện nguyên vẹn.",
                     "3. Nó ghi những gì bạn thật sự làm: click, chữ trong một ô nhập sau khi đã ổn định, lựa chọn trong danh sách, checkbox và radio, `Enter` trong ô nhập một dòng (giữ phím `Enter` chỉ ghi một bước), và các thay đổi địa chỉ xảy ra tại chỗ (kể cả quay lại và tiến tới).",
-                    "4. Mỗi bước nhận một marker Element có đánh số trên phần tử của nó. Nhiều bước liên tiếp trên cùng một phần tử dùng chung một marker. Xoá marker thì bước của nó rời khỏi bản xuất; hoàn tác thì đưa nó trở lại.",
+                    "4. Mỗi bước nhận một marker Element có đánh số trên phần tử của nó. Nhiều bước liên tiếp trên cùng một phần tử dùng chung một marker. Xóa marker thì bước của nó rời khỏi bản xuất; hoàn tác thì đưa nó trở lại.",
                     "5. `Alt + U` lần nữa, `Esc`, hoặc bật một chế độ khác sẽ dừng ghi. Khi dừng hoặc xuất, ô bạn đang gõ dở cũng được ghi lại. Một bản ghi chứa tối đa 200 bước và chỉ ghi trong khung (frame) nơi bạn đã nhấn phím."
                 ]
             },
@@ -823,7 +823,7 @@ export const FEATURES_VI = {
                     "1. Rê chuột lên marker (khi con trỏ không nằm trên marker nào, marker mới nhất được dùng) rồi nhấn `Ctrl + Shift + Alt + B`. Một toast báo đã lưu ảnh chuẩn.",
                     "2. Về sau, trên cùng trang đó, rê chuột lên marker rồi nhấn `Ctrl + Shift + Alt + V`.",
                     "3. Một toast cho kết quả: không thay đổi; thay đổi kèm tỉ lệ vùng và số khu vực đã đổi; kích thước đã đổi kèm kích thước cũ và mới; hoặc marker chưa có ảnh chuẩn, hãy lưu một ảnh trước.",
-                    "4. Khi có thay đổi, một lớp cho chuột đi xuyên qua tô màu các điểm ảnh đã đổi và vẽ một khung quanh mỗi khu vực đã đổi. Nhấn `Esc` để gỡ lớp này; xoá một marker hoặc xoá tất cả marker cũng gỡ lớp này."
+                    "4. Khi có thay đổi, một lớp cho chuột đi xuyên qua tô màu các điểm ảnh đã đổi và vẽ một khung quanh mỗi khu vực đã đổi. Nhấn `Esc` để gỡ lớp này; xóa một marker hoặc xóa tất cả marker cũng gỡ lớp này."
                 ]
             },
             {
@@ -847,7 +847,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Trong bộ nhớ của Chrome, chỉ trên máy này, kèm địa chỉ trang và phần tử của vùng. Tối đa 50 ảnh chuẩn, 1 MB mỗi ảnh và 4 MB tổng cộng; ảnh cũ nhất bị bỏ trước. Lưu lại thì thay ảnh chuẩn của vùng đó. Trang có địa chỉ (site và đường dẫn) dài hơn 1 024 ký tự bị từ chối.",
                     "- Ảnh chuẩn không nằm trong profile và không được gửi đi đâu.",
-                    "- Xoá ảnh chuẩn của trang hiện tại bằng lệnh Xoá các ảnh chuẩn của trang này (không có phím mặc định; gán một phím trong Options > {{ui:UI_SECTION_SHORTCUTS}} hoặc dùng bảng lệnh, `Alt + Y`), hoặc xoá tất cả bằng Options > {{ui:UI_SECTION_SLOTS}} > {{ui:UI_GROUP_PAGES}} > {{ui:UI_BASELINES_DELETE_ALL}}."
+                    "- Xóa ảnh chuẩn của trang hiện tại bằng lệnh Xóa các ảnh chuẩn của trang này (không có phím mặc định; gán một phím trong Options > {{ui:UI_SECTION_SHORTCUTS}} hoặc dùng bảng lệnh, `Alt + Y`), hoặc xóa tất cả bằng Options > {{ui:UI_SECTION_SLOTS}} > {{ui:UI_GROUP_PAGES}} > {{ui:UI_BASELINES_DELETE_ALL}}."
                 ]
             }
         ],
@@ -938,7 +938,7 @@ export const FEATURES_VI = {
         shortcutDescs: ["bật / tắt toast phím tắt"]
     },
     "custom-shortcuts": {
-        title  : "Phím tắt tuỳ chỉnh",
+        title  : "Phím tắt tùy chỉnh",
         summary: "Đặt tổ hợp phím hợp tay bạn ngay trong trang Options - không cần tải lại. Gần như mọi phím tắt đều đổi được, và phím nào cũng tắt riêng được.",
         before : ["Mở trang Options (`Ctrl + Alt + ,`)."],
         sections: [
@@ -974,7 +974,7 @@ export const FEATURES_VI = {
                     "1. Nhấn `Ctrl + ,` để mở popup (hoặc bấm biểu tượng trên thanh công cụ).",
                     "2. Trong popup: đặt hình dạng, cách ôm và lề; xem ô nào đã lưu; xem danh sách phím tắt đang dùng.",
                     "3. Nhấn `Ctrl + Alt + ,` để mở trang Options đầy đủ trong tab mới.",
-                    "4. Trong Options: {{ui:UI_SECTION_MARKER_CONFIG}}, {{ui:UI_SECTION_COLORS}}, {{ui:UI_SECTION_SLOTS}} (xoá một ô hoặc tất cả), {{ui:UI_SECTION_DETECTION}}, {{ui:UI_SECTION_SITES}}, {{ui:UI_SECTION_NOTIFICATIONS}}, {{ui:UI_SECTION_SHORTCUTS}}, {{ui:UI_SECTION_APPEARANCE}}, {{ui:UI_SECTION_PROFILES}} và {{ui:UI_SECTION_DIAGNOSTICS}}.",
+                    "4. Trong Options: {{ui:UI_SECTION_MARKER_CONFIG}}, {{ui:UI_SECTION_COLORS}}, {{ui:UI_SECTION_SLOTS}} (xóa một ô hoặc tất cả), {{ui:UI_SECTION_DETECTION}}, {{ui:UI_SECTION_SITES}}, {{ui:UI_SECTION_NOTIFICATIONS}}, {{ui:UI_SECTION_SHORTCUTS}}, {{ui:UI_SECTION_APPEARANCE}}, {{ui:UI_SECTION_PROFILES}} và {{ui:UI_SECTION_DIAGNOSTICS}}.",
                     "5. Chân popup có {{ui:LABEL_POPUP_SITE_DISABLE}}, link tới trang Options, và {{ui:UI_POPUP_HELP_LINK}} để mở trang hướng dẫn này."
                 ]
             },
@@ -991,7 +991,7 @@ export const FEATURES_VI = {
                     "1. Mở Options, mở mục {{ui:UI_SECTION_DIAGNOSTICS}}, bật {{ui:UI_DIAGNOSTICS_RECORD_LABEL}}.",
                     "2. Làm lại thao tác bị lỗi.",
                     "3. Quay lại mục {{ui:UI_SECTION_DIAGNOSTICS}}, bấm {{ui:UI_DIAGNOSTICS_COPY}} rồi dán vào nội dung báo lỗi.",
-                    "4. Xong thì tắt {{ui:UI_DIAGNOSTICS_RECORD_LABEL}}; tắt cũng là xoá sạch phần đã ghi.",
+                    "4. Xong thì tắt {{ui:UI_DIAGNOSTICS_RECORD_LABEL}}; tắt cũng là xóa sạch phần đã ghi.",
                     "- Báo cáo nằm trên máy bạn: chỉ gồm việc Smart Mark đã làm, kèm phiên bản extension và chuỗi trình duyệt. Không gửi đi đâu."
                 ]
             },
@@ -1040,7 +1040,7 @@ export const FEATURES_VI = {
             {
                 heading: "Mẹo",
                 lines: [
-                    "- Marker tạo ở đây là marker bình thường: hoàn tác, làm lại, ô lưu và xoá tất cả đều dùng được.",
+                    "- Marker tạo ở đây là marker bình thường: hoàn tác, làm lại, ô lưu và xóa tất cả đều dùng được.",
                     "- Lớp bạn đã ẩn vẫn ẩn khi quét, nên hãy ẩn banner trước nếu nó che chỗ bạn cần (xem Chế độ Hide Layer).",
                     "- Việc phân tích chạy ngay trong trình duyệt của bạn. Ảnh của trang không bao giờ được tải lên đâu cả.",
                     "- Rời chế độ Image quá 60 giây thì lần `Alt + S` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn."
@@ -1093,7 +1093,7 @@ export const FEATURES_VI = {
                     "1. Ô tìm kiếm nằm ngay dưới phần đầu trang. Ở trang Options, nhấn `/` để nhảy vào ô đó.",
                     "2. Gõ một từ như `color` hoặc `toast`. Mục không khớp sẽ ẩn đi; mục khớp tự mở kèm số kết quả và phần chữ khớp được tô sáng.",
                     "3. Gõ một tổ hợp phím như `alt+s` (hoặc `alt s`) để tìm phím tắt đang gắn với các phím đó. Sau khi bạn đổi phím tắt, tìm kiếm sẽ thấy phím mới.",
-                    "4. Nhấn `Esc` hoặc nút x để xoá. Mọi mục trở về trạng thái mở hoặc đóng như trước đó."
+                    "4. Nhấn `Esc` hoặc nút x để xóa. Mọi mục trở về trạng thái mở hoặc đóng như trước đó."
                 ]
             },
             {
@@ -1114,7 +1114,7 @@ export const FEATURES_VI = {
     },
     "profiles": {
         title  : "Profile và preset",
-        summary: "Lưu toàn bộ thiết lập của bạn - mọi tuỳ chọn, các ô lưu marker và các preset - thành một profile có tên. Chuyển qua lại giữa các profile, áp một preset như Highlighter, mang thiết lập sang máy khác bằng một file, và hoàn tác thay đổi bạn không ưng.",
+        summary: "Lưu toàn bộ thiết lập của bạn - mọi tùy chọn, các ô lưu marker và các preset - thành một profile có tên. Chuyển qua lại giữa các profile, áp một preset như Highlighter, mang thiết lập sang máy khác bằng một file, và hoàn tác thay đổi bạn không ưng.",
         before : ["Mở trang Options (`Ctrl + Alt + ,`)."],
         sections: [
             {
@@ -1122,9 +1122,9 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Mở trang Options và mở rộng mục {{ui:UI_SECTION_PROFILES}}. Lần đầu, Smart Mark tạo Default profile từ thiết lập hiện tại của bạn.",
                     "2. Đổi bất kỳ thiết lập nào. Thanh profile hiện modified (N), và {{ui:LABEL_PROFILE_SEE_CHANGES}} liệt kê những gì khác đi. Chưa có gì được ghi vào profile cho tới khi bạn lưu.",
-                    "3. {{ui:LABEL_PROFILE_SAVE}} ghi đè profile đang chọn, trước đó hiện danh sách trước / sau để bạn bỏ bớt thay đổi nào tuỳ ý. {{ui:LABEL_PROFILE_SAVE_AS}} lưu thành profile mới với tên mới.",
+                    "3. {{ui:LABEL_PROFILE_SAVE}} ghi đè profile đang chọn, trước đó hiện danh sách trước / sau để bạn bỏ bớt thay đổi nào tùy ý. {{ui:LABEL_PROFILE_SAVE_AS}} lưu thành profile mới với tên mới.",
                     "4. Chọn profile khác để chuyển. Nếu còn thay đổi chưa lưu, bạn được hỏi Save first, Discard hay Cancel, và thấy danh sách thay đổi trước khi áp dụng.",
-                    "5. {{ui:LABEL_PROFILE_RENAME}}, {{ui:LABEL_PROFILE_DUPLICATE}} và {{ui:LABEL_PROFILE_DELETE}} áp lên profile đang chọn. Xoá profile thì xoá luôn các preset trong nó."
+                    "5. {{ui:LABEL_PROFILE_RENAME}}, {{ui:LABEL_PROFILE_DUPLICATE}} và {{ui:LABEL_PROFILE_DELETE}} áp lên profile đang chọn. Xóa profile thì xóa luôn các preset trong nó."
                 ]
             },
             {
@@ -1133,7 +1133,7 @@ export const FEATURES_VI = {
                     "- Một preset chỉ đổi vài thiết lập. Smart Mark có sẵn năm cái: Defaults, Highlighter (nền vàng 35% với nét mảnh), Bug report, High contrast và Subtle.",
                     "- Rê chuột lên một dòng preset để xem thử trong khung xem trước; Apply hiện danh sách thay đổi trước khi áp.",
                     "- {{ui:LABEL_PRESET_COPY}} chép một preset sang profile khác.",
-                    "- {{ui:LABEL_PRESET_RESTORE}} khôi phục preset có sẵn mà bạn đã xoá."
+                    "- {{ui:LABEL_PRESET_RESTORE}} khôi phục preset có sẵn mà bạn đã xóa."
                 ]
             },
             {
@@ -1150,7 +1150,7 @@ export const FEATURES_VI = {
                 heading: "Mẹo",
                 lines: [
                     "- Undo đảo lại thay đổi hàng loạt gần nhất (áp preset, chuyển profile, nhập file hoặc reset). Nó giữ một mức, nên nhấn lần nữa là làm lại thay đổi đó.",
-                    "- Hộp xác nhận (xoá, ghi đè, reset) mở ra với focus ở nút Cancel. `Enter` chỉ xác nhận khi nút Delete hoặc OK đang có focus, và giữ phím `Enter` thì không bao giờ xác nhận.",
+                    "- Hộp xác nhận (xóa, ghi đè, reset) mở ra với focus ở nút Cancel. `Enter` chỉ xác nhận khi nút Delete hoặc OK đang có focus, và giữ phím `Enter` thì không bao giờ xác nhận.",
                     "- Các nút Reset đưa về giá trị của profile đang chọn, không phải mặc định gốc."
                 ]
             }
@@ -1194,7 +1194,7 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Mở trang Options và mở rộng mục {{ui:UI_SECTION_COLORS}}. Khung xem trước vẽ lại sau mỗi thay đổi.",
                     "2. {{ui:UI_GROUP_MARKER_PLACED}}: {{ui:UI_LINE_WIDTH_LABEL}} (1-10 px), {{ui:UI_LINE_STYLE_LABEL}} ({{ui:UI_LINE_SOLID}}, {{ui:UI_LINE_DASHED}}, {{ui:UI_LINE_DOTTED}}) và {{ui:UI_FILL_OPACITY_LABEL}} (0% giữ kiểu chỉ có viền như cũ).",
-                    "3. {{ui:UI_GROUP_PREVIEWS}}: độ dày và nền của đường viền bạn thấy khi rê chuột hoặc khi vẽ, cùng độ tối (0-60%) và độ nhoè của trang phía sau lớp phủ trong lúc Free Draw và Merge.",
+                    "3. {{ui:UI_GROUP_PREVIEWS}}: độ dày và nền của đường viền bạn thấy khi rê chuột hoặc khi vẽ, cùng độ tối (0-60%) và độ nhòe của trang phía sau lớp phủ trong lúc Free Draw và Merge.",
                     "4. {{ui:UI_GROUP_PER_MODE}}: cho Element, Free Draw, Merge và Remove độ dày và kiểu nét xem trước riêng thay vì dùng chung.",
                     "5. {{ui:UI_NOTIFY_TOAST_DURATION_LABEL}}, {{ui:UI_NOTIFY_TOAST_FADE_LABEL}} và {{ui:UI_NOTIFY_TOAST_POSITION_LABEL}} nằm trong mục {{ui:UI_SECTION_NOTIFICATIONS}}; {{ui:UI_UNDO_DEPTH_LABEL}} (10-500) nằm trong mục {{ui:UI_SECTION_MARKER_CONFIG}}.",
                     "6. {{ui:UI_RESET_COLORS}} đưa các giá trị này về profile đang chọn."
@@ -1209,7 +1209,7 @@ export const FEATURES_VI = {
             {
                 heading: "Mẹo",
                 lines: [
-                    "- Rê chuột lên bất kỳ dòng tuỳ chọn nào: một ghi chú giải thích nó và khung xem trước chỉ vào phần nó thay đổi.",
+                    "- Rê chuột lên bất kỳ dòng tùy chọn nào: một ghi chú giải thích nó và khung xem trước chỉ vào phần nó thay đổi.",
                     "- Màu và kiểu kết hợp với nhau: ô chọn màu đặt sắc màu, các dòng kiểu đặt độ đậm."
                 ]
             }
@@ -1232,8 +1232,8 @@ export const FEATURES_VI = {
                 heading: "Chỉ khi có việc để làm",
                 lines: [
                     "- `Ctrl + Z` và `Ctrl + Y` chỉ bị giữ lại khi có lịch sử marker để hoàn tác hoặc làm lại.",
-                    "- Các phím xoá tất cả chỉ bị giữ lại khi trang có marker tương ứng.",
-                    "- Các phím vào chế độ xoá (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xoá đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh vào chế độ xoá bị làm xám kèm lý do; `Shift + X` không có trong bảng lệnh.",
+                    "- Các phím xóa tất cả chỉ bị giữ lại khi trang có marker tương ứng.",
+                    "- Các phím vào chế độ xóa (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xóa đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh vào chế độ xóa bị làm xám kèm lý do; `Shift + X` không có trong bảng lệnh.",
                     "- Ngoài ra trang nhận phím như bình thường và không có toast nào hiện lên."
                 ]
             },
@@ -1241,7 +1241,7 @@ export const FEATURES_VI = {
                 heading: "Tắt Smart Mark trên một site",
                 lines: [
                     "1. Mở popup và dùng {{ui:LABEL_POPUP_SITE_DISABLE}} ở chân popup, hoặc",
-                    "2. mở trang Options, mở rộng mục {{ui:UI_SECTION_SITES}}, gõ tên miền rồi nhấn {{ui:LABEL_SITES_ADD}}. Xoá một site cũng ở danh sách đó.",
+                    "2. mở trang Options, mở rộng mục {{ui:UI_SECTION_SITES}}, gõ tên miền rồi nhấn {{ui:LABEL_SITES_ADD}}. Xóa một site cũng ở danh sách đó.",
                     "3. Trên site có trong danh sách và các tên miền con của nó, mọi phím tắt đều tắt. Marker đã có trên trang vẫn hiển thị, và thay đổi áp dụng không cần tải lại."
                 ]
             },
@@ -1266,7 +1266,7 @@ export const FEATURES_VI = {
                     "2. Quay lại trang web và làm lại thao tác bị lỗi một lần.",
                     "3. Trở về Options > {{ui:UI_SECTION_DIAGNOSTICS}} rồi bấm {{ui:UI_DIAGNOSTICS_COPY}}. Báo cáo vào clipboard và hiện trong ô bên dưới, nên bạn vẫn bôi đen chép tay được nếu clipboard bị chặn.",
                     "4. Dán vào nội dung báo lỗi trên trang issue.",
-                    "5. Xong thì bỏ tích {{ui:UI_DIAGNOSTICS_RECORD_LABEL}}. Bỏ tích cũng là xoá sạch phần đã ghi; nút {{ui:UI_DIAGNOSTICS_CLEAR}} xoá mà không tắt."
+                    "5. Xong thì bỏ tích {{ui:UI_DIAGNOSTICS_RECORD_LABEL}}. Bỏ tích cũng là xóa sạch phần đã ghi; nút {{ui:UI_DIAGNOSTICS_CLEAR}} xóa mà không tắt."
                 ]
             },
             {
@@ -1283,7 +1283,7 @@ export const FEATURES_VI = {
                     "- Khi tắt thì không ghi gì vào bộ nhớ lưu trữ, và bản phát hành mặc định là tắt. Trang chỉ giữ 200 dòng gần nhất trong bộ nhớ tạm, tải lại là mất.",
                     "- Khi bật, phần ghi bị chặn trần: 200 dòng, mỗi dòng cắt còn 300 ký tự, tức dưới 70 KB trong bộ nhớ riêng của extension (Chrome cho 10 MB).",
                     "- Chỉ giữ 200 dòng mới nhất, dòng cũ tự rụng.",
-                    "- Tắt, bấm Xoá, hoặc gỡ extension là mất sạch."
+                    "- Tắt, bấm Xóa, hoặc gỡ extension là mất sạch."
                 ]
             },
             {

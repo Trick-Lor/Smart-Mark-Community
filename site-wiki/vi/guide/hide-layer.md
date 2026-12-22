@@ -5,7 +5,7 @@ description: "Banner cookie, thanh header dính hay một popup đang che chỗ 
 
 # Chế độ Hide Layer
 
-Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xoá.
+Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xóa.
 
 ::: info
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
@@ -67,6 +67,6 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 - Phần tử vẫn nằm trong trang và giữ chỗ của nó, nên bố cục và marker của bạn không dịch đi.
 - Lớp đã ẩn vẫn ẩn ở chế độ Image (`Alt + S`) và khi chụp ảnh trang.
-- Xoá marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại.
+- Xóa marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại.
 
 :::

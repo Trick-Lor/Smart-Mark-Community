@@ -48,7 +48,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 1. Rê chuột lên marker (khi con trỏ không nằm trên marker nào, marker mới nhất được dùng) rồi nhấn `Ctrl + Shift + Alt + B`. Một toast báo đã lưu ảnh chuẩn.
 2. Về sau, trên cùng trang đó, rê chuột lên marker rồi nhấn `Ctrl + Shift + Alt + V`.
 3. Một toast cho kết quả: không thay đổi; thay đổi kèm tỉ lệ vùng và số khu vực đã đổi; kích thước đã đổi kèm kích thước cũ và mới; hoặc marker chưa có ảnh chuẩn, hãy lưu một ảnh trước.
-4. Khi có thay đổi, một lớp cho chuột đi xuyên qua tô màu các điểm ảnh đã đổi và vẽ một khung quanh mỗi khu vực đã đổi. Nhấn `Esc` để gỡ lớp này; xoá một marker hoặc xoá tất cả marker cũng gỡ lớp này.
+4. Khi có thay đổi, một lớp cho chuột đi xuyên qua tô màu các điểm ảnh đã đổi và vẽ một khung quanh mỗi khu vực đã đổi. Nhấn `Esc` để gỡ lớp này; xóa một marker hoặc xóa tất cả marker cũng gỡ lớp này.
 
 ### Vùng nào
 
@@ -66,6 +66,6 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 - Trong bộ nhớ của Chrome, chỉ trên máy này, kèm địa chỉ trang và phần tử của vùng. Tối đa 50 ảnh chuẩn, 1 MB mỗi ảnh và 4 MB tổng cộng; ảnh cũ nhất bị bỏ trước. Lưu lại thì thay ảnh chuẩn của vùng đó. Trang có địa chỉ (site và đường dẫn) dài hơn 1 024 ký tự bị từ chối.
 - Ảnh chuẩn không nằm trong profile và không được gửi đi đâu.
-- Xoá ảnh chuẩn của trang hiện tại bằng lệnh Xoá các ảnh chuẩn của trang này (không có phím mặc định; gán một phím trong Options > `Phím tắt` (Keyboard Shortcuts) hoặc dùng bảng lệnh, `Alt + Y`), hoặc xoá tất cả bằng Options > `Ô lưu marker` (Marker Slots) > `Trang đã lưu` (Saved pages) > `Xóa mọi ảnh chuẩn` (Delete all baselines).
+- Xóa ảnh chuẩn của trang hiện tại bằng lệnh Xóa các ảnh chuẩn của trang này (không có phím mặc định; gán một phím trong Options > `Phím tắt` (Keyboard Shortcuts) hoặc dùng bảng lệnh, `Alt + Y`), hoặc xóa tất cả bằng Options > `Ô lưu marker` (Marker Slots) > `Trang đã lưu` (Saved pages) > `Xóa mọi ảnh chuẩn` (Delete all baselines).
 
 :::

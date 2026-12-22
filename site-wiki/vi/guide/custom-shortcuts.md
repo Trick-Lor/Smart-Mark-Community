@@ -1,24 +1,24 @@
 ---
-title: "Phím tắt tuỳ chỉnh"
+title: "Phím tắt tùy chỉnh"
 description: "Đặt tổ hợp phím hợp tay bạn ngay trong trang Options - không cần tải lại."
 ---
 
-# Phím tắt tuỳ chỉnh
+# Phím tắt tùy chỉnh
 
 Đặt tổ hợp phím hợp tay bạn ngay trong trang Options - không cần tải lại. Gần như mọi phím tắt đều đổi được, và phím nào cũng tắt riêng được.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/custom-shortcuts-before.jpg" alt="Phím tắt tuỳ chỉnh - Trước" loading="lazy">
+    <img src="/media/custom-shortcuts-before.jpg" alt="Phím tắt tùy chỉnh - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/custom-shortcuts-after.jpg" alt="Phím tắt tuỳ chỉnh - Sau" loading="lazy">
+    <img src="/media/custom-shortcuts-after.jpg" alt="Phím tắt tùy chỉnh - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Phím tắt tuỳ chỉnh](/media/custom-shortcuts.gif)
+![Phím tắt tùy chỉnh](/media/custom-shortcuts.gif)
 
 ## Dùng nhanh
 

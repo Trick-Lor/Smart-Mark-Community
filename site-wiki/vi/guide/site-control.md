@@ -49,14 +49,14 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Chỉ khi có việc để làm
 
 - `Ctrl + Z` và `Ctrl + Y` chỉ bị giữ lại khi có lịch sử marker để hoàn tác hoặc làm lại.
-- Các phím xoá tất cả chỉ bị giữ lại khi trang có marker tương ứng.
-- Các phím vào chế độ xoá (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xoá đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh vào chế độ xoá bị làm xám kèm lý do; `Shift + X` không có trong bảng lệnh.
+- Các phím xóa tất cả chỉ bị giữ lại khi trang có marker tương ứng.
+- Các phím vào chế độ xóa (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`) cũng vậy (khi chế độ xóa đó đã bật thì chúng vẫn được giữ để thoát), và `Shift + X` chỉ có tác dụng khi Free Draw đang bật. Trong bảng lệnh, các lệnh vào chế độ xóa bị làm xám kèm lý do; `Shift + X` không có trong bảng lệnh.
 - Ngoài ra trang nhận phím như bình thường và không có toast nào hiện lên.
 
 ### Tắt Smart Mark trên một site
 
 1. Mở popup và dùng `Tắt trên trang này` (Disable on this site) ở chân popup, hoặc
-2. mở trang Options, mở rộng mục `Quyền theo trang` (Site access), gõ tên miền rồi nhấn `Thêm` (Add). Xoá một site cũng ở danh sách đó.
+2. mở trang Options, mở rộng mục `Quyền theo trang` (Site access), gõ tên miền rồi nhấn `Thêm` (Add). Xóa một site cũng ở danh sách đó.
 3. Trên site có trong danh sách và các tên miền con của nó, mọi phím tắt đều tắt. Marker đã có trên trang vẫn hiển thị, và thay đổi áp dụng không cần tải lại.
 
 ### Tắt riêng một phím tắt

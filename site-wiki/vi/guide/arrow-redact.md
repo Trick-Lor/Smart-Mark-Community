@@ -30,7 +30,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | --- | --- |
 | `Alt + R` | bật / tắt chế độ Arrow (kéo để vẽ) |
 | `Alt + B` | bật / tắt chế độ Redact (kéo để che) |
-| `Ctrl + Shift + X` | bấm để xoá một mũi tên hay một vùng Redact |
+| `Ctrl + Shift + X` | bấm để xóa một mũi tên hay một vùng Redact |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
@@ -66,7 +66,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 ### Dùng như mọi marker
 
-- `Ctrl + Z` hoàn tác, `Ctrl + Y` làm lại. `Ctrl + Shift + X`, rồi click, xoá một cái; `Ctrl + Shift + Alt + X` xoá mọi marker Free Draw, kể cả mũi tên và vùng Redact; `Ctrl + Shift + Alt + D` dọn sạch trang. Khi trên trang không có marker Free Draw, mũi tên hay vùng Redact nào, `Ctrl + Shift + X` và `Ctrl + Shift + Alt + X` không làm gì và được nhường cho trang.
+- `Ctrl + Z` hoàn tác, `Ctrl + Y` làm lại. `Ctrl + Shift + X`, rồi click, xóa một cái; `Ctrl + Shift + Alt + X` xóa mọi marker Free Draw, kể cả mũi tên và vùng Redact; `Ctrl + Shift + Alt + D` dọn sạch trang. Khi trên trang không có marker Free Draw, mũi tên hay vùng Redact nào, `Ctrl + Shift + X` và `Ctrl + Shift + Alt + X` không làm gì và được nhường cho trang.
 - Ô lưu, profile và ảnh chụp màn hình đều có chúng.
 - Mũi tên có thể mang nhãn (`Alt + L`); mũi tên và vùng Redact đều không nhận số bước.
 - Di chuyển, đổi cỡ hoặc chỉnh hướng chúng trong chế độ Edit (xem Chế độ Edit: di chuyển và đổi cỡ).

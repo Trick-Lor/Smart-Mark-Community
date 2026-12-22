@@ -47,14 +47,14 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 ### Quản lý ô lưu
 
-- Options > `Ô lưu marker` (Marker Slots): dấu x trên một ô xoá ô đó; `Xóa mọi ô` (Delete all slots) xoá mọi ô sau khi bạn xác nhận.
+- Options > `Ô lưu marker` (Marker Slots): dấu x trên một ô xóa ô đó; `Xóa mọi ô` (Delete all slots) xóa mọi ô sau khi bạn xác nhận.
 - `Xác nhận ghi đè` (Confirm overwrite): khi bật, lưu vào ô đã có marker phải nhấn lần hai trong vòng 3 giây; lần nhấn đầu chỉ hiện toast.
 - `Số ô hiện` (Slots shown) (1-10) đặt số ô hiện trong popup và Options. Ô bị ẩn vẫn giữ phím tắt và dữ liệu.
 
 ### Khi nào marker mất
 
 - Marker chưa lưu sẽ mất khi bạn tải lại trang hoặc rời trang. Hãy lưu vào ô trước.
-- Cuộn trang hay trang thay đổi không làm marker dịch đi hay mất; chỉ Clear, hoàn tác hoặc tải lại mới xoá nó.
+- Cuộn trang hay trang thay đổi không làm marker dịch đi hay mất; chỉ Clear, hoàn tác hoặc tải lại mới xóa nó.
 - Một ô nạp được trên mọi trang. Nếu ô được lưu ở trang khác, một toast cho biết trang đó.
 
 ### Mẹo

@@ -35,13 +35,13 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 ### Trước khi bắt đầu
 
-- Đặt hoặc xoá vài marker trước.
+- Đặt hoặc xóa vài marker trước.
 
 ### Từng bước
 
 1. Nhấn `Ctrl + Z` để hoàn tác thao tác marker vừa rồi.
 2. Nhấn `Ctrl + Y` để làm lại.
-3. Hoàn tác và làm lại áp dụng cho việc tạo và xoá marker, nạp một ô lưu và ẩn một lớp.
+3. Hoàn tác và làm lại áp dụng cho việc tạo và xóa marker, nạp một ô lưu và ẩn một lớp.
 
 ### Mẹo
 

@@ -38,8 +38,8 @@ Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, th�
 | --- | --- |
 | `Alt + Z` | bật / tắt chế độ Element |
 | `Shift + Z` | đặt hoặc bỏ marker trên phần tử đang rê |
-| `Ctrl + Shift + Z` | bấm để xoá marker Element |
-| `Ctrl + Shift + Alt + Z` | xoá mọi marker Element |
+| `Ctrl + Shift + Z` | bấm để xóa marker Element |
+| `Ctrl + Shift + Alt + Z` | xóa mọi marker Element |
 
 [Hướng dẫn đầy đủ: Chế độ Element](/vi/guide/element-marking)
 
@@ -53,8 +53,8 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 | --- | --- |
 | `Alt + X` | bật / tắt chế độ Free Draw (kéo để vẽ) |
 | `Shift + X` | ghim góc thứ nhất, rồi bấm góc đối diện |
-| `Ctrl + Shift + X` | bấm để xoá marker Free Draw |
-| `Ctrl + Shift + Alt + X` | xoá mọi marker Free Draw |
+| `Ctrl + Shift + X` | bấm để xóa marker Free Draw |
+| `Ctrl + Shift + Alt + X` | xóa mọi marker Free Draw |
 
 [Hướng dẫn đầy đủ: Chế độ Free Draw](/vi/guide/free-draw)
 
@@ -66,9 +66,9 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + Q` | bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để huỷ |
-| `Ctrl + Shift + D` | bấm để xoá bất kỳ marker nào |
-| `Ctrl + Shift + Alt + D` | xoá mọi marker trên trang |
+| `Alt + Q` | bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để hủy |
+| `Ctrl + Shift + D` | bấm để xóa bất kỳ marker nào |
+| `Ctrl + Shift + Alt + D` | xóa mọi marker trên trang |
 | `Esc` | thoát chế độ |
 
 [Hướng dẫn đầy đủ: Chế độ Merge](/vi/guide/element-merge)
@@ -129,23 +129,23 @@ Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay ch�
 
 [Hướng dẫn đầy đủ: Hoàn tác và làm lại](/vi/guide/history)
 
-### Xoá marker {#cleanup}
+### Xóa marker {#cleanup}
 
-Xoá một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.
+Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.
 
-<img class="sm-demo" src="/media/cleanup.gif" alt="Xoá marker" loading="lazy" decoding="async">
+<img class="sm-demo" src="/media/cleanup.gif" alt="Xóa marker" loading="lazy" decoding="async">
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + D` | bấm để xoá một marker bất kỳ |
-| `Ctrl + Shift + Alt + D` | xoá mọi marker trên trang |
-| `Esc` | thoát chế độ xoá |
+| `Ctrl + Shift + D` | bấm để xóa một marker bất kỳ |
+| `Ctrl + Shift + Alt + D` | xóa mọi marker trên trang |
+| `Esc` | thoát chế độ xóa |
 
-[Hướng dẫn đầy đủ: Xoá marker](/vi/guide/cleanup)
+[Hướng dẫn đầy đủ: Xóa marker](/vi/guide/cleanup)
 
 ### Chế độ Hide Layer {#hide-layer}
 
-Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xoá.
+Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xóa.
 
 <img class="sm-demo" src="/media/hide-layer.gif" alt="Chế độ Hide Layer" loading="lazy" decoding="async">
 
@@ -196,14 +196,14 @@ Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ h
 | --- | --- |
 | `Alt + R` | bật / tắt chế độ Arrow (kéo để vẽ) |
 | `Alt + B` | bật / tắt chế độ Redact (kéo để che) |
-| `Ctrl + Shift + X` | bấm để xoá một mũi tên hay một vùng Redact |
+| `Ctrl + Shift + X` | bấm để xóa một mũi tên hay một vùng Redact |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
 [Hướng dẫn đầy đủ: Chế độ Arrow và Redact](/vi/guide/arrow-redact)
 
 ### Chế độ Edit: di chuyển và đổi cỡ {#edit-mode}
 
-Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xoá rồi vẽ lại.
+Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xóa rồi vẽ lại.
 
 <img class="sm-demo" src="/media/edit-mode.gif" alt="Chế độ Edit: di chuyển và đổi cỡ" loading="lazy" decoding="async">
 
@@ -238,7 +238,7 @@ Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, c�
 | `Ctrl + Shift + Alt + C` | chép ảnh trang kèm marker vào clipboard |
 | `Alt + C` | bật / tắt chế độ Crop (kéo một hộp để chụp) |
 | `Ctrl + Shift + Alt + S` | tải ảnh về thành file PNG |
-| `Esc` | huỷ lần đếm ngược |
+| `Esc` | hủy lần đếm ngược |
 
 [Hướng dẫn đầy đủ: Crop, clipboard và độ trễ khi chụp](/vi/guide/crop-clipboard)
 
@@ -323,18 +323,18 @@ Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nh
 
 [Hướng dẫn đầy đủ: Bảng lệnh](/vi/guide/command-palette)
 
-### Phím tắt tuỳ chỉnh {#custom-shortcuts}
+### Phím tắt tùy chỉnh {#custom-shortcuts}
 
 Đặt tổ hợp phím hợp tay bạn ngay trong trang Options - không cần tải lại. Gần như mọi phím tắt đều đổi được, và phím nào cũng tắt riêng được.
 
-<img class="sm-demo" src="/media/custom-shortcuts.gif" alt="Phím tắt tuỳ chỉnh" loading="lazy" decoding="async">
+<img class="sm-demo" src="/media/custom-shortcuts.gif" alt="Phím tắt tùy chỉnh" loading="lazy" decoding="async">
 
 | Phím | Làm gì |
 | --- | --- |
 | `Ctrl + ,` | mở popup |
 | `Ctrl + Alt + ,` | mở trang Options |
 
-[Hướng dẫn đầy đủ: Phím tắt tuỳ chỉnh](/vi/guide/custom-shortcuts)
+[Hướng dẫn đầy đủ: Phím tắt tùy chỉnh](/vi/guide/custom-shortcuts)
 
 ### Chụp màn hình kèm marker {#screenshot-export}
 

@@ -26,8 +26,8 @@ Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, th�
 | --- | --- |
 | `Alt + Z` | bật / tắt chế độ Element |
 | `Shift + Z` | đặt hoặc bỏ marker trên phần tử đang rê |
-| `Ctrl + Shift + Z` | bấm để xoá marker Element |
-| `Ctrl + Shift + Alt + Z` | xoá mọi marker Element |
+| `Ctrl + Shift + Z` | bấm để xóa marker Element |
+| `Ctrl + Shift + Alt + Z` | xóa mọi marker Element |
 | `Esc` | thoát chế độ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
@@ -58,7 +58,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 4. Thả `Alt` rồi click như bình thường để đánh dấu thứ nằm bên dưới.
 5. `Ctrl + Z` hiện lại phần tử vừa ẩn; `Ctrl + Shift + Alt + A` hiện lại mọi lớp đã ẩn. Phím, thời gian chờ và cách chuyển phần tử cha nằm ở Options > `Cấu hình marker` (Marker Configuration) > `Hide Layer` (xem Chế độ Hide Layer).
 
-### Chỉnh hình marker (tuỳ chọn)
+### Chỉnh hình marker (tùy chọn)
 
 - `Alt + O` - đổi hình dạng: `Chữ nhật` (Rectangle), `Oval` hoặc `Thoi` (Diamond).
 - `Alt + W` - đổi cách ôm: `Inscribe`, `Median` hoặc `Circumscribe`.
@@ -69,9 +69,9 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Hoàn tác và dọn dẹp
 
 - `Ctrl + Z` hoàn tác marker vừa đặt, `Ctrl + Y` làm lại.
-- `Ctrl + Shift + Z`, rồi bấm vào một marker để xoá riêng nó. Nhấn `Ctrl + Shift + Z` lần nữa, hoặc `Esc`, để thoát chế độ xoá.
-- `Ctrl + Shift + Alt + Z` xoá mọi marker Element cùng lúc.
-- Marker tạo bằng chế độ Merge cũng tính là marker Element, nên hai phím này xoá cả chúng.
+- `Ctrl + Shift + Z`, rồi bấm vào một marker để xóa riêng nó. Nhấn `Ctrl + Shift + Z` lần nữa, hoặc `Esc`, để thoát chế độ xóa.
+- `Ctrl + Shift + Alt + Z` xóa mọi marker Element cùng lúc.
+- Marker tạo bằng chế độ Merge cũng tính là marker Element, nên hai phím này xóa cả chúng.
 - Khi trên trang không có marker Element nào, hai phím này không làm gì và được nhường cho trang như bình thường.
 
 ### Lưu lại

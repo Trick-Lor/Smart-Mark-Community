@@ -26,8 +26,8 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 | --- | --- |
 | `Alt + X` | bật / tắt chế độ Free Draw (kéo để vẽ) |
 | `Shift + X` | ghim góc thứ nhất, rồi bấm góc đối diện |
-| `Ctrl + Shift + X` | bấm để xoá marker Free Draw |
-| `Ctrl + Shift + Alt + X` | xoá mọi marker Free Draw |
+| `Ctrl + Shift + X` | bấm để xóa marker Free Draw |
+| `Ctrl + Shift + Alt + X` | xóa mọi marker Free Draw |
 | `Esc` | thoát chế độ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
@@ -49,7 +49,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 4. Lặp lại để vẽ thêm marker.
 5. Nhấn `Esc` để thoát khi xong.
 
-### Chỉnh hình marker (tuỳ chọn)
+### Chỉnh hình marker (tùy chọn)
 
 - `Alt + O` - đổi hình dạng: `Chữ nhật` (Rectangle), `Oval` hoặc `Thoi` (Diamond).
 - `Alt + W` - đổi cách ôm: `Inscribe`, `Median` hoặc `Circumscribe`.
@@ -60,8 +60,8 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Hoàn tác và dọn dẹp
 
 - `Ctrl + Z` hoàn tác marker vừa đặt, `Ctrl + Y` làm lại.
-- `Ctrl + Shift + X`, rồi bấm vào một marker để xoá riêng nó. Nhấn `Ctrl + Shift + X` lần nữa, hoặc `Esc`, để thoát chế độ xoá.
-- `Ctrl + Shift + Alt + X` xoá mọi marker Free Draw cùng lúc.
+- `Ctrl + Shift + X`, rồi bấm vào một marker để xóa riêng nó. Nhấn `Ctrl + Shift + X` lần nữa, hoặc `Esc`, để thoát chế độ xóa.
+- `Ctrl + Shift + Alt + X` xóa mọi marker Free Draw cùng lúc.
 - Khi trên trang không có marker Free Draw nào, hai phím này không làm gì và được nhường cho trang như bình thường.
 
 ### Lưu lại

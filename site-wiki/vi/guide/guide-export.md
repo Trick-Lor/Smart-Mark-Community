@@ -45,7 +45,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Từng bước
 
 1. Nhấn `Alt + N` để bật đánh số bước, rồi đánh dấu các thứ theo thứ tự bạn muốn người đọc làm theo.
-2. Tuỳ chọn: viết một nhãn (`Alt + L`) và một ghi chú (`Alt + M`) lên từng marker.
+2. Tùy chọn: viết một nhãn (`Alt + L`) và một ghi chú (`Alt + M`) lên từng marker.
 3. Nhấn `Ctrl + Shift + Alt + G`.
 4. Smart Mark tải về `smart-mark-guide-<site>-<date>.zip` và một toast báo đã lưu hướng dẫn.
 

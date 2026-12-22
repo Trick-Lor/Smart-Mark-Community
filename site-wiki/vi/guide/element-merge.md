@@ -24,9 +24,9 @@ description: "Đánh dấu chính xác một vùng chữ nhật xác định b�
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + Q` | bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để huỷ |
-| `Ctrl + Shift + D` | bấm để xoá bất kỳ marker nào |
-| `Ctrl + Shift + Alt + D` | xoá mọi marker trên trang |
+| `Alt + Q` | bật / tắt chế độ Merge; nhấn lại sau lần bấm đầu để hủy |
+| `Ctrl + Shift + D` | bấm để xóa bất kỳ marker nào |
+| `Ctrl + Shift + Alt + D` | xóa mọi marker trên trang |
 | `Esc` | thoát chế độ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
@@ -46,10 +46,10 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 2. Bấm phần tử thứ nhất. Smart Mark ghi lại góc trên trái của nó và bắt đầu một hộp động.
 3. Rê sang phần tử thứ hai. Viền cam cho thấy khoảng sẽ được đánh dấu.
 4. Bấm phần tử thứ hai. Marker giờ phủ vùng từ góc trên trái của phần tử một tới góc dưới phải của phần tử hai.
-5. Đổi ý sau lần bấm đầu? Nhấn `Alt + Q` lần nữa, hoặc `Esc`, để huỷ.
+5. Đổi ý sau lần bấm đầu? Nhấn `Alt + Q` lần nữa, hoặc `Esc`, để hủy.
 6. Nhấn `Esc` để thoát khi xong.
 
-### Điều chỉnh (tuỳ chọn)
+### Điều chỉnh (tùy chọn)
 
 - `Alt + O` đổi hình dạng, `Alt + W` đổi cách ôm, `Alt + =` / `Alt + -` nới hoặc thu hộp 5 px, `Alt + ]` / `Alt + [` bo góc (xem Hình dạng và cách ôm).
 - Mở trang Options để đặt màu cho Merge.
@@ -57,8 +57,8 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Hoàn tác và dọn dẹp
 
 - `Ctrl + Z` hoàn tác marker vừa đặt, `Ctrl + Y` làm lại.
-- `Ctrl + Shift + D`, rồi bấm vào một marker để xoá riêng nó. Nhấn `Ctrl + Shift + D` lần nữa, hoặc `Esc`, để thoát chế độ xoá.
-- `Ctrl + Shift + Alt + D` xoá mọi marker trên trang.
+- `Ctrl + Shift + D`, rồi bấm vào một marker để xóa riêng nó. Nhấn `Ctrl + Shift + D` lần nữa, hoặc `Esc`, để thoát chế độ xóa.
+- `Ctrl + Shift + Alt + D` xóa mọi marker trên trang.
 - Khi trên trang không có marker nào, hai phím này không làm gì và được nhường cho trang như bình thường.
 
 ### Lưu lại
@@ -70,7 +70,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 - Dùng khi hộp của một phần tử quá nhỏ - chọn phần tử đầu và phần tử cuối để bao trọn cả vùng.
 - Viền cam ở lần bấm thứ hai cho thấy đúng khoảng trước khi bạn chốt.
-- Marker Merge tính là marker Element: `Ctrl + Shift + Z` và `Ctrl + Shift + Alt + Z` cũng xoá được nó.
+- Marker Merge tính là marker Element: `Ctrl + Shift + Z` và `Ctrl + Shift + Alt + Z` cũng xóa được nó.
 - Có thứ đang che phần tử bạn cần? Giữ `Alt` rồi click vào nó để ẩn trước, giống hệt ở Chế độ Element (Ẩn thứ đang che).
 
 :::

@@ -31,7 +31,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Ctrl + Shift + Alt + C` | chép ảnh trang kèm marker vào clipboard |
 | `Alt + C` | bật / tắt chế độ Crop (kéo một hộp để chụp) |
 | `Ctrl + Shift + Alt + S` | tải ảnh về thành file PNG |
-| `Esc` | huỷ lần đếm ngược |
+| `Esc` | hủy lần đếm ngược |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
@@ -67,7 +67,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 - Options > `Cấu hình marker` (Marker Configuration) > `Xuất` (Export) > `Độ trễ khi chụp` (Capture delay): `Tắt` (Off) (mặc định), `3 giây` (3 seconds), `5 giây` (5 seconds) hoặc `10 giây` (10 seconds).
 - Độ trễ áp dụng cho việc tải ảnh về và chép vào clipboard. Chế độ Crop và xuất hướng dẫn không chờ.
-- Một toast đếm ngược 3, 2, 1 rồi mới dựng ảnh. Dùng thời gian đó để mở một menu hoặc rê chuột lên thứ gì đó. `Esc` huỷ (toast báo đã huỷ chụp) và không lưu gì; tắt Smart Mark cho site đó cũng huỷ lần đếm. Nhấn phím lần nữa trong lúc đếm chỉ hiện lại số đếm.
+- Một toast đếm ngược 3, 2, 1 rồi mới dựng ảnh. Dùng thời gian đó để mở một menu hoặc rê chuột lên thứ gì đó. `Esc` hủy (toast báo đã hủy chụp) và không lưu gì; tắt Smart Mark cho site đó cũng hủy lần đếm. Nhấn phím lần nữa trong lúc đếm chỉ hiện lại số đếm.
 - Chép vào clipboard chạy được với độ trễ khoảng 3 giây. Từ 5 giây trở lên trình duyệt từ chối và ảnh được lưu thành file, trừ khi bạn click hoặc nhấn một phím trong lúc đếm ngược.
 
 ### Mẹo
