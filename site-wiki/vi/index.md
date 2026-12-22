@@ -127,6 +127,8 @@ Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ h
 | `Ctrl + Shift + X` | bấm để xóa một mũi tên hay một vùng Redact |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
+
 [Hướng dẫn đầy đủ: Chế độ Arrow và Redact](/vi/guide/arrow-redact)
 
 ### Chế độ Edit: di chuyển và đổi cỡ {#edit-mode}
@@ -140,6 +142,8 @@ Chỉ vào một thứ bằng mũi tên, hoặc che nó bằng vùng làm mờ h
 | `Alt + J` | bật / tắt chế độ Edit |
 | `Ctrl + Z` | hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi |
 | `Esc` | thoát chế độ Edit |
+
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 [Hướng dẫn đầy đủ: Chế độ Edit: di chuyển và đổi cỡ](/vi/guide/edit-mode)
 
@@ -158,6 +162,8 @@ Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đán
 | `Alt + N` | bật / tắt đánh số bước |
 | `Esc` | bỏ nhãn hoặc ghi chú đang sửa |
 
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
+
 [Hướng dẫn đầy đủ: Nhãn, ghi chú và số bước](/vi/guide/labels-notes-steps)
 
 ### Bảng màu marker {#marker-palette}
@@ -169,6 +175,8 @@ Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đán
 | Phím | Làm gì |
 | --- | --- |
 | `Alt + P` | đổi sang màu marker có sẵn kế tiếp |
+
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 [Hướng dẫn đầy đủ: Bảng màu marker](/vi/guide/marker-palette)
 
@@ -199,6 +207,8 @@ Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - 
 | --- | --- |
 | `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
 
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
+
 [Hướng dẫn đầy đủ: Chụp màn hình kèm marker](/vi/guide/screenshot-export)
 
 ### Crop, clipboard và độ trễ khi chụp {#crop-clipboard}
@@ -214,6 +224,8 @@ Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, c�
 | `Ctrl + Shift + Alt + S` | tải ảnh về thành file PNG |
 | `Esc` | hủy lần đếm ngược |
 
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
+
 [Hướng dẫn đầy đủ: Crop, clipboard và độ trễ khi chụp](/vi/guide/crop-clipboard)
 
 ### Xuất hướng dẫn từng bước {#guide-export}
@@ -226,6 +238,8 @@ Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một ph�
 | --- | --- |
 | `Ctrl + Shift + Alt + G` | tải hướng dẫn từng bước về thành file ZIP |
 | `Alt + N` | bật / tắt đánh số bước |
+
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 [Hướng dẫn đầy đủ: Xuất hướng dẫn từng bước](/vi/guide/guide-export)
 
@@ -296,6 +310,8 @@ Trỏ vào một marker hoặc một phần tử và chép một dòng để bà
 | --- | --- |
 | `Ctrl + Shift + Alt + L` | chép locator của marker hoặc phần tử dưới con trỏ |
 
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
+
 [Hướng dẫn đầy đủ: Chép locator](/vi/guide/copy-locator)
 
 ### Chế độ Record và file ghi lại {#record-mode}
@@ -311,6 +327,8 @@ Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thàn
 | `Ctrl + Shift + Alt + I` | nhập một file ghi lại; các bước của nó thành marker đánh số |
 | `Esc` | dừng ghi |
 
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
+
 [Hướng dẫn đầy đủ: Chế độ Record và file ghi lại](/vi/guide/record-mode)
 
 ### So sánh trực quan {#visual-compare}
@@ -324,6 +342,8 @@ Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn. Về sau, so 
 | `Ctrl + Shift + Alt + B` | lưu ảnh chuẩn của vùng marker |
 | `Ctrl + Shift + Alt + V` | so vùng với ảnh chuẩn của nó |
 | `Esc` | gỡ lớp tô màu của một lần so sánh |
+
+_Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 [Hướng dẫn đầy đủ: So sánh trực quan](/vi/guide/visual-compare)
 

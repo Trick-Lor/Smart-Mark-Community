@@ -33,7 +33,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Ctrl + Shift + X` | bấm để xóa một mũi tên hay một vùng Redact |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các phím này tắt sẵn. Bật trong Options > `Phím tắt` (Keyboard Shortcuts), hoặc chạy công cụ từ bảng lệnh (`Alt + Y`).
 
 ## Từng bước và mẹo
 

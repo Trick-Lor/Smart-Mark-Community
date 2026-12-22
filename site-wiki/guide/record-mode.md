@@ -33,7 +33,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 | `Ctrl + Shift + Alt + I` | import a recording file; its steps become numbered markers |
 | `Esc` | stop recording |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+These keys start switched off. Switch them on in Options > `Keyboard Shortcuts`, or run the tool from the command palette (`Alt + Y`).
 
 ## Step by step and tips
 

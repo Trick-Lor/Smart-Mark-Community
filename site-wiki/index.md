@@ -127,6 +127,8 @@ Point at something with an arrow, or hide something with a blur or a solid box. 
 | `Ctrl + Shift + X` | click to remove an arrow or a redaction |
 | `Esc` | drop the drag in progress and leave the mode |
 
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
+
 [Full guide: Arrow and Redact Modes](/guide/arrow-redact)
 
 ### Edit Mode: Move and Resize {#edit-mode}
@@ -140,6 +142,8 @@ Placed a marker a little off? Switch on Edit mode, then drag the marker to move 
 | `Alt + J` | turn Edit mode on or off |
 | `Ctrl + Z` | undo the last move or resize |
 | `Esc` | leave Edit mode |
+
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 [Full guide: Edit Mode: Move and Resize](/guide/edit-mode)
 
@@ -158,6 +162,8 @@ Write a short label on a marker, attach a longer note to it, and number your mar
 | `Alt + N` | step numbers on or off |
 | `Esc` | drop the label or note you are editing |
 
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
+
 [Full guide: Labels, Notes and Steps](/guide/labels-notes-steps)
 
 ### Marker Color Palette {#marker-palette}
@@ -169,6 +175,8 @@ Change the color of your next markers with one key or one click: eight named pre
 | Keys | What it does |
 | --- | --- |
 | `Alt + P` | next marker color preset |
+
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 [Full guide: Marker Color Palette](/guide/marker-palette)
 
@@ -199,6 +207,8 @@ Download a PNG of the page with your markers drawn on it - ready to paste into a
 | --- | --- |
 | `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
 
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
+
 [Full guide: Screenshot with Markers](/guide/screenshot-export)
 
 ### Crop, Clipboard and Capture Delay {#crop-clipboard}
@@ -214,6 +224,8 @@ Capture the page with its markers the way you need it: copy the picture to the c
 | `Ctrl + Shift + Alt + S` | download the picture as a PNG file |
 | `Esc` | cancel a countdown |
 
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
+
 [Full guide: Crop, Clipboard and Capture Delay](/guide/crop-clipboard)
 
 ### Step-by-step Guide Export {#guide-export}
@@ -226,6 +238,8 @@ Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown 
 | --- | --- |
 | `Ctrl + Shift + Alt + G` | download the step-by-step guide as a ZIP |
 | `Alt + N` | step numbers on or off |
+
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 [Full guide: Step-by-step Guide Export](/guide/guide-export)
 
@@ -296,6 +310,8 @@ Point at a marker or an element and copy one line that a test can use to find it
 | --- | --- |
 | `Ctrl + Shift + Alt + L` | copy a locator for the marker or element under the pointer |
 
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
+
 [Full guide: Copy Locator](/guide/copy-locator)
 
 ### Record Mode and Recordings {#record-mode}
@@ -311,6 +327,8 @@ Click through a page and Smart Mark turns what you do into numbered markers and 
 | `Ctrl + Shift + Alt + I` | import a recording file; its steps become numbered markers |
 | `Esc` | stop recording |
 
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
+
 [Full guide: Record Mode and Recordings](/guide/record-mode)
 
 ### Visual Compare {#visual-compare}
@@ -324,6 +342,8 @@ Save a picture of a marked region as a baseline. Later, compare the region with 
 | `Ctrl + Shift + Alt + B` | save a baseline picture of the marker's region |
 | `Ctrl + Shift + Alt + V` | compare the region with its baseline |
 | `Esc` | remove the tint of a comparison |
+
+_Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 [Full guide: Visual Compare](/guide/visual-compare)
 

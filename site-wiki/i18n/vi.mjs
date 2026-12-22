@@ -26,6 +26,8 @@ export const LABELS_VI = {
     videoSoon      : "Video sẽ có sớm.",
     sinceNote      : "Có từ Smart Mark {version}. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.",
     rebindNote     : "Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).",
+    keysOffNote    : "Các phím này tắt sẵn. Bật trong Options > {{ui:UI_SECTION_SHORTCUTS}}, hoặc chạy công cụ từ bảng lệnh (`Alt + Y`).",
+    keysOffShort   : "Phím tắt sẵn: bật trong Options > {{ui:UI_SECTION_SHORTCUTS}}.",
     groups         : {
         mark     : "Đánh dấu",
         explain  : "Giải thích",

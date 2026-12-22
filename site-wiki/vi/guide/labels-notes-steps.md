@@ -33,7 +33,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Alt + N` | bật / tắt đánh số bước |
 | `Esc` | bỏ nhãn hoặc ghi chú đang sửa |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các phím này tắt sẵn. Bật trong Options > `Phím tắt` (Keyboard Shortcuts), hoặc chạy công cụ từ bảng lệnh (`Alt + Y`).
 
 ## Từng bước và mẹo
 

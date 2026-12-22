@@ -31,7 +31,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | `Ctrl + Shift + Alt + G` | tải hướng dẫn từng bước về thành file ZIP |
 | `Alt + N` | bật / tắt đánh số bước |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các phím này tắt sẵn. Bật trong Options > `Phím tắt` (Keyboard Shortcuts), hoặc chạy công cụ từ bảng lệnh (`Alt + Y`).
 
 ## Từng bước và mẹo
 
