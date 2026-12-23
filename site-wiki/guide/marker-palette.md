@@ -9,7 +9,7 @@ Change the color of your next markers with one key or one click: eight named pre
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` under the list switches on every key at once.
+2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` above the list switches on every key at once.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/marker-palette.en.png)
 

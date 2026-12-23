@@ -9,7 +9,7 @@ Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đán
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở dưới danh sách bật mọi phím cùng lúc.
+2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở trên danh sách bật mọi phím cùng lúc.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/labels-notes-steps.vi.png)
 

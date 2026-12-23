@@ -2,7 +2,7 @@
  * @file ./site/i18n/vi.mjs
  * @description Vietnamese copy for the docs site, keyed by feature id. Read by .agents/scripts/gen-feature-guides.mjs and gen-landing.mjs; a missing field falls back to English and is printed as a gap, a toneless string aborts the run (lib/toneless-check.mjs). Full diacritics only. Product words stay in English like the extension's own vi locale: Smart Mark, marker, Element / Free Draw / Merge, Image, Options, Oval, Inscribe / Median / Circumscribe, toast; Rectangle is "Chu nhat" and Diamond is "Thoi" there too.
  * @scope project
- * @updated-at 2026-12-17
+ * @updated-at 2026-12-23
  */
 
 "use strict";
@@ -29,7 +29,7 @@ export const LABELS_VI = {
     keysOffTitle   : "Phím tắt sẵn",
     keysOffSteps   : [
         "Mở Options (`Ctrl + Alt + ,`) > {{ui:UI_SECTION_SHORTCUTS}}.",
-        "Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. {{ui:LABEL_SHORTCUTS_ALL_ON}} ở dưới danh sách bật mọi phím cùng lúc.",
+        "Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. {{ui:LABEL_SHORTCUTS_ALL_ON}} ở trên danh sách bật mọi phím cùng lúc.",
         "Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`."
     ],
     keysOffSince   : "Cần Smart Mark {version} trở lên.",
@@ -395,8 +395,8 @@ export const FEATURES_VI = {
                 heading: "Từng bước",
                 lines: [
                     "1. Bôi đen đoạn chữ bằng chuột.",
-                    "2. Chuột phải lên đó và chọn mục Smart Mark. Tên mục cho biết nó sẽ làm gì, lúc đầu là Đánh dấu chữ: khung bao (một marker quanh đoạn chữ).",
-                    "3. Muốn tô một dải màu lên từng dòng thì đổi kiểu mặc định một lần: Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_TEXT}} > {{ui:UI_TEXT_STYLE_LABEL}}. Khi đó mục sẽ ghi Đánh dấu chữ: tô từng dòng.",
+                    "2. Chuột phải lên đó và mở mục Smart Mark.",
+                    "3. Chọn Đánh dấu chữ: khung bao (một marker quanh đoạn chữ) hoặc Đánh dấu chữ: tô từng dòng (mỗi dòng một dải màu).",
                     "4. Đoạn chữ được đánh dấu, vùng bôi đen tự bỏ, và một toast xác nhận."
                 ]
             },
@@ -405,7 +405,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Lệnh Đánh dấu chữ đã bôi đen mặc định chưa có phím tắt. Gán phím trong Options > {{ui:UI_SECTION_SHORTCUTS}}, ví dụ `Alt + I`.",
                     "- Phím tắt dùng kiểu mặc định: Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_TEXT}} > {{ui:UI_TEXT_STYLE_LABEL}} ({{ui:LABEL_TEXT_STYLE_BOX}} hoặc {{ui:LABEL_TEXT_STYLE_LINES}}).",
-                    "- Khi đã gán, mục chuột phải hiện luôn phím đó, ví dụ Smart Mark - Đánh dấu chữ: khung bao (Alt+I)."
+                    "- Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+I). Đổi phím hoặc đổi ngôn ngữ thì menu đổi theo ngay."
                 ]
             },
             {
@@ -1003,7 +1003,7 @@ export const FEATURES_VI = {
                     "- `Esc` không đổi được. Phím mở popup `Ctrl + ,` thuộc về Chrome: đổi nó tại chrome://extensions/shortcuts.",
                     "- Vài hành động không có phím mặc định (ví dụ Toggle combo display); bấm {{ui:LABEL_SHORTCUT_EDIT}} để gán phím.",
                     "- Bỏ chọn ô ở đầu một dòng để tắt riêng phím tắt đó; tổ hợp phím vẫn được giữ và hiện bị gạch ngang.",
-                    "- {{ui:LABEL_SHORTCUTS_ALL_ON}} ở dưới danh sách bật cùng lúc mọi phím tắt đang tắt; con số trên nút cho biết còn bao nhiêu phím đang tắt.",
+                    "- {{ui:LABEL_SHORTCUTS_ALL_ON}} ở trên danh sách bật cùng lúc mọi phím tắt đang tắt; con số trên nút cho biết còn bao nhiêu phím đang tắt.",
                     "- Danh sách phím tắt trong popup và Options luôn hiện tổ hợp bạn đang dùng."
                 ]
             }

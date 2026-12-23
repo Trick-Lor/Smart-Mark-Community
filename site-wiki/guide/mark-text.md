@@ -45,15 +45,15 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### Step by step
 
 1. Select the text with the mouse.
-2. Right-click it and choose the Smart Mark item. Its name says what it will do, at first Mark text: box (one marker around the selection).
-3. For a highlight band on each line instead, change the default style once: Options > `Marker Configuration` > `Selected text` > `Default text style`. The item then reads Mark text: highlight lines.
+2. Right-click it and open Smart Mark.
+3. Pick Mark text: box (one marker around the selection) or Mark text: highlight lines (one band per line).
 4. The text is marked, the selection is cleared, and a toast confirms it.
 
 ### With a shortcut
 
 - Mark selected text has no key at first. Give it one in Options > `Keyboard Shortcuts`, for example `Alt + I`.
-- The shortcut marks in the same default style: Options > `Marker Configuration` > `Selected text` > `Default text style` (`Box` or `Highlight lines`).
-- Once bound, the right-click item shows the key, for example Smart Mark - Mark text: box (Alt+I).
+- The shortcut marks in the default style: Options > `Marker Configuration` > `Selected text` > `Default text style` (`Box` or `Highlight lines`).
+- Once bound, the right-click item of the default style shows the key, for example Mark text: box (Alt+I). Rebind the key or switch the language and the menu follows at once.
 
 ### Tips
 

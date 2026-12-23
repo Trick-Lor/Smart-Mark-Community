@@ -45,15 +45,15 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Từng bước
 
 1. Bôi đen đoạn chữ bằng chuột.
-2. Chuột phải lên đó và chọn mục Smart Mark. Tên mục cho biết nó sẽ làm gì, lúc đầu là Đánh dấu chữ: khung bao (một marker quanh đoạn chữ).
-3. Muốn tô một dải màu lên từng dòng thì đổi kiểu mặc định một lần: Options > `Cấu hình marker` (Marker Configuration) > `Chữ đã bôi đen` (Selected text) > `Kiểu đánh dấu chữ mặc định` (Default text style). Khi đó mục sẽ ghi Đánh dấu chữ: tô từng dòng.
+2. Chuột phải lên đó và mở mục Smart Mark.
+3. Chọn Đánh dấu chữ: khung bao (một marker quanh đoạn chữ) hoặc Đánh dấu chữ: tô từng dòng (mỗi dòng một dải màu).
 4. Đoạn chữ được đánh dấu, vùng bôi đen tự bỏ, và một toast xác nhận.
 
 ### Dùng phím tắt
 
 - Lệnh Đánh dấu chữ đã bôi đen mặc định chưa có phím tắt. Gán phím trong Options > `Phím tắt` (Keyboard Shortcuts), ví dụ `Alt + I`.
 - Phím tắt dùng kiểu mặc định: Options > `Cấu hình marker` (Marker Configuration) > `Chữ đã bôi đen` (Selected text) > `Kiểu đánh dấu chữ mặc định` (Default text style) (`Khung bao` (Box) hoặc `Tô từng dòng` (Highlight lines)).
-- Khi đã gán, mục chuột phải hiện luôn phím đó, ví dụ Smart Mark - Đánh dấu chữ: khung bao (Alt+I).
+- Khi đã gán, mục chuột phải của kiểu mặc định hiện luôn phím đó, ví dụ Đánh dấu chữ: khung bao (Alt+I). Đổi phím hoặc đổi ngôn ngữ thì menu đổi theo ngay.
 
 ### Mẹo
 
