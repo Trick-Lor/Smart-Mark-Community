@@ -53,6 +53,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### What the list shows
 
 - Every action that works on a page, with its group and its current key. Actions with no key are in the list too; this is the easy way to run Save as auto-mark rule, Forget saved markers and Discard recording.
+- With an empty box, the five actions you last ran from the palette come first under `Recently used`, the rest under `Other commands`. The newest one is selected, so `Alt + Y` then `Enter` repeats it. An action you run by its key is not added.
 - An action that cannot run right now is greyed out with the reason (Nothing to undo, No markers on this page, No recorded steps, and similar). The arrow keys skip it.
 - The 20 slot rows appear only when your words match them.
 - Left out: the popup key (it belongs to Chrome), `Esc`, the palette itself, and actions that need the pointer position to aim, such as marking the hovered element.
@@ -62,6 +63,6 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 - While the box is open it takes every key and click: the page sees no typed key, and a click on a row, or the second click of a double click on it, never marks or hides what is under it. The current mode stays on.
 - An action run from the palette goes through the same checks as its key. A site you switched off stays off, but a shortcut you switched off in Options still runs from the palette.
 - Label, note, copy locator and the baselines use the pointer's place from before the box opened.
-- The palette follows your light or dark system setting and nothing about it is stored.
+- The palette takes the colors of your Smart Mark theme. The list of recent actions is kept on this device only: which actions, nothing about the page. An incognito window adds nothing to it.
 
 :::

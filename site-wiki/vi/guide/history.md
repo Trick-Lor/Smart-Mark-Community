@@ -46,6 +46,6 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Mẹo
 
 - Khi không còn gì để hoàn tác, `Ctrl + Z` về lại trang như bình thường (ví dụ để hoàn tác chữ bạn gõ).
-- `Độ sâu hoàn tác` (Undo depth) (10-500) nằm trong Options > `Cấu hình marker` (Marker Configuration).
+- `Độ sâu hoàn tác` (Undo depth) (10-500) nằm trong Options > `Hành vi đánh dấu` (Marking Behavior).
 
 :::

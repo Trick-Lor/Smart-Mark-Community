@@ -9,7 +9,7 @@ Chỉ vào một thứ bằng mũi tên: kéo một lần từ điểm đầu t�
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.
+2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở dưới danh sách bật mọi phím cùng lúc.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/arrow-mode.vi.png)
 
@@ -56,7 +56,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 2. Nhấn chuột ở điểm mũi tên bắt đầu, kéo, rồi thả ở nơi đầu mũi tên cần tới. Lúc kéo bạn thấy mũi tên đúng như sẽ vẽ.
 3. Kéo ngắn hơn 8 px thì không vẽ gì. `Esc` giữa lúc kéo bỏ nét đang kéo và thoát chế độ.
 4. Trang không nhận các lần nhấn chuột này khi chế độ đang bật.
-5. Mũi tên lấy màu, độ dày và kiểu nét hiện tại của marker. `Đầu mũi tên` (Arrow head) trong Options > `Cấu hình marker` (Marker Configuration) quyết định đầu mũi tên: `Ở đầu cuối` (At the end) (mặc định), `Cả hai đầu` (Both ends) hoặc `Không (đường thẳng)` (None (line)). Mũi tên giữ nguyên kiểu lúc nó được vẽ.
+5. Mũi tên lấy màu, độ dày và kiểu nét hiện tại của marker. `Đầu mũi tên` (Arrow head) trong Options > `Nhãn & Chú thích` (Labels & Annotations) quyết định đầu mũi tên: `Ở đầu cuối` (At the end) (mặc định), `Cả hai đầu` (Both ends) hoặc `Không (đường thẳng)` (None (line)). Mũi tên giữ nguyên kiểu lúc nó được vẽ.
 
 ### Dùng như mọi marker
 

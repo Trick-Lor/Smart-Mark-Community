@@ -400,7 +400,7 @@ Smart Mark stays out of your way: shortcuts pause while you type, a key is only 
 | Keys | What it does |
 | --- | --- |
 | `Ctrl + ,` | open the popup (`Disable on this site` is in its footer) |
-| `Ctrl + Alt + ,` | open the Options page (`Site access` section) |
+| `Ctrl + Alt + ,` | open the Options page (`Site Access` section) |
 
 [Full guide: Typing and Site Access](/guide/site-control)
 

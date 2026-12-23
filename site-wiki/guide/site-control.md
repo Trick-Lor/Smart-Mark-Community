@@ -29,7 +29,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 | Keys | What it does |
 | --- | --- |
 | `Ctrl + ,` | open the popup (`Disable on this site` is in its footer) |
-| `Ctrl + Alt + ,` | open the Options page (`Site access` section) |
+| `Ctrl + Alt + ,` | open the Options page (`Site Access` section) |
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
@@ -56,7 +56,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### Turn Smart Mark off on a site
 
 1. Open the popup and use `Disable on this site` in the footer, or
-2. open the Options page, expand `Site access`, type a domain, and press `Add`. Remove a site from the same list.
+2. open the Options page, expand `Site Access`, type a domain, and press `Add`. Remove a site from the same list.
 3. On a listed site and its subdomains every shortcut is off. Markers already on the page stay visible, and the change applies without a reload.
 
 ### Switch off a single shortcut

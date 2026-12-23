@@ -400,7 +400,7 @@ Smart Mark không cản đường bạn: phím tắt tạm nghỉ khi bạn đan
 | Phím | Làm gì |
 | --- | --- |
 | `Ctrl + ,` | mở popup (`Tắt trên trang này` (Disable on this site) nằm ở chân popup) |
-| `Ctrl + Alt + ,` | mở trang Options (mục `Quyền theo trang` (Site access)) |
+| `Ctrl + Alt + ,` | mở trang Options (mục `Quyền theo trang` (Site Access)) |
 
 [Hướng dẫn đầy đủ: Khi gõ chữ và tắt theo site](/vi/guide/site-control)
 

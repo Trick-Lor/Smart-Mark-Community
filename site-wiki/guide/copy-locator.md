@@ -9,7 +9,7 @@ Point at a marker or an element and copy one line that a test can use to find it
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload.
+2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` under the list switches on every key at once.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/copy-locator.en.png)
 
@@ -63,7 +63,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 
 ### Pick the format
 
-- Options > `Marker Configuration` > `Locators` > `Locator format`: `Playwright assertion` (default), `Playwright locator`, `CSS selector` or `XPath`.
+- Options > `Capture & Export` > `Locator format`: `Playwright assertion` (default), `Playwright locator`, `CSS selector` or `XPath`.
 - The default line looks like `await expect(page.getByRole('button', { name: 'Save', exact: true })).toBeVisible();`. The locator format drops the `await expect(...)` part.
 - Smart Mark picks the first way that matches only that element: a test id attribute (such as `data-testid`), the role with its name, the label, the placeholder, the alt text, the title, short own text (40 characters at most), then a CSS path. A way that matches nothing or several elements is skipped.
 - Quotes and backslashes are escaped for the format you chose.

@@ -56,7 +56,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 2. Vẫn giữ `Alt` và click: phần tử đó bị ẩn, không có marker nào được đặt.
 3. Chọn nhầm? Vẫn giữ `Alt` và lăn chuột lên để chuyển sang phần tử cha, lăn xuống để quay lại. Trang không cuộn trong lúc đó.
 4. Thả `Alt` rồi click như bình thường để đánh dấu thứ nằm bên dưới.
-5. `Ctrl + Z` hiện lại phần tử vừa ẩn; `Ctrl + Shift + Alt + A` hiện lại mọi lớp đã ẩn. Phím, thời gian chờ và cách chuyển phần tử cha nằm ở Options > `Cấu hình marker` (Marker Configuration) > `Hide Layer` (xem Chế độ Hide Layer).
+5. `Ctrl + Z` hiện lại phần tử vừa ẩn; `Ctrl + Shift + Alt + A` hiện lại mọi lớp đã ẩn. Phím, thời gian chờ và cách chuyển phần tử cha nằm ở Options > `Hành vi đánh dấu` (Marking Behavior) > `Hide Layer` (xem Chế độ Hide Layer).
 
 ### Chỉnh hình marker (tùy chọn)
 

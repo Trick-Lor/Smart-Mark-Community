@@ -44,7 +44,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 
 ### Follow the element
 
-1. Open Options > `Marker Configuration` > `Page layout` and switch `Follow the element` on (it is off by default).
+1. Open Options > `Marking Behavior` and switch `Follow the element` on (it is off by default).
 2. A marker made in Element mode remembers which element it was made on. After the window is resized, a scroll settles, the page changes or an image finishes loading, the marker moves to the element's new box. Its label, badge and note move along.
 3. If the element is gone, the marker stays where it was and Smart Mark looks for the element again after 2 to 16 seconds, not at once. Nothing is ever deleted.
 4. Free Draw, Merge, Image, text highlight, arrow and redaction markers belong to no element, so they never follow.
@@ -67,7 +67,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 3. A toast says how many markers went into the rule and how many were left out. Drawn boxes, arrows, redactions, text highlights, Merge and Image markers belong to no element, so they are left out. A rule holds 30 markers at most.
 4. From now on a page whose address matches the rule gets those markers on those elements without a key press, with a toast Auto-mark rule markers placed. An element that shows up later is marked when it appears (Smart Mark watches for about 30 seconds).
 5. Placing a rule's markers adds no undo steps. A marker you remove stays removed until the page is reloaded.
-6. Manage the rules in Options > `Site access` > `Auto-mark rules`: one row per rule with its name, address pattern and marker count, a switch (`On`), `Edit` and `Delete`, plus `Delete all rules`, which also removes rule items this version cannot read (they are otherwise kept untouched).
+6. Manage the rules in Options > `Site Access` > `Auto-mark rules`: one row per rule with its name, address pattern and marker count, a switch (`On`), `Edit` and `Delete`, plus `Delete all rules`, which also removes rule items this version cannot read (they are otherwise kept untouched).
 
 ### Address patterns
 

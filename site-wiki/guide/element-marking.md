@@ -56,7 +56,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 2. Keep `Alt` held and click: that element is hidden, nothing is marked.
 3. Wrong element? Keep `Alt` held and roll the mouse wheel up to move to the parent element, down to go back. The page does not scroll meanwhile.
 4. Release `Alt` and click as usual to mark what was underneath.
-5. `Ctrl + Z` shows the last hidden element again; `Ctrl + Shift + Alt + A` shows every hidden layer. The key, the delay and the climb method are in Options > `Marker Configuration` > `Hide Layer` (see Hide Layer Mode).
+5. `Ctrl + Z` shows the last hidden element again; `Ctrl + Shift + Alt + A` shows every hidden layer. The key, the delay and the climb method are in Options > `Marking Behavior` > `Hide Layer` (see Hide Layer Mode).
 
 ### Shape the marker (optional)
 

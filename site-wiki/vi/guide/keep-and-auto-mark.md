@@ -44,7 +44,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 ### Bám theo phần tử
 
-1. Mở Options > `Cấu hình marker` (Marker Configuration) > `Bố cục trang` (Page layout) và bật `Bám theo phần tử` (Follow the element) (mặc định là tắt).
+1. Mở Options > `Hành vi đánh dấu` (Marking Behavior) và bật `Bám theo phần tử` (Follow the element) (mặc định là tắt).
 2. Marker tạo bằng chế độ Element nhớ nó đã được tạo trên phần tử nào. Sau khi đổi cỡ cửa sổ, một lần cuộn dừng lại, trang thay đổi hoặc một ảnh tải xong, marker chuyển tới hộp mới của phần tử. Nhãn, huy hiệu và ghi chú đi theo.
 3. Nếu phần tử không còn, marker đứng yên tại chỗ cũ và Smart Mark tìm lại phần tử đó sau 2 đến 16 giây, không phải ngay lập tức. Không có gì bị xóa.
 4. Marker Free Draw, Merge, Image, vùng tô chữ, mũi tên và Redact không thuộc phần tử nào, nên không bao giờ bám theo.
@@ -67,7 +67,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 3. Một toast cho biết bao nhiêu marker đã vào quy tắc và bao nhiêu bị bỏ ra ngoài. Hộp vẽ tay, mũi tên, vùng Redact, vùng tô chữ, marker Merge và Image không thuộc phần tử nào nên bị bỏ ra. Một quy tắc chứa tối đa 30 marker.
 4. Từ giờ, trang nào có địa chỉ khớp quy tắc sẽ có các marker đó trên các phần tử đó mà không cần nhấn phím, kèm một toast báo đã đặt. Phần tử xuất hiện muộn được đánh dấu khi nó xuất hiện (Smart Mark theo dõi khoảng 30 giây).
 5. Việc đặt marker của quy tắc không tạo bước hoàn tác. Marker bạn xóa sẽ vắng mặt cho tới khi trang được tải lại.
-6. Quản lý quy tắc trong Options > `Quyền theo trang` (Site access) > `Quy tắc tự đánh dấu` (Auto-mark rules): mỗi quy tắc một hàng với tên, mẫu địa chỉ và số marker, một công tắc (`Bật` (On)), `Sửa` (Edit) và `Xóa` (Delete), cùng nút `Xóa mọi quy tắc` (Delete all rules), nút này cũng xóa cả những mục quy tắc mà phiên bản này không đọc được (nếu không thì chúng được giữ nguyên).
+6. Quản lý quy tắc trong Options > `Quyền theo trang` (Site Access) > `Quy tắc tự đánh dấu` (Auto-mark rules): mỗi quy tắc một hàng với tên, mẫu địa chỉ và số marker, một công tắc (`Bật` (On)), `Sửa` (Edit) và `Xóa` (Delete), cùng nút `Xóa mọi quy tắc` (Delete all rules), nút này cũng xóa cả những mục quy tắc mà phiên bản này không đọc được (nếu không thì chúng được giữ nguyên).
 
 ### Mẫu địa chỉ
 

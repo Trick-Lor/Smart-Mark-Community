@@ -9,7 +9,7 @@ Write a short label on a marker, attach a longer note to it, and number your mar
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload.
+2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` under the list switches on every key at once.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/labels-notes-steps.en.png)
 
@@ -75,7 +75,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 
 ### Look and size
 
-- Options > `Marker Configuration` > `Labels and steps`: `Label position` (`Above`, `Below` or `Inside`), `Label text size` (10-32 px) and `Step badge size` (16-40 px).
+- Options > `Labels & Annotations`: `Label position` (`Above`, `Below` or `Inside`), `Label text size` (10-32 px) and `Step badge size` (16-40 px).
 - A label keeps the place and size it was written with.
 - The label box uses the marker's own color, with black or white text for contrast.
 

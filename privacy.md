@@ -2,12 +2,12 @@
 file: ./docs/privacy.md
 description: Privacy policy for the Smart Mark Chrome extension. Hosted publicly to serve as the Chrome Web Store privacy policy URL.
 scope: project
-updated-at: 2026-11-30
+updated-at: 2026-12-22
 ---
 
 # Smart Mark - Privacy Policy
 
-Last updated: 2026-11-30
+Last updated: 2026-12-22
 
 Smart Mark is a Chrome extension that overlays canvas markers on web pages, controlled by keyboard shortcuts. This policy explains what the extension stores and what it deliberately does not do.
 
@@ -26,6 +26,7 @@ Smart Mark saves only your own settings and marker layouts, using Chrome's built
 - Visual-compare baselines (only when you press Save baseline, Ctrl+Shift+Alt+B): a picture (PNG) of the part of the page inside the marker you chose, as it looked on your screen, with the page address (origin and path only) and the short element description above; kept in chrome.storage.local on this device until you delete it (per page by shortcut, or all of them in Options), or until the oldest make room for new ones (at most 50). It can show any text or image that was in that part of the page; a region under a redaction holds the blurred or covered pixels. It is never sent anywhere.
 - Profiles: the named sets of the settings above that you create, kept on this device. You can export one to a JSON file and import it back; the file goes only where you save it.
 - Options and popup panel state (which sections are expanded).
+- Recent commands: which five of Smart Mark's own commands you last ran from the command palette (Alt+Y), kept in chrome.storage.local on this device so the palette can list them first. Only the command is kept, nothing about the page you were on, and nothing is added in incognito windows.
 - Diagnostics log (only while you switch Diagnostics on in Options): the extension's own recent events, kept on this device so you can copy them into a bug report. Switching Diagnostics off deletes it.
 
 The current mode, the marker numbering and the undo / redo steps are kept in memory for the current page load only (marker data only, no page content). Smart Mark does not use the page's own session storage or local storage, and unless you switch on "Keep markers per page", nothing is kept once the page is closed or reloaded.

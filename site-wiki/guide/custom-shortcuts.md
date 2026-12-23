@@ -49,6 +49,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 - `Esc` cannot be rebound. The popup shortcut `Ctrl + ,` belongs to Chrome: change it at chrome://extensions/shortcuts.
 - Some actions ship without a key (for example Toggle combo display); `Edit` gives them one.
 - Untick a row's checkbox to switch that shortcut off; its combo is kept and shown struck through.
+- `Turn all on` under the list switches on every shortcut that is off, in one click; the number on it says how many are off.
 - The popup and options shortcut lists always show your live combos.
 
 :::

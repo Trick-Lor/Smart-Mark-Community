@@ -9,7 +9,7 @@ Trỏ vào một marker hoặc một phần tử và chép một dòng để bà
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.
+2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở dưới danh sách bật mọi phím cùng lúc.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/copy-locator.vi.png)
 
@@ -63,7 +63,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 ### Chọn định dạng
 
-- Options > `Cấu hình marker` (Marker Configuration) > `Locator` (Locators) > `Định dạng locator` (Locator format): `Playwright assertion` (mặc định), `Playwright locator`, `CSS selector` hoặc `XPath`.
+- Options > `Chụp & Xuất` (Capture & Export) > `Định dạng locator` (Locator format): `Playwright assertion` (mặc định), `Playwright locator`, `CSS selector` hoặc `XPath`.
 - Dòng mặc định trông như `await expect(page.getByRole('button', { name: 'Save', exact: true })).toBeVisible();`. Định dạng locator bỏ phần `await expect(...)`.
 - Smart Mark chọn cách đầu tiên chỉ khớp đúng phần tử đó: thuộc tính test id (như `data-testid`), vai trò kèm tên, label, placeholder, alt text, title, chữ ngắn của chính phần tử (tối đa 40 ký tự), rồi đến đường dẫn CSS. Cách nào không khớp gì hoặc khớp nhiều phần tử thì bị bỏ qua.
 - Dấu nháy và dấu gạch chéo ngược được escape cho đúng định dạng bạn chọn.

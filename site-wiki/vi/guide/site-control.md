@@ -29,7 +29,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 | Phím | Làm gì |
 | --- | --- |
 | `Ctrl + ,` | mở popup (`Tắt trên trang này` (Disable on this site) nằm ở chân popup) |
-| `Ctrl + Alt + ,` | mở trang Options (mục `Quyền theo trang` (Site access)) |
+| `Ctrl + Alt + ,` | mở trang Options (mục `Quyền theo trang` (Site Access)) |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
@@ -56,7 +56,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Tắt Smart Mark trên một site
 
 1. Mở popup và dùng `Tắt trên trang này` (Disable on this site) ở chân popup, hoặc
-2. mở trang Options, mở rộng mục `Quyền theo trang` (Site access), gõ tên miền rồi nhấn `Thêm` (Add). Xóa một site cũng ở danh sách đó.
+2. mở trang Options, mở rộng mục `Quyền theo trang` (Site Access), gõ tên miền rồi nhấn `Thêm` (Add). Xóa một site cũng ở danh sách đó.
 3. Trên site có trong danh sách và các tên miền con của nó, mọi phím tắt đều tắt. Marker đã có trên trang vẫn hiển thị, và thay đổi áp dụng không cần tải lại.
 
 ### Tắt riêng một phím tắt

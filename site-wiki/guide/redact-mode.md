@@ -9,7 +9,7 @@ Hide something with a blur or a solid box: one drag over it. The box covers it o
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload.
+2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` under the list switches on every key at once.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/redact-mode.en.png)
 
@@ -54,7 +54,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 
 1. Press `Alt + B` to turn on Redact mode. A toast says Redact: ON.
 2. Drag a box over what you want to hide and release. A drag shorter than 6 px draws nothing; `Esc` during a drag drops it and leaves the mode.
-3. `Redact style` in Options > `Marker Configuration`: `Blur` (default) or `Solid box`. A redaction keeps the style it was drawn with.
+3. `Redact style` in Options > `Labels & Annotations`: `Blur` (default) or `Solid box`. A redaction keeps the style it was drawn with.
 4. In every picture Smart Mark makes (screenshot download, clipboard copy, Crop, guide export) a redaction is always covered, whatever mode is on: a blur redaction is turned into coarse blocks and blurred, and a solid one is painted over; both are applied before marker frames, labels and badges are drawn.
 
 ### What a redaction does not do

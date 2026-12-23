@@ -60,7 +60,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 ### Thiết lập
 
-- Options > `Cấu hình marker` (Marker Configuration) > `Hide Layer`: `Ẩn trong Element và Merge` (Hide in Element and Merge) (bật / tắt), `Phím ẩn` (Hide modifier) (`Alt`, `Shift` hoặc `Ctrl`), `Lên khung cha` (Climb to parent) (`Lăn chuột` (Mouse wheel), `Mũi tên lên / xuống` (Arrow up / down), `Cộng / trừ` (Plus / minus) hoặc `Phím tắt tự chọn` (Custom shortcuts)) và `Thời gian chờ khi ẩn` (Hide preview delay) (mặc định 300 ms).
+- Options > `Hành vi đánh dấu` (Marking Behavior) > `Hide Layer`: `Ẩn trong Element và Merge` (Hide in Element and Merge) (bật / tắt), `Phím ẩn` (Hide modifier) (`Alt`, `Shift` hoặc `Ctrl`), `Lên khung cha` (Climb to parent) (`Lăn chuột` (Mouse wheel), `Mũi tên lên / xuống` (Arrow up / down), `Cộng / trừ` (Plus / minus) hoặc `Phím tắt tự chọn` (Custom shortcuts)) và `Thời gian chờ khi ẩn` (Hide preview delay) (mặc định 300 ms).
 - Options > `Thông báo` (Notifications): `Toast khi ẩn` (Hide Layer toast) và `Số lớp ẩn trên icon` (Hidden count badge). Options > `Màu & Kiểu dáng` (Colors & Style): `Xem trước khi ẩn` (Hide preview).
 
 ### Mẹo

@@ -9,7 +9,7 @@ Point at something with an arrow: one drag from the start to the tip. An arrow i
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload.
+2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` under the list switches on every key at once.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/arrow-mode.en.png)
 
@@ -56,7 +56,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 2. Press where the arrow starts, drag, and release where the tip should be. The drag shows the arrow as it will be.
 3. A drag shorter than 8 px draws nothing. `Esc` during a drag drops it and leaves the mode.
 4. The page receives none of these mouse presses while the mode is on.
-5. The arrow takes the current marker color, line width and line style. `Arrow head` in Options > `Marker Configuration` decides the head: `At the end` (default), `Both ends` or `None (line)`. An arrow keeps the look it was drawn with.
+5. The arrow takes the current marker color, line width and line style. `Arrow head` in Options > `Labels & Annotations` decides the head: `At the end` (default), `Both ends` or `None (line)`. An arrow keeps the look it was drawn with.
 
 ### Work with it like any marker
 

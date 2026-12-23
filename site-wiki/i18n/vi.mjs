@@ -29,7 +29,7 @@ export const LABELS_VI = {
     keysOffTitle   : "Phím tắt sẵn",
     keysOffSteps   : [
         "Mở Options (`Ctrl + Alt + ,`) > {{ui:UI_SECTION_SHORTCUTS}}.",
-        "Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.",
+        "Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. {{ui:LABEL_SHORTCUTS_ALL_ON}} ở dưới danh sách bật mọi phím cùng lúc.",
         "Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`."
     ],
     keysOffSince   : "Cần Smart Mark {version} trở lên.",
@@ -150,7 +150,7 @@ export const FEATURES_VI = {
                     "2. Vẫn giữ `Alt` và click: phần tử đó bị ẩn, không có marker nào được đặt.",
                     "3. Chọn nhầm? Vẫn giữ `Alt` và lăn chuột lên để chuyển sang phần tử cha, lăn xuống để quay lại. Trang không cuộn trong lúc đó.",
                     "4. Thả `Alt` rồi click như bình thường để đánh dấu thứ nằm bên dưới.",
-                    "5. `Ctrl + Z` hiện lại phần tử vừa ẩn; `Ctrl + Shift + Alt + A` hiện lại mọi lớp đã ẩn. Phím, thời gian chờ và cách chuyển phần tử cha nằm ở Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_HIDE}} (xem Chế độ Hide Layer)."
+                    "5. `Ctrl + Z` hiện lại phần tử vừa ẩn; `Ctrl + Shift + Alt + A` hiện lại mọi lớp đã ẩn. Phím, thời gian chờ và cách chuyển phần tử cha nằm ở Options > {{ui:UI_SECTION_BEHAVIOR}} > {{ui:UI_GROUP_HIDE}} (xem Chế độ Hide Layer)."
                 ]
             },
             shapeSection("chế độ Element"),
@@ -315,7 +315,7 @@ export const FEATURES_VI = {
                 heading: "Mẹo",
                 lines: [
                     "- Khi không còn gì để hoàn tác, `Ctrl + Z` về lại trang như bình thường (ví dụ để hoàn tác chữ bạn gõ).",
-                    "- {{ui:UI_UNDO_DEPTH_LABEL}} (10-500) nằm trong Options > {{ui:UI_SECTION_MARKER_CONFIG}}."
+                    "- {{ui:UI_UNDO_DEPTH_LABEL}} (10-500) nằm trong Options > {{ui:UI_SECTION_BEHAVIOR}}."
                 ]
             }
         ],
@@ -371,7 +371,7 @@ export const FEATURES_VI = {
             {
                 heading: "Thiết lập",
                 lines: [
-                    "- Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_HIDE}}: {{ui:UI_HIDE_IN_PICK_LABEL}} (bật / tắt), {{ui:UI_HIDE_MODIFIER_LABEL}} ({{ui:LABEL_HIDE_MODIFIER_ALT}}, {{ui:LABEL_HIDE_MODIFIER_SHIFT}} hoặc {{ui:LABEL_HIDE_MODIFIER_CTRL}}), {{ui:UI_HIDE_CLIMB_LABEL}} ({{ui:LABEL_HIDE_CLIMB_WHEEL}}, {{ui:LABEL_HIDE_CLIMB_ARROWS}}, {{ui:LABEL_HIDE_CLIMB_PLUS_MINUS}} hoặc {{ui:LABEL_HIDE_CLIMB_CUSTOM}}) và {{ui:UI_HIDE_DELAY_LABEL}} (mặc định 300 ms).",
+                    "- Options > {{ui:UI_SECTION_BEHAVIOR}} > {{ui:UI_GROUP_HIDE}}: {{ui:UI_HIDE_IN_PICK_LABEL}} (bật / tắt), {{ui:UI_HIDE_MODIFIER_LABEL}} ({{ui:LABEL_HIDE_MODIFIER_ALT}}, {{ui:LABEL_HIDE_MODIFIER_SHIFT}} hoặc {{ui:LABEL_HIDE_MODIFIER_CTRL}}), {{ui:UI_HIDE_CLIMB_LABEL}} ({{ui:LABEL_HIDE_CLIMB_WHEEL}}, {{ui:LABEL_HIDE_CLIMB_ARROWS}}, {{ui:LABEL_HIDE_CLIMB_PLUS_MINUS}} hoặc {{ui:LABEL_HIDE_CLIMB_CUSTOM}}) và {{ui:UI_HIDE_DELAY_LABEL}} (mặc định 300 ms).",
                     "- Options > {{ui:UI_SECTION_NOTIFICATIONS}}: {{ui:UI_HIDE_TOAST_LABEL}} và {{ui:UI_HIDE_BADGE_LABEL}}. Options > {{ui:UI_SECTION_COLORS}}: {{ui:UI_COLOR_HIDE}}."
                 ]
             },
@@ -456,7 +456,7 @@ export const FEATURES_VI = {
             {
                 heading: "Hình dạng và cỡ",
                 lines: [
-                    "- Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_ANNOTATE}}: {{ui:UI_LABEL_PLACE_LABEL}} ({{ui:UI_LABEL_PLACE_ABOVE}}, {{ui:UI_LABEL_PLACE_BELOW}} hoặc {{ui:UI_LABEL_PLACE_INSIDE}}), {{ui:UI_LABEL_FONT_LABEL}} (10-32 px) và {{ui:UI_STEP_BADGE_LABEL}} (16-40 px).",
+                    "- Options > {{ui:UI_SECTION_ANNOTATIONS}}: {{ui:UI_LABEL_PLACE_LABEL}} ({{ui:UI_LABEL_PLACE_ABOVE}}, {{ui:UI_LABEL_PLACE_BELOW}} hoặc {{ui:UI_LABEL_PLACE_INSIDE}}), {{ui:UI_LABEL_FONT_LABEL}} (10-32 px) và {{ui:UI_STEP_BADGE_LABEL}} (16-40 px).",
                     "- Nhãn giữ nguyên vị trí và cỡ chữ lúc nó được viết.",
                     "- Hộp nhãn dùng màu của chính marker, chữ đen hoặc trắng cho dễ đọc."
                 ]
@@ -484,7 +484,7 @@ export const FEATURES_VI = {
                     "2. Nhấn chuột ở điểm mũi tên bắt đầu, kéo, rồi thả ở nơi đầu mũi tên cần tới. Lúc kéo bạn thấy mũi tên đúng như sẽ vẽ.",
                     "3. Kéo ngắn hơn 8 px thì không vẽ gì. `Esc` giữa lúc kéo bỏ nét đang kéo và thoát chế độ.",
                     "4. Trang không nhận các lần nhấn chuột này khi chế độ đang bật.",
-                    "5. Mũi tên lấy màu, độ dày và kiểu nét hiện tại của marker. {{ui:UI_ARROW_HEAD_LABEL}} trong Options > {{ui:UI_SECTION_MARKER_CONFIG}} quyết định đầu mũi tên: {{ui:UI_ARROW_HEAD_END}} (mặc định), {{ui:UI_ARROW_HEAD_BOTH}} hoặc {{ui:UI_ARROW_HEAD_NONE}}. Mũi tên giữ nguyên kiểu lúc nó được vẽ."
+                    "5. Mũi tên lấy màu, độ dày và kiểu nét hiện tại của marker. {{ui:UI_ARROW_HEAD_LABEL}} trong Options > {{ui:UI_SECTION_ANNOTATIONS}} quyết định đầu mũi tên: {{ui:UI_ARROW_HEAD_END}} (mặc định), {{ui:UI_ARROW_HEAD_BOTH}} hoặc {{ui:UI_ARROW_HEAD_NONE}}. Mũi tên giữ nguyên kiểu lúc nó được vẽ."
                 ]
             },
             {
@@ -509,7 +509,7 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Nhấn `Alt + B` để bật chế độ Redact. Một toast báo chế độ đã bật.",
                     "2. Kéo một hộp lên thứ cần che rồi thả. Kéo ngắn hơn 6 px thì không vẽ gì; `Esc` giữa lúc kéo bỏ nét đang kéo và thoát chế độ.",
-                    "3. {{ui:UI_REDACT_STYLE_LABEL}} trong Options > {{ui:UI_SECTION_MARKER_CONFIG}}: {{ui:UI_REDACT_STYLE_BLUR}} (mặc định) hoặc {{ui:UI_REDACT_STYLE_SOLID}}. Vùng Redact giữ nguyên kiểu lúc nó được vẽ.",
+                    "3. {{ui:UI_REDACT_STYLE_LABEL}} trong Options > {{ui:UI_SECTION_ANNOTATIONS}}: {{ui:UI_REDACT_STYLE_BLUR}} (mặc định) hoặc {{ui:UI_REDACT_STYLE_SOLID}}. Vùng Redact giữ nguyên kiểu lúc nó được vẽ.",
                     "4. Trong mọi ảnh Smart Mark tạo ra (tải ảnh chụp, chép vào clipboard, Crop, xuất hướng dẫn), vùng Redact luôn được che, dù đang ở chế độ nào: vùng làm mờ được biến thành các khối thô rồi làm mờ, còn hộp đặc được tô phủ lên; cả hai được áp dụng trước khi vẽ khung marker, nhãn và huy hiệu."
                 ]
             },
@@ -626,13 +626,13 @@ export const FEATURES_VI = {
                     "1. Nhấn `Alt + C` để bật chế độ Crop. Một toast báo chế độ đã bật.",
                     "2. Kéo một hộp lên phần bạn muốn rồi thả. Chỉ vùng đó được xuất, cắt từ cùng một lần dựng, kèm các marker của bạn.",
                     "3. Hộp nhỏ hơn 8 px ở một cạnh thì không xuất gì. Sau một lần chụp, chế độ tự tắt.",
-                    "4. Ảnh đi đâu: Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_EXPORT_REGION_TARGET_LABEL}}: {{ui:UI_EXPORT_TARGET_FILE}} (mặc định, tải về một file `...-region.png`) hoặc {{ui:UI_EXPORT_TARGET_CLIPBOARD}}."
+                    "4. Ảnh đi đâu: Options > {{ui:UI_SECTION_CAPTURE_EXPORT}} > {{ui:UI_EXPORT_REGION_TARGET_LABEL}}: {{ui:UI_EXPORT_TARGET_FILE}} (mặc định, tải về một file `...-region.png`) hoặc {{ui:UI_EXPORT_TARGET_CLIPBOARD}}."
                 ]
             },
             {
                 heading: "Chờ rồi mới chụp",
                 lines: [
-                    "- Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_EXPORT}} > {{ui:UI_CAPTURE_DELAY_LABEL}}: {{ui:UI_CAPTURE_DELAY_OFF}} (mặc định), {{ui:UI_CAPTURE_DELAY_3}}, {{ui:UI_CAPTURE_DELAY_5}} hoặc {{ui:UI_CAPTURE_DELAY_10}}.",
+                    "- Options > {{ui:UI_SECTION_CAPTURE_EXPORT}} > {{ui:UI_CAPTURE_DELAY_LABEL}}: {{ui:UI_CAPTURE_DELAY_OFF}} (mặc định), {{ui:UI_CAPTURE_DELAY_3}}, {{ui:UI_CAPTURE_DELAY_5}} hoặc {{ui:UI_CAPTURE_DELAY_10}}.",
                     "- Độ trễ áp dụng cho việc tải ảnh về và chép vào clipboard. Chế độ Crop và xuất hướng dẫn không chờ.",
                     "- Một toast đếm ngược 3, 2, 1 rồi mới dựng ảnh. Dùng thời gian đó để mở một menu hoặc rê chuột lên thứ gì đó. `Esc` hủy (toast báo đã hủy chụp) và không lưu gì; tắt Smart Mark cho site đó cũng hủy lần đếm. Nhấn phím lần nữa trong lúc đếm chỉ hiện lại số đếm.",
                     "- Chép vào clipboard chạy được với độ trễ khoảng 3 giây. Từ 5 giây trở lên trình duyệt từ chối và ảnh được lưu thành file, trừ khi bạn click hoặc nhấn một phím trong lúc đếm ngược."
@@ -693,7 +693,7 @@ export const FEATURES_VI = {
             {
                 heading: "Bám theo phần tử",
                 lines: [
-                    "1. Mở Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_LAYOUT}} và bật {{ui:UI_FOLLOW_ELEMENT_LABEL}} (mặc định là tắt).",
+                    "1. Mở Options > {{ui:UI_SECTION_BEHAVIOR}} và bật {{ui:UI_FOLLOW_ELEMENT_LABEL}} (mặc định là tắt).",
                     "2. Marker tạo bằng chế độ Element nhớ nó đã được tạo trên phần tử nào. Sau khi đổi cỡ cửa sổ, một lần cuộn dừng lại, trang thay đổi hoặc một ảnh tải xong, marker chuyển tới hộp mới của phần tử. Nhãn, huy hiệu và ghi chú đi theo.",
                     "3. Nếu phần tử không còn, marker đứng yên tại chỗ cũ và Smart Mark tìm lại phần tử đó sau 2 đến 16 giây, không phải ngay lập tức. Không có gì bị xóa.",
                     "4. Marker Free Draw, Merge, Image, vùng tô chữ, mũi tên và Redact không thuộc phần tử nào, nên không bao giờ bám theo.",
@@ -769,7 +769,7 @@ export const FEATURES_VI = {
             {
                 heading: "Chọn định dạng",
                 lines: [
-                    "- Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_LOCATORS}} > {{ui:UI_LOCATOR_FORMAT_LABEL}}: {{ui:UI_LOCATOR_FORMAT_ASSERT}} (mặc định), {{ui:UI_LOCATOR_FORMAT_PLAYWRIGHT}}, {{ui:UI_LOCATOR_FORMAT_CSS}} hoặc {{ui:UI_LOCATOR_FORMAT_XPATH}}.",
+                    "- Options > {{ui:UI_SECTION_CAPTURE_EXPORT}} > {{ui:UI_LOCATOR_FORMAT_LABEL}}: {{ui:UI_LOCATOR_FORMAT_ASSERT}} (mặc định), {{ui:UI_LOCATOR_FORMAT_PLAYWRIGHT}}, {{ui:UI_LOCATOR_FORMAT_CSS}} hoặc {{ui:UI_LOCATOR_FORMAT_XPATH}}.",
                     "- Dòng mặc định trông như `await expect(page.getByRole('button', { name: 'Save', exact: true })).toBeVisible();`. Định dạng locator bỏ phần `await expect(...)`.",
                     "- Smart Mark chọn cách đầu tiên chỉ khớp đúng phần tử đó: thuộc tính test id (như `data-testid`), vai trò kèm tên, label, placeholder, alt text, title, chữ ngắn của chính phần tử (tối đa 40 ký tự), rồi đến đường dẫn CSS. Cách nào không khớp gì hoặc khớp nhiều phần tử thì bị bỏ qua.",
                     "- Dấu nháy và dấu gạch chéo ngược được escape cho đúng định dạng bạn chọn."
@@ -819,7 +819,7 @@ export const FEATURES_VI = {
                 heading: "Những gì không bao giờ được ghi",
                 lines: [
                     "- Ô mật khẩu, và các ô đánh dấu là số thẻ, mã dùng một lần, mật khẩu hiện tại hoặc mật khẩu mới, hay có tên, id, nhãn hoặc placeholder trông như bí mật, hoặc có chữ được vẽ thành chấm tròn, không bao giờ được ghi: bước chỉ có `<secret>`.",
-                    "- Chữ gõ ở các ô khác được ghi thành `<value>`, trừ khi bạn bật {{ui:UI_RECORD_TYPED_VALUES_LABEL}} trong Options > {{ui:UI_SECTION_MARKER_CONFIG}} > {{ui:UI_GROUP_RECORD}} (mặc định là tắt). Lựa chọn trong danh sách và trạng thái checkbox được giữ nguyên.",
+                    "- Chữ gõ ở các ô khác được ghi thành `<value>`, trừ khi bạn bật {{ui:UI_RECORD_TYPED_VALUES_LABEL}} trong Options > {{ui:UI_SECTION_CAPTURE_EXPORT}} (mặc định là tắt). Lựa chọn trong danh sách và trạng thái checkbox được giữ nguyên.",
                     "- Khi chưa bật {{ui:UI_RECORD_TYPED_VALUES_LABEL}}, chữ đã gõ cũng không xuất hiện trong phần mô tả phần tử và địa chỉ trang của các bước sau. Một bước mà mọi cách tìm phần tử của nó đều trích dẫn chữ đã gõ sẽ bị bỏ qua, và một toast báo bước không được ghi vì không có cách nào tìm lại phần tử đó.",
                     "- Ô chọn file và ô ẩn không bao giờ được ghi. Địa chỉ chỉ giữ site và đường dẫn.",
                     "- Các bước nằm trong bộ nhớ tạm, chỉ trong lần tải trang này. Chuyển sang trang khác hoàn toàn thì bản ghi kết thúc và mất, nên hãy xuất trước."
@@ -916,6 +916,7 @@ export const FEATURES_VI = {
                 heading: "Danh sách hiện gì",
                 lines: [
                     "- Mọi lệnh dùng được trên trang, kèm nhóm và phím hiện tại của nó. Lệnh không có phím cũng nằm trong danh sách; đây là cách dễ nhất để chạy Lưu thành quy tắc tự đánh dấu, Quên marker đã lưu và Bỏ các bước đã ghi.",
+                    "- Khi ô tìm còn trống, năm lệnh bạn chạy gần nhất từ bảng lệnh hiện trước, dưới {{ui:TOAST_PALETTE_RECENT}}; phần còn lại nằm dưới {{ui:TOAST_PALETTE_OTHER}}. Lệnh mới nhất được chọn sẵn, nên `Alt + Y` rồi `Enter` là chạy lại nó. Lệnh bạn chạy bằng phím tắt không được thêm vào.",
                     "- Lệnh chưa chạy được lúc này bị làm xám kèm lý do (chưa có gì để hoàn tác, trang chưa có marker, chưa ghi bước nào, và tương tự). Phím mũi tên bỏ qua nó.",
                     "- 20 hàng của ô lưu chỉ hiện khi chữ bạn gõ khớp với chúng.",
                     "- Không có trong danh sách: phím mở popup (của Chrome), `Esc`, chính bảng lệnh, và những lệnh cần vị trí con trỏ để nhắm, như đánh dấu phần tử đang rê chuột."
@@ -927,7 +928,7 @@ export const FEATURES_VI = {
                     "- Khi hộp đang mở, nó nhận mọi phím và click: trang không thấy phím nào bạn gõ, và click vào một hàng, hay cú click thứ hai của một lần double click lên hàng đó, không bao giờ đánh dấu hay ẩn thứ nằm bên dưới. Chế độ hiện tại vẫn bật.",
                     "- Một lệnh chạy từ bảng lệnh đi qua cùng các bước kiểm tra như phím của nó. Site bạn đã tắt vẫn tắt, nhưng phím tắt bạn đã tắt trong Options vẫn chạy được từ bảng lệnh.",
                     "- Nhãn, ghi chú, chép locator và ảnh chuẩn dùng vị trí con trỏ từ trước khi hộp mở.",
-                    "- Bảng lệnh theo giao diện sáng hoặc tối của hệ điều hành và không lưu gì."
+                    "- Bảng lệnh lấy màu theo theme Smart Mark của bạn. Danh sách lệnh vừa dùng chỉ lưu trên máy này: chỉ tên lệnh, không có gì về trang web. Cửa sổ ẩn danh không thêm gì vào danh sách."
                 ]
             }
         ],
@@ -1002,6 +1003,7 @@ export const FEATURES_VI = {
                     "- `Esc` không đổi được. Phím mở popup `Ctrl + ,` thuộc về Chrome: đổi nó tại chrome://extensions/shortcuts.",
                     "- Vài hành động không có phím mặc định (ví dụ Toggle combo display); bấm {{ui:LABEL_SHORTCUT_EDIT}} để gán phím.",
                     "- Bỏ chọn ô ở đầu một dòng để tắt riêng phím tắt đó; tổ hợp phím vẫn được giữ và hiện bị gạch ngang.",
+                    "- {{ui:LABEL_SHORTCUTS_ALL_ON}} ở dưới danh sách bật cùng lúc mọi phím tắt đang tắt; con số trên nút cho biết còn bao nhiêu phím đang tắt.",
                     "- Danh sách phím tắt trong popup và Options luôn hiện tổ hợp bạn đang dùng."
                 ]
             }
@@ -1019,7 +1021,7 @@ export const FEATURES_VI = {
                     "1. Nhấn `Ctrl + ,` để mở popup (hoặc bấm biểu tượng trên thanh công cụ).",
                     "2. Trong popup: đặt hình dạng, cách ôm và lề; xem ô nào đã lưu; xem danh sách phím tắt đang dùng.",
                     "3. Nhấn `Ctrl + Alt + ,` để mở trang Options đầy đủ trong tab mới.",
-                    "4. Trong Options: {{ui:UI_SECTION_MARKER_CONFIG}}, {{ui:UI_SECTION_COLORS}}, {{ui:UI_SECTION_SLOTS}} (xóa một ô hoặc tất cả), {{ui:UI_SECTION_DETECTION}}, {{ui:UI_SECTION_SITES}}, {{ui:UI_SECTION_NOTIFICATIONS}}, {{ui:UI_SECTION_SHORTCUTS}}, {{ui:UI_SECTION_APPEARANCE}}, {{ui:UI_SECTION_PROFILES}} và {{ui:UI_SECTION_DIAGNOSTICS}}.",
+                    "4. Trong Options: {{ui:UI_SECTION_APPEARANCE}}, {{ui:UI_SECTION_MARKER_CONFIG}}, {{ui:UI_SECTION_COLORS}}, {{ui:UI_SECTION_ANNOTATIONS}}, {{ui:UI_SECTION_CAPTURE_EXPORT}}, {{ui:UI_SECTION_BEHAVIOR}}, {{ui:UI_SECTION_DETECTION}}, {{ui:UI_SECTION_SLOTS}} (xóa một ô hoặc tất cả), {{ui:UI_SECTION_SITES}}, {{ui:UI_SECTION_SHORTCUTS}}, {{ui:UI_SECTION_NOTIFICATIONS}}, {{ui:UI_SECTION_PROFILES}} và {{ui:UI_SECTION_DIAGNOSTICS}}.",
                     "5. Chân popup có {{ui:LABEL_POPUP_SITE_DISABLE}}, link tới trang Options, và {{ui:UI_POPUP_HELP_LINK}} để mở trang hướng dẫn này."
                 ]
             },
@@ -1241,7 +1243,7 @@ export const FEATURES_VI = {
                     "2. {{ui:UI_GROUP_MARKER_PLACED}}: {{ui:UI_LINE_WIDTH_LABEL}} (1-10 px), {{ui:UI_LINE_STYLE_LABEL}} ({{ui:UI_LINE_SOLID}}, {{ui:UI_LINE_DASHED}}, {{ui:UI_LINE_DOTTED}}) và {{ui:UI_FILL_OPACITY_LABEL}} (0% giữ kiểu chỉ có viền như cũ).",
                     "3. {{ui:UI_GROUP_PREVIEWS}}: độ dày và nền của đường viền bạn thấy khi rê chuột hoặc khi vẽ, cùng độ tối (0-60%) và độ nhòe của trang phía sau lớp phủ trong lúc Free Draw và Merge.",
                     "4. {{ui:UI_GROUP_PER_MODE}}: cho Element, Free Draw, Merge và Remove độ dày và kiểu nét xem trước riêng thay vì dùng chung.",
-                    "5. {{ui:UI_NOTIFY_TOAST_DURATION_LABEL}}, {{ui:UI_NOTIFY_TOAST_FADE_LABEL}} và {{ui:UI_NOTIFY_TOAST_POSITION_LABEL}} nằm trong mục {{ui:UI_SECTION_NOTIFICATIONS}}; {{ui:UI_UNDO_DEPTH_LABEL}} (10-500) nằm trong mục {{ui:UI_SECTION_MARKER_CONFIG}}.",
+                    "5. {{ui:UI_NOTIFY_TOAST_DURATION_LABEL}}, {{ui:UI_NOTIFY_TOAST_FADE_LABEL}} và {{ui:UI_NOTIFY_TOAST_POSITION_LABEL}} nằm trong mục {{ui:UI_SECTION_NOTIFICATIONS}}; {{ui:UI_UNDO_DEPTH_LABEL}} (10-500) nằm trong mục {{ui:UI_SECTION_BEHAVIOR}}.",
                     "6. {{ui:UI_RESET_COLORS}} đưa các giá trị này về profile đang chọn."
                 ]
             },

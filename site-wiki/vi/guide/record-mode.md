@@ -9,7 +9,7 @@ Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thàn
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.
+2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở dưới danh sách bật mọi phím cùng lúc.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/record-mode.vi.png)
 
@@ -70,7 +70,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Những gì không bao giờ được ghi
 
 - Ô mật khẩu, và các ô đánh dấu là số thẻ, mã dùng một lần, mật khẩu hiện tại hoặc mật khẩu mới, hay có tên, id, nhãn hoặc placeholder trông như bí mật, hoặc có chữ được vẽ thành chấm tròn, không bao giờ được ghi: bước chỉ có `<secret>`.
-- Chữ gõ ở các ô khác được ghi thành `<value>`, trừ khi bạn bật `Ghi giá trị đã gõ` (Record typed values) trong Options > `Cấu hình marker` (Marker Configuration) > `Chế độ Record` (Record mode) (mặc định là tắt). Lựa chọn trong danh sách và trạng thái checkbox được giữ nguyên.
+- Chữ gõ ở các ô khác được ghi thành `<value>`, trừ khi bạn bật `Ghi giá trị đã gõ` (Record typed values) trong Options > `Chụp & Xuất` (Capture & Export) (mặc định là tắt). Lựa chọn trong danh sách và trạng thái checkbox được giữ nguyên.
 - Khi chưa bật `Ghi giá trị đã gõ` (Record typed values), chữ đã gõ cũng không xuất hiện trong phần mô tả phần tử và địa chỉ trang của các bước sau. Một bước mà mọi cách tìm phần tử của nó đều trích dẫn chữ đã gõ sẽ bị bỏ qua, và một toast báo bước không được ghi vì không có cách nào tìm lại phần tử đó.
 - Ô chọn file và ô ẩn không bao giờ được ghi. Địa chỉ chỉ giữ site và đường dẫn.
 - Các bước nằm trong bộ nhớ tạm, chỉ trong lần tải trang này. Chuyển sang trang khác hoàn toàn thì bản ghi kết thúc và mất, nên hãy xuất trước.

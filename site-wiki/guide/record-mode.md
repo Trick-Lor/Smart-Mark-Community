@@ -9,7 +9,7 @@ Click through a page and Smart Mark turns what you do into numbered markers and 
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload.
+2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` under the list switches on every key at once.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/record-mode.en.png)
 
@@ -70,7 +70,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### What is never written
 
 - Password fields, and fields marked as a card number, a one-time code or a current or new password, or whose name, id, label or placeholder reads like a secret, or whose text is drawn as bullets, are never recorded: the step says `<secret>` instead.
-- Other typed text is written as `<value>` unless you switch `Record typed values` on in Options > `Marker Configuration` > `Record mode` (off by default). Choices in a list and checkbox states are kept as they are.
+- Other typed text is written as `<value>` unless you switch `Record typed values` on in Options > `Capture & Export` (off by default). Choices in a list and checkbox states are kept as they are.
 - Without `Record typed values`, the typed text is also kept out of the element descriptions and page addresses of the later steps. A step whose every way of finding its element quotes the typed text is skipped, and a toast says Step not recorded - no way to find that element again.
 - File fields and hidden fields are never recorded. Addresses are kept as site and path only.
 - Steps live in memory for this page load only. A full page navigation ends the recording and it is lost, so export first.

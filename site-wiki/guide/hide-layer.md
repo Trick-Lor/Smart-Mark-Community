@@ -60,7 +60,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 
 ### Settings
 
-- Options > `Marker Configuration` > `Hide Layer`: `Hide in Element and Merge` (on / off), `Hide modifier` (`Alt`, `Shift`, or `Ctrl`), `Climb to parent` (`Mouse wheel`, `Arrow up / down`, `Plus / minus`, or `Custom shortcuts`), and `Hide preview delay` (default 300 ms).
+- Options > `Marking Behavior` > `Hide Layer`: `Hide in Element and Merge` (on / off), `Hide modifier` (`Alt`, `Shift`, or `Ctrl`), `Climb to parent` (`Mouse wheel`, `Arrow up / down`, `Plus / minus`, or `Custom shortcuts`), and `Hide preview delay` (default 300 ms).
 - Options > `Notifications`: `Hide Layer toast` and `Hidden count badge`. Options > `Colors & Style`: `Hide preview`.
 
 ### Tips

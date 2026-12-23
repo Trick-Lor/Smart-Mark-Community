@@ -9,7 +9,7 @@ Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đán
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.
+2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở dưới danh sách bật mọi phím cùng lúc.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/labels-notes-steps.vi.png)
 
@@ -75,7 +75,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 ### Hình dạng và cỡ
 
-- Options > `Cấu hình marker` (Marker Configuration) > `Nhãn và số bước` (Labels and steps): `Vị trí nhãn` (Label position) (`Phía trên` (Above), `Phía dưới` (Below) hoặc `Bên trong` (Inside)), `Cỡ chữ nhãn` (Label text size) (10-32 px) và `Cỡ huy hiệu bước` (Step badge size) (16-40 px).
+- Options > `Nhãn & Chú thích` (Labels & Annotations): `Vị trí nhãn` (Label position) (`Phía trên` (Above), `Phía dưới` (Below) hoặc `Bên trong` (Inside)), `Cỡ chữ nhãn` (Label text size) (10-32 px) và `Cỡ huy hiệu bước` (Step badge size) (16-40 px).
 - Nhãn giữ nguyên vị trí và cỡ chữ lúc nó được viết.
 - Hộp nhãn dùng màu của chính marker, chữ đen hoặc trắng cho dễ đọc.
 

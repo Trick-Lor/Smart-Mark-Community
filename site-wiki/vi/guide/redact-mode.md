@@ -9,7 +9,7 @@ Che một thứ bằng vùng làm mờ hoặc hộp đặc: kéo một lần lê
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.
+2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở dưới danh sách bật mọi phím cùng lúc.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/redact-mode.vi.png)
 
@@ -54,7 +54,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 1. Nhấn `Alt + B` để bật chế độ Redact. Một toast báo chế độ đã bật.
 2. Kéo một hộp lên thứ cần che rồi thả. Kéo ngắn hơn 6 px thì không vẽ gì; `Esc` giữa lúc kéo bỏ nét đang kéo và thoát chế độ.
-3. `Kiểu Redact` (Redact style) trong Options > `Cấu hình marker` (Marker Configuration): `Làm mờ` (Blur) (mặc định) hoặc `Hộp đặc` (Solid box). Vùng Redact giữ nguyên kiểu lúc nó được vẽ.
+3. `Kiểu Redact` (Redact style) trong Options > `Nhãn & Chú thích` (Labels & Annotations): `Làm mờ` (Blur) (mặc định) hoặc `Hộp đặc` (Solid box). Vùng Redact giữ nguyên kiểu lúc nó được vẽ.
 4. Trong mọi ảnh Smart Mark tạo ra (tải ảnh chụp, chép vào clipboard, Crop, xuất hướng dẫn), vùng Redact luôn được che, dù đang ở chế độ nào: vùng làm mờ được biến thành các khối thô rồi làm mờ, còn hộp đặc được tô phủ lên; cả hai được áp dụng trước khi vẽ khung marker, nhãn và huy hiệu.
 
 ### Redact không làm được gì

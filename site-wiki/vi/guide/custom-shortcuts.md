@@ -49,6 +49,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 - `Esc` không đổi được. Phím mở popup `Ctrl + ,` thuộc về Chrome: đổi nó tại chrome://extensions/shortcuts.
 - Vài hành động không có phím mặc định (ví dụ Toggle combo display); bấm `Sửa` (Edit) để gán phím.
 - Bỏ chọn ô ở đầu một dòng để tắt riêng phím tắt đó; tổ hợp phím vẫn được giữ và hiện bị gạch ngang.
+- `Bật tất cả` (Turn all on) ở dưới danh sách bật cùng lúc mọi phím tắt đang tắt; con số trên nút cho biết còn bao nhiêu phím đang tắt.
 - Danh sách phím tắt trong popup và Options luôn hiện tổ hợp bạn đang dùng.
 
 :::

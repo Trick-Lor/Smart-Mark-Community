@@ -9,7 +9,7 @@ Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, c�
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang.
+2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở dưới danh sách bật mọi phím cùng lúc.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/crop-clipboard.vi.png)
 
@@ -68,11 +68,11 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 1. Nhấn `Alt + C` để bật chế độ Crop. Một toast báo chế độ đã bật.
 2. Kéo một hộp lên phần bạn muốn rồi thả. Chỉ vùng đó được xuất, cắt từ cùng một lần dựng, kèm các marker của bạn.
 3. Hộp nhỏ hơn 8 px ở một cạnh thì không xuất gì. Sau một lần chụp, chế độ tự tắt.
-4. Ảnh đi đâu: Options > `Cấu hình marker` (Marker Configuration) > `Chế độ Crop lưu vào` (Crop mode saves to): `File` (mặc định, tải về một file `...-region.png`) hoặc `Clipboard`.
+4. Ảnh đi đâu: Options > `Chụp & Xuất` (Capture & Export) > `Chế độ Crop lưu vào` (Crop mode saves to): `File` (mặc định, tải về một file `...-region.png`) hoặc `Clipboard`.
 
 ### Chờ rồi mới chụp
 
-- Options > `Cấu hình marker` (Marker Configuration) > `Xuất` (Export) > `Độ trễ khi chụp` (Capture delay): `Tắt` (Off) (mặc định), `3 giây` (3 seconds), `5 giây` (5 seconds) hoặc `10 giây` (10 seconds).
+- Options > `Chụp & Xuất` (Capture & Export) > `Độ trễ khi chụp` (Capture delay): `Tắt` (Off) (mặc định), `3 giây` (3 seconds), `5 giây` (5 seconds) hoặc `10 giây` (10 seconds).
 - Độ trễ áp dụng cho việc tải ảnh về và chép vào clipboard. Chế độ Crop và xuất hướng dẫn không chờ.
 - Một toast đếm ngược 3, 2, 1 rồi mới dựng ảnh. Dùng thời gian đó để mở một menu hoặc rê chuột lên thứ gì đó. `Esc` hủy (toast báo đã hủy chụp) và không lưu gì; tắt Smart Mark cho site đó cũng hủy lần đếm. Nhấn phím lần nữa trong lúc đếm chỉ hiện lại số đếm.
 - Chép vào clipboard chạy được với độ trễ khoảng 3 giây. Từ 5 giây trở lên trình duyệt từ chối và ảnh được lưu thành file, trừ khi bạn click hoặc nhấn một phím trong lúc đếm ngược.

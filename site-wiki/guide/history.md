@@ -46,6 +46,6 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### Tips
 
 - With nothing to undo, `Ctrl + Z` goes to the page as usual (for example to undo your typing).
-- `Undo depth` (10-500 steps) is under Options > `Marker Configuration`.
+- `Undo depth` (10-500 steps) is under Options > `Marking Behavior`.
 
 :::
