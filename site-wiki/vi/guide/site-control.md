@@ -13,16 +13,16 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/site-control-before.jpg" alt="Khi gõ chữ và tắt theo site - Trước" loading="lazy">
+    <img src="/media/site-control-before.vi.jpg" alt="Khi gõ chữ và tắt theo site - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/site-control-after.jpg" alt="Khi gõ chữ và tắt theo site - Sau" loading="lazy">
+    <img src="/media/site-control-after.vi.jpg" alt="Khi gõ chữ và tắt theo site - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Khi gõ chữ và tắt theo site](/media/site-control.gif)
+<video class="sm-demo" src="/media/site-control.vi.mp4" poster="/media/site-control-before.vi.jpg" width="1280" height="720" aria-label="Khi gõ chữ và tắt theo site" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

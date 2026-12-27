@@ -75,6 +75,18 @@
         {
           "text": "Guide Export",
           "link": "/guide/guide-export"
+        },
+        {
+          "text": "Copy Locator",
+          "link": "/guide/copy-locator"
+        },
+        {
+          "text": "Record Mode",
+          "link": "/guide/record-mode"
+        },
+        {
+          "text": "Visual Compare",
+          "link": "/guide/visual-compare"
         }
       ]
     },
@@ -97,24 +109,6 @@
         {
           "text": "Keep and Auto-mark",
           "link": "/guide/keep-and-auto-mark"
-        }
-      ]
-    },
-    {
-      "text": "For testers",
-      "collapsed": true,
-      "items": [
-        {
-          "text": "Copy Locator",
-          "link": "/guide/copy-locator"
-        },
-        {
-          "text": "Record Mode",
-          "link": "/guide/record-mode"
-        },
-        {
-          "text": "Visual Compare",
-          "link": "/guide/visual-compare"
         }
       ]
     },
@@ -217,6 +211,18 @@
         {
           "text": "Xuất hướng dẫn",
           "link": "/vi/guide/guide-export"
+        },
+        {
+          "text": "Chép locator",
+          "link": "/vi/guide/copy-locator"
+        },
+        {
+          "text": "Chế độ Record",
+          "link": "/vi/guide/record-mode"
+        },
+        {
+          "text": "So sánh trực quan",
+          "link": "/vi/guide/visual-compare"
         }
       ]
     },
@@ -239,24 +245,6 @@
         {
           "text": "Giữ lại và tự đánh dấu",
           "link": "/vi/guide/keep-and-auto-mark"
-        }
-      ]
-    },
-    {
-      "text": "Cho tester",
-      "collapsed": true,
-      "items": [
-        {
-          "text": "Chép locator",
-          "link": "/vi/guide/copy-locator"
-        },
-        {
-          "text": "Chế độ Record",
-          "link": "/vi/guide/record-mode"
-        },
-        {
-          "text": "So sánh trực quan",
-          "link": "/vi/guide/visual-compare"
         }
       ]
     },

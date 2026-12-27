@@ -9,16 +9,16 @@ Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its t
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/shape-and-fit-before.jpg" alt="Shape and Fit - Before" loading="lazy">
+    <img src="/media/shape-and-fit-before.en.jpg" alt="Shape and Fit - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/shape-and-fit-after.jpg" alt="Shape and Fit - After" loading="lazy">
+    <img src="/media/shape-and-fit-after.en.jpg" alt="Shape and Fit - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Shape and Fit](/media/shape-and-fit.gif)
+<video class="sm-demo" src="/media/shape-and-fit.en.mp4" poster="/media/shape-and-fit-before.en.jpg" width="1280" height="720" aria-label="Shape and Fit" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

@@ -13,16 +13,16 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/command-palette-before.jpg" alt="Bảng lệnh - Trước" loading="lazy">
+    <img src="/media/command-palette-before.vi.jpg" alt="Bảng lệnh - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/command-palette-after.jpg" alt="Bảng lệnh - Sau" loading="lazy">
+    <img src="/media/command-palette-after.vi.jpg" alt="Bảng lệnh - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Bảng lệnh](/media/command-palette.gif)
+<video class="sm-demo" src="/media/command-palette.vi.mp4" poster="/media/command-palette-before.vi.jpg" width="1280" height="720" aria-label="Bảng lệnh" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

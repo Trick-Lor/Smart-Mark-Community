@@ -13,16 +13,16 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/hide-layer-before.jpg" alt="Chế độ Hide Layer - Trước" loading="lazy">
+    <img src="/media/hide-layer-before.vi.jpg" alt="Chế độ Hide Layer - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/hide-layer-after.jpg" alt="Chế độ Hide Layer - Sau" loading="lazy">
+    <img src="/media/hide-layer-after.vi.jpg" alt="Chế độ Hide Layer - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Hide Layer](/media/hide-layer.gif)
+<video class="sm-demo" src="/media/hide-layer.vi.mp4" poster="/media/hide-layer-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Hide Layer" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

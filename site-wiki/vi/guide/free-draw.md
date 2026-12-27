@@ -9,16 +9,16 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/free-draw-before.jpg" alt="Chế độ Free Draw - Trước" loading="lazy">
+    <img src="/media/free-draw-before.vi.jpg" alt="Chế độ Free Draw - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/free-draw-after.jpg" alt="Chế độ Free Draw - Sau" loading="lazy">
+    <img src="/media/free-draw-after.vi.jpg" alt="Chế độ Free Draw - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Free Draw](/media/free-draw.gif)
+<video class="sm-demo" src="/media/free-draw.vi.mp4" poster="/media/free-draw-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Free Draw" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

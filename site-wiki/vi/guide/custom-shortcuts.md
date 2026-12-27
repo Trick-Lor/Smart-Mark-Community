@@ -9,16 +9,16 @@ description: "Đặt tổ hợp phím hợp tay bạn ngay trong trang Options -
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/custom-shortcuts-before.jpg" alt="Phím tắt tùy chỉnh - Trước" loading="lazy">
+    <img src="/media/custom-shortcuts-before.vi.jpg" alt="Phím tắt tùy chỉnh - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/custom-shortcuts-after.jpg" alt="Phím tắt tùy chỉnh - Sau" loading="lazy">
+    <img src="/media/custom-shortcuts-after.vi.jpg" alt="Phím tắt tùy chỉnh - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Phím tắt tùy chỉnh](/media/custom-shortcuts.gif)
+<video class="sm-demo" src="/media/custom-shortcuts.vi.mp4" poster="/media/custom-shortcuts-before.vi.jpg" width="1280" height="720" aria-label="Phím tắt tùy chỉnh" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

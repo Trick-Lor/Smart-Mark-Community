@@ -9,16 +9,16 @@ Step backward and forward through your marking actions, so a mistake is never mo
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/history-before.jpg" alt="Undo and Redo - Before" loading="lazy">
+    <img src="/media/history-before.en.jpg" alt="Undo and Redo - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/history-after.jpg" alt="Undo and Redo - After" loading="lazy">
+    <img src="/media/history-after.en.jpg" alt="Undo and Redo - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Undo and Redo](/media/history.gif)
+<video class="sm-demo" src="/media/history.en.mp4" poster="/media/history-before.en.jpg" width="1280" height="720" aria-label="Undo and Redo" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

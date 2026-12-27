@@ -13,16 +13,16 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/image-marking-before.jpg" alt="Image Mode - Before" loading="lazy">
+    <img src="/media/image-marking-before.en.jpg" alt="Image Mode - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/image-marking-after.jpg" alt="Image Mode - After" loading="lazy">
+    <img src="/media/image-marking-after.en.jpg" alt="Image Mode - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Image Mode](/media/image-marking.gif)
+<video class="sm-demo" src="/media/image-marking.en.mp4" poster="/media/image-marking-before.en.jpg" width="1280" height="720" aria-label="Image Mode" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

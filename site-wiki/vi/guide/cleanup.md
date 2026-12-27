@@ -9,16 +9,16 @@ Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một l�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/cleanup-before.jpg" alt="Xóa marker - Trước" loading="lazy">
+    <img src="/media/cleanup-before.vi.jpg" alt="Xóa marker - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/cleanup-after.jpg" alt="Xóa marker - Sau" loading="lazy">
+    <img src="/media/cleanup-after.vi.jpg" alt="Xóa marker - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Xóa marker](/media/cleanup.gif)
+<video class="sm-demo" src="/media/cleanup.vi.mp4" poster="/media/cleanup-before.vi.jpg" width="1280" height="720" aria-label="Xóa marker" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

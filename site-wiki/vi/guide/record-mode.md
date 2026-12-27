@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/record-mode-before.jpg" alt="Chế độ Record và file ghi lại - Trước" loading="lazy">
+    <img src="/media/record-mode-before.vi.jpg" alt="Chế độ Record và file ghi lại - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/record-mode-after.jpg" alt="Chế độ Record và file ghi lại - Sau" loading="lazy">
+    <img src="/media/record-mode-after.vi.jpg" alt="Chế độ Record và file ghi lại - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Record và file ghi lại](/media/record-mode.gif)
+<video class="sm-demo" src="/media/record-mode.vi.mp4" poster="/media/record-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Record và file ghi lại" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

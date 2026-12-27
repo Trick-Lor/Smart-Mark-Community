@@ -9,16 +9,16 @@ Lưu các marker trên một trang vào một ô có số, rồi khôi phục b�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/save-and-load-before.jpg" alt="Lưu và nạp bố cục - Trước" loading="lazy">
+    <img src="/media/save-and-load-before.vi.jpg" alt="Lưu và nạp bố cục - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/save-and-load-after.jpg" alt="Lưu và nạp bố cục - Sau" loading="lazy">
+    <img src="/media/save-and-load-after.vi.jpg" alt="Lưu và nạp bố cục - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Lưu và nạp bố cục](/media/save-and-load.gif)
+<video class="sm-demo" src="/media/save-and-load.vi.mp4" poster="/media/save-and-load-before.vi.jpg" width="1280" height="720" aria-label="Lưu và nạp bố cục" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

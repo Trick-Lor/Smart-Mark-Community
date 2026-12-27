@@ -9,16 +9,16 @@ Set the key combos that fit your hands from the Options page - no reload needed.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/custom-shortcuts-before.jpg" alt="Custom Shortcuts - Before" loading="lazy">
+    <img src="/media/custom-shortcuts-before.en.jpg" alt="Custom Shortcuts - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/custom-shortcuts-after.jpg" alt="Custom Shortcuts - After" loading="lazy">
+    <img src="/media/custom-shortcuts-after.en.jpg" alt="Custom Shortcuts - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Custom Shortcuts](/media/custom-shortcuts.gif)
+<video class="sm-demo" src="/media/custom-shortcuts.en.mp4" poster="/media/custom-shortcuts-before.en.jpg" width="1280" height="720" aria-label="Custom Shortcuts" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

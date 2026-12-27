@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/guide-export-before.jpg" alt="Xuất hướng dẫn từng bước - Trước" loading="lazy">
+    <img src="/media/guide-export-before.vi.jpg" alt="Xuất hướng dẫn từng bước - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/guide-export-after.jpg" alt="Xuất hướng dẫn từng bước - Sau" loading="lazy">
+    <img src="/media/guide-export-after.vi.jpg" alt="Xuất hướng dẫn từng bước - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Xuất hướng dẫn từng bước](/media/guide-export.gif)
+<video class="sm-demo" src="/media/guide-export.vi.mp4" poster="/media/guide-export-before.vi.jpg" width="1280" height="720" aria-label="Xuất hướng dẫn từng bước" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

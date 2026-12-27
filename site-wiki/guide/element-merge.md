@@ -9,16 +9,16 @@ Mark a precise rectangular area defined by two elements. The box spans from the 
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/element-merge-before.jpg" alt="Merge Mode - Before" loading="lazy">
+    <img src="/media/element-merge-before.en.jpg" alt="Merge Mode - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/element-merge-after.jpg" alt="Merge Mode - After" loading="lazy">
+    <img src="/media/element-merge-after.en.jpg" alt="Merge Mode - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Merge Mode](/media/element-merge.gif)
+<video class="sm-demo" src="/media/element-merge.en.mp4" poster="/media/element-merge-before.en.jpg" width="1280" height="720" aria-label="Merge Mode" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

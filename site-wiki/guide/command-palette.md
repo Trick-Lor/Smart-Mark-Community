@@ -13,16 +13,16 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/command-palette-before.jpg" alt="Command Palette - Before" loading="lazy">
+    <img src="/media/command-palette-before.en.jpg" alt="Command Palette - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/command-palette-after.jpg" alt="Command Palette - After" loading="lazy">
+    <img src="/media/command-palette-after.en.jpg" alt="Command Palette - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Command Palette](/media/command-palette.gif)
+<video class="sm-demo" src="/media/command-palette.en.mp4" poster="/media/command-palette-before.en.jpg" width="1280" height="720" aria-label="Command Palette" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

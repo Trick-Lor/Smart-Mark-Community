@@ -9,16 +9,16 @@ Hover over any element on a web page - a button, image, card, or paragraph - and
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/element-marking-before.jpg" alt="Element Mode - Before" loading="lazy">
+    <img src="/media/element-marking-before.en.jpg" alt="Element Mode - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/element-marking-after.jpg" alt="Element Mode - After" loading="lazy">
+    <img src="/media/element-marking-after.en.jpg" alt="Element Mode - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Element Mode](/media/element-marking.gif)
+<video class="sm-demo" src="/media/element-marking.en.mp4" poster="/media/element-marking-before.en.jpg" width="1280" height="720" aria-label="Element Mode" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

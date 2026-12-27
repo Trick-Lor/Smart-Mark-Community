@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/guide-export-before.jpg" alt="Step-by-step Guide Export - Before" loading="lazy">
+    <img src="/media/guide-export-before.en.jpg" alt="Step-by-step Guide Export - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/guide-export-after.jpg" alt="Step-by-step Guide Export - After" loading="lazy">
+    <img src="/media/guide-export-after.en.jpg" alt="Step-by-step Guide Export - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Step-by-step Guide Export](/media/guide-export.gif)
+<video class="sm-demo" src="/media/guide-export.en.mp4" poster="/media/guide-export-before.en.jpg" width="1280" height="720" aria-label="Step-by-step Guide Export" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

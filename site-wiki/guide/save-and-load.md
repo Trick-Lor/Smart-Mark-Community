@@ -9,16 +9,16 @@ Save the markers on a page into a numbered slot, then restore them any time - 10
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/save-and-load-before.jpg" alt="Save and Load Layouts - Before" loading="lazy">
+    <img src="/media/save-and-load-before.en.jpg" alt="Save and Load Layouts - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/save-and-load-after.jpg" alt="Save and Load Layouts - After" loading="lazy">
+    <img src="/media/save-and-load-after.en.jpg" alt="Save and Load Layouts - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Save and Load Layouts](/media/save-and-load.gif)
+<video class="sm-demo" src="/media/save-and-load.en.mp4" poster="/media/save-and-load-before.en.jpg" width="1280" height="720" aria-label="Save and Load Layouts" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

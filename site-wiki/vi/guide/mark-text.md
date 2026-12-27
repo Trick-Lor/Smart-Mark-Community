@@ -13,16 +13,16 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/mark-text-before.jpg" alt="Đánh dấu chữ đã bôi đen - Trước" loading="lazy">
+    <img src="/media/mark-text-before.vi.jpg" alt="Đánh dấu chữ đã bôi đen - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/mark-text-after.jpg" alt="Đánh dấu chữ đã bôi đen - Sau" loading="lazy">
+    <img src="/media/mark-text-after.vi.jpg" alt="Đánh dấu chữ đã bôi đen - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Đánh dấu chữ đã bôi đen](/media/mark-text.gif)
+<video class="sm-demo" src="/media/mark-text.vi.mp4" poster="/media/mark-text-before.vi.jpg" width="1280" height="720" aria-label="Đánh dấu chữ đã bôi đen" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

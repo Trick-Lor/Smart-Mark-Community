@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/arrow-mode-before.jpg" alt="Chế độ Arrow - Trước" loading="lazy">
+    <img src="/media/arrow-mode-before.vi.jpg" alt="Chế độ Arrow - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/arrow-mode-after.jpg" alt="Chế độ Arrow - Sau" loading="lazy">
+    <img src="/media/arrow-mode-after.vi.jpg" alt="Chế độ Arrow - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Arrow](/media/arrow-mode.gif)
+<video class="sm-demo" src="/media/arrow-mode.vi.mp4" poster="/media/arrow-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Arrow" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/record-mode-before.jpg" alt="Record Mode and Recordings - Before" loading="lazy">
+    <img src="/media/record-mode-before.en.jpg" alt="Record Mode and Recordings - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/record-mode-after.jpg" alt="Record Mode and Recordings - After" loading="lazy">
+    <img src="/media/record-mode-after.en.jpg" alt="Record Mode and Recordings - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Record Mode and Recordings](/media/record-mode.gif)
+<video class="sm-demo" src="/media/record-mode.en.mp4" poster="/media/record-mode-before.en.jpg" width="1280" height="720" aria-label="Record Mode and Recordings" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/edit-mode-before.jpg" alt="Chế độ Edit: di chuyển và đổi cỡ - Trước" loading="lazy">
+    <img src="/media/edit-mode-before.vi.jpg" alt="Chế độ Edit: di chuyển và đổi cỡ - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/edit-mode-after.jpg" alt="Chế độ Edit: di chuyển và đổi cỡ - Sau" loading="lazy">
+    <img src="/media/edit-mode-after.vi.jpg" alt="Chế độ Edit: di chuyển và đổi cỡ - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Edit: di chuyển và đổi cỡ](/media/edit-mode.gif)
+<video class="sm-demo" src="/media/edit-mode.vi.mp4" poster="/media/edit-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Edit: di chuyển và đổi cỡ" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

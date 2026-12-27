@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/copy-locator-before.jpg" alt="Chép locator - Trước" loading="lazy">
+    <img src="/media/copy-locator-before.vi.jpg" alt="Chép locator - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/copy-locator-after.jpg" alt="Chép locator - Sau" loading="lazy">
+    <img src="/media/copy-locator-after.vi.jpg" alt="Chép locator - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chép locator](/media/copy-locator.gif)
+<video class="sm-demo" src="/media/copy-locator.vi.mp4" poster="/media/copy-locator-before.vi.jpg" width="1280" height="720" aria-label="Chép locator" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

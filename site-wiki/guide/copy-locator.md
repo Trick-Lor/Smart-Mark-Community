@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/copy-locator-before.jpg" alt="Copy Locator - Before" loading="lazy">
+    <img src="/media/copy-locator-before.en.jpg" alt="Copy Locator - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/copy-locator-after.jpg" alt="Copy Locator - After" loading="lazy">
+    <img src="/media/copy-locator-after.en.jpg" alt="Copy Locator - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Copy Locator](/media/copy-locator.gif)
+<video class="sm-demo" src="/media/copy-locator.en.mp4" poster="/media/copy-locator-before.en.jpg" width="1280" height="720" aria-label="Copy Locator" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

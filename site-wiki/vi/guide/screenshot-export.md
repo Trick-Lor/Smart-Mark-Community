@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/screenshot-export-before.jpg" alt="Chụp màn hình kèm marker - Trước" loading="lazy">
+    <img src="/media/screenshot-export-before.vi.jpg" alt="Chụp màn hình kèm marker - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/screenshot-export-after.jpg" alt="Chụp màn hình kèm marker - Sau" loading="lazy">
+    <img src="/media/screenshot-export-after.vi.jpg" alt="Chụp màn hình kèm marker - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chụp màn hình kèm marker](/media/screenshot-export.gif)
+<video class="sm-demo" src="/media/screenshot-export.vi.mp4" poster="/media/screenshot-export-before.vi.jpg" width="1280" height="720" aria-label="Chụp màn hình kèm marker" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 
@@ -52,11 +52,12 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 1. Đánh dấu những gì bạn muốn chỉ ra.
 2. Nhấn `Ctrl + Shift + Alt + S`.
-3. Smart Mark dựng ảnh trang cùng các marker và tải về file `smart-mark-<site>-<date>.png`.
-4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không dựng được ảnh trang (xuất ảnh chụp thất bại).
+3. Smart Mark chụp cả trang cùng các marker và tải về file `smart-mark-<site>-<date>.png`.
+4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không tạo được ảnh (xuất ảnh chụp thất bại).
 
 ### Mẹo
 
+- Trang dài hơn cửa sổ được vẽ lại để làm ảnh: video hay trang nhúng của site khác sẽ bị thiếu. Crop (`Alt + C`) thì chụp đúng những gì đang có trên màn hình.
 - Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại.
 - Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.
 - Toast và các khung nhãn của chế độ Image không xuất hiện trong ảnh.

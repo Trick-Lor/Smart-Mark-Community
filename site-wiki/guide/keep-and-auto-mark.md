@@ -13,16 +13,16 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/keep-and-auto-mark-before.jpg" alt="Follow, Keep and Auto-mark - Before" loading="lazy">
+    <img src="/media/keep-and-auto-mark-before.en.jpg" alt="Follow, Keep and Auto-mark - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/keep-and-auto-mark-after.jpg" alt="Follow, Keep and Auto-mark - After" loading="lazy">
+    <img src="/media/keep-and-auto-mark-after.en.jpg" alt="Follow, Keep and Auto-mark - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Follow, Keep and Auto-mark](/media/keep-and-auto-mark.gif)
+<video class="sm-demo" src="/media/keep-and-auto-mark.en.mp4" poster="/media/keep-and-auto-mark-before.en.jpg" width="1280" height="720" aria-label="Follow, Keep and Auto-mark" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

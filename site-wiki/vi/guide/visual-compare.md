@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/visual-compare-before.jpg" alt="So sánh trực quan - Trước" loading="lazy">
+    <img src="/media/visual-compare-before.vi.jpg" alt="So sánh trực quan - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/visual-compare-after.jpg" alt="So sánh trực quan - Sau" loading="lazy">
+    <img src="/media/visual-compare-after.vi.jpg" alt="So sánh trực quan - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![So sánh trực quan](/media/visual-compare.gif)
+<video class="sm-demo" src="/media/visual-compare.vi.mp4" poster="/media/visual-compare-before.vi.jpg" width="1280" height="720" aria-label="So sánh trực quan" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

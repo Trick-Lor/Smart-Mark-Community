@@ -9,16 +9,16 @@ description: "Đánh dấu chính xác một vùng chữ nhật xác định b�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/element-merge-before.jpg" alt="Chế độ Merge - Trước" loading="lazy">
+    <img src="/media/element-merge-before.vi.jpg" alt="Chế độ Merge - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/element-merge-after.jpg" alt="Chế độ Merge - Sau" loading="lazy">
+    <img src="/media/element-merge-after.vi.jpg" alt="Chế độ Merge - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Merge](/media/element-merge.gif)
+<video class="sm-demo" src="/media/element-merge.vi.mp4" poster="/media/element-merge-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Merge" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

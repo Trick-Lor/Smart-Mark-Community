@@ -13,16 +13,16 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/image-marking-before.jpg" alt="Chế độ Image - Trước" loading="lazy">
+    <img src="/media/image-marking-before.vi.jpg" alt="Chế độ Image - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/image-marking-after.jpg" alt="Chế độ Image - Sau" loading="lazy">
+    <img src="/media/image-marking-after.vi.jpg" alt="Chế độ Image - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Image](/media/image-marking.gif)
+<video class="sm-demo" src="/media/image-marking.vi.mp4" poster="/media/image-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Image" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

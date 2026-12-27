@@ -9,16 +9,16 @@ description: "Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ô
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/shape-and-fit-before.jpg" alt="Hình dạng và cách ôm - Trước" loading="lazy">
+    <img src="/media/shape-and-fit-before.vi.jpg" alt="Hình dạng và cách ôm - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/shape-and-fit-after.jpg" alt="Hình dạng và cách ôm - Sau" loading="lazy">
+    <img src="/media/shape-and-fit-after.vi.jpg" alt="Hình dạng và cách ôm - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Hình dạng và cách ôm](/media/shape-and-fit.gif)
+<video class="sm-demo" src="/media/shape-and-fit.vi.mp4" poster="/media/shape-and-fit-before.vi.jpg" width="1280" height="720" aria-label="Hình dạng và cách ôm" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

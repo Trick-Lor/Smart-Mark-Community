@@ -43,9 +43,6 @@ Keep and automate:
 - `Alt + 0-9` -- load a saved marker layout from slot N
 - `Ctrl + Shift + Alt + 0-9` -- save the current markers to slot N (10 slots, stored on this device)
 - Options can keep markers per page, make markers follow their element, and apply auto-mark rules per site
-
-For testers:
-
 - `Ctrl + Shift + Alt + L` -- copy a Playwright assertion, locator, CSS selector or XPath for the marker or element under the pointer
 - Record mode (`Alt + U`) -- your clicks and field changes become numbered markers and steps; `Ctrl + Shift + Alt + R` exports a ZIP with a @puppeteer/replay JSON file and a Playwright test file. Password and card fields are never recorded; typed text is masked by default
 - `Ctrl + Shift + Alt + I` -- import a recording file as numbered markers (also a file saved from Chrome DevTools > Recorder > Export > "Smart Mark walkthrough", an entry Smart Mark adds to the Recorder panel; every typed value in it is masked)

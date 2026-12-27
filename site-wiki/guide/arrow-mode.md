@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/arrow-mode-before.jpg" alt="Arrow Mode - Before" loading="lazy">
+    <img src="/media/arrow-mode-before.en.jpg" alt="Arrow Mode - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/arrow-mode-after.jpg" alt="Arrow Mode - After" loading="lazy">
+    <img src="/media/arrow-mode-after.en.jpg" alt="Arrow Mode - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Arrow Mode](/media/arrow-mode.gif)
+<video class="sm-demo" src="/media/arrow-mode.en.mp4" poster="/media/arrow-mode-before.en.jpg" width="1280" height="720" aria-label="Arrow Mode" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

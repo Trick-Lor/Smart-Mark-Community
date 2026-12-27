@@ -9,16 +9,16 @@ Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay ch�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/history-before.jpg" alt="Hoàn tác và làm lại - Trước" loading="lazy">
+    <img src="/media/history-before.vi.jpg" alt="Hoàn tác và làm lại - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/history-after.jpg" alt="Hoàn tác và làm lại - Sau" loading="lazy">
+    <img src="/media/history-after.vi.jpg" alt="Hoàn tác và làm lại - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Hoàn tác và làm lại](/media/history.gif)
+<video class="sm-demo" src="/media/history.vi.mp4" poster="/media/history-before.vi.jpg" width="1280" height="720" aria-label="Hoàn tác và làm lại" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

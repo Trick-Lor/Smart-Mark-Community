@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/labels-notes-steps-before.jpg" alt="Nhãn, ghi chú và số bước - Trước" loading="lazy">
+    <img src="/media/labels-notes-steps-before.vi.jpg" alt="Nhãn, ghi chú và số bước - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/labels-notes-steps-after.jpg" alt="Nhãn, ghi chú và số bước - Sau" loading="lazy">
+    <img src="/media/labels-notes-steps-after.vi.jpg" alt="Nhãn, ghi chú và số bước - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Nhãn, ghi chú và số bước](/media/labels-notes-steps.gif)
+<video class="sm-demo" src="/media/labels-notes-steps.vi.mp4" poster="/media/labels-notes-steps-before.vi.jpg" width="1280" height="720" aria-label="Nhãn, ghi chú và số bước" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

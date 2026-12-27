@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/crop-clipboard-before.jpg" alt="Crop, Clipboard and Capture Delay - Before" loading="lazy">
+    <img src="/media/crop-clipboard-before.en.jpg" alt="Crop, Clipboard and Capture Delay - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/crop-clipboard-after.jpg" alt="Crop, Clipboard and Capture Delay - After" loading="lazy">
+    <img src="/media/crop-clipboard-after.en.jpg" alt="Crop, Clipboard and Capture Delay - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Crop, Clipboard and Capture Delay](/media/crop-clipboard.gif)
+<video class="sm-demo" src="/media/crop-clipboard.en.mp4" poster="/media/crop-clipboard-before.en.jpg" width="1280" height="720" aria-label="Crop, Clipboard and Capture Delay" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 
@@ -54,7 +54,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### Copy to the clipboard
 
 1. Mark what you want to point out.
-2. Press `Ctrl + Shift + Alt + C`. A toast says Rendering the page..., then Screenshot copied.
+2. Press `Ctrl + Shift + Alt + C`. A toast says Screenshot copied. On a page longer than the window, Rendering the page... comes first.
 3. Paste the picture into a chat, a document or a bug report.
 4. `Ctrl + Shift + Alt + S` downloads the same picture as a file instead (see Screenshot with Markers).
 
@@ -66,7 +66,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### Crop one region
 
 1. Press `Alt + C` to turn on Crop mode. A toast says Crop: ON.
-2. Drag a box over the part you want and release. Only that region is exported, cut from the same rendering, with your markers on it.
+2. Drag a box over the part you want and release. The picture is what you see in the box, with your markers on it and as sharp as your screen.
 3. A box smaller than 8 px on a side exports nothing. After one capture the mode ends.
 4. Where it goes: Options > `Capture & Export` > `Crop mode saves to`: `File` (default, a `...-region.png` download) or `Clipboard`.
 
@@ -79,7 +79,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 
 ### Tips
 
-- A menu that opens only on mouse hover (CSS `:hover`) is not in the picture, because the picture is drawn from a copy of the page without hover. A menu you opened with a click is.
+- A page longer than the window is drawn from a copy of it. A menu that opens only on mouse hover (CSS `:hover`) and a video or an embedded page of another site are not in it. Crop takes the screen as it is, videos and embedded pages included.
 - The picture is made inside your browser and nothing is uploaded.
 - A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, cannot be captured: the toast says Screenshot export failed.
 - A redaction is always covered in the picture, whatever mode is on.

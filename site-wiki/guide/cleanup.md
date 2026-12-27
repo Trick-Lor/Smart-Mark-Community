@@ -9,16 +9,16 @@ Remove one marker by clicking it, or clear the whole page at once - works across
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/cleanup-before.jpg" alt="Remove Markers - Before" loading="lazy">
+    <img src="/media/cleanup-before.en.jpg" alt="Remove Markers - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/cleanup-after.jpg" alt="Remove Markers - After" loading="lazy">
+    <img src="/media/cleanup-after.en.jpg" alt="Remove Markers - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Remove Markers](/media/cleanup.gif)
+<video class="sm-demo" src="/media/cleanup.en.mp4" poster="/media/cleanup-before.en.jpg" width="1280" height="720" aria-label="Remove Markers" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

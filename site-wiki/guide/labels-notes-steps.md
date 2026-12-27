@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/labels-notes-steps-before.jpg" alt="Labels, Notes and Steps - Before" loading="lazy">
+    <img src="/media/labels-notes-steps-before.en.jpg" alt="Labels, Notes and Steps - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/labels-notes-steps-after.jpg" alt="Labels, Notes and Steps - After" loading="lazy">
+    <img src="/media/labels-notes-steps-after.en.jpg" alt="Labels, Notes and Steps - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Labels, Notes and Steps](/media/labels-notes-steps.gif)
+<video class="sm-demo" src="/media/labels-notes-steps.en.mp4" poster="/media/labels-notes-steps-before.en.jpg" width="1280" height="720" aria-label="Labels, Notes and Steps" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

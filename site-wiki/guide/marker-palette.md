@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/marker-palette-before.jpg" alt="Marker Color Palette - Before" loading="lazy">
+    <img src="/media/marker-palette-before.en.jpg" alt="Marker Color Palette - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/marker-palette-after.jpg" alt="Marker Color Palette - After" loading="lazy">
+    <img src="/media/marker-palette-after.en.jpg" alt="Marker Color Palette - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Marker Color Palette](/media/marker-palette.gif)
+<video class="sm-demo" src="/media/marker-palette.en.mp4" poster="/media/marker-palette-before.en.jpg" width="1280" height="720" aria-label="Marker Color Palette" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

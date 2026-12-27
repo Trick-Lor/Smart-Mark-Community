@@ -13,16 +13,16 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/keep-and-auto-mark-before.jpg" alt="Bám theo, giữ lại và tự đánh dấu - Trước" loading="lazy">
+    <img src="/media/keep-and-auto-mark-before.vi.jpg" alt="Bám theo, giữ lại và tự đánh dấu - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/keep-and-auto-mark-after.jpg" alt="Bám theo, giữ lại và tự đánh dấu - Sau" loading="lazy">
+    <img src="/media/keep-and-auto-mark-after.vi.jpg" alt="Bám theo, giữ lại và tự đánh dấu - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Bám theo, giữ lại và tự đánh dấu](/media/keep-and-auto-mark.gif)
+<video class="sm-demo" src="/media/keep-and-auto-mark.vi.mp4" poster="/media/keep-and-auto-mark-before.vi.jpg" width="1280" height="720" aria-label="Bám theo, giữ lại và tự đánh dấu" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

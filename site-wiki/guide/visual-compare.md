@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/visual-compare-before.jpg" alt="Visual Compare - Before" loading="lazy">
+    <img src="/media/visual-compare-before.en.jpg" alt="Visual Compare - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/visual-compare-after.jpg" alt="Visual Compare - After" loading="lazy">
+    <img src="/media/visual-compare-after.en.jpg" alt="Visual Compare - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Visual Compare](/media/visual-compare.gif)
+<video class="sm-demo" src="/media/visual-compare.en.mp4" poster="/media/visual-compare-before.en.jpg" width="1280" height="720" aria-label="Visual Compare" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

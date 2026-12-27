@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/crop-clipboard-before.jpg" alt="Crop, clipboard và độ trễ khi chụp - Trước" loading="lazy">
+    <img src="/media/crop-clipboard-before.vi.jpg" alt="Crop, clipboard và độ trễ khi chụp - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/crop-clipboard-after.jpg" alt="Crop, clipboard và độ trễ khi chụp - Sau" loading="lazy">
+    <img src="/media/crop-clipboard-after.vi.jpg" alt="Crop, clipboard và độ trễ khi chụp - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Crop, clipboard và độ trễ khi chụp](/media/crop-clipboard.gif)
+<video class="sm-demo" src="/media/crop-clipboard.vi.mp4" poster="/media/crop-clipboard-before.vi.jpg" width="1280" height="720" aria-label="Crop, clipboard và độ trễ khi chụp" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 
@@ -54,7 +54,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Chép vào clipboard
 
 1. Đánh dấu những gì bạn muốn chỉ ra.
-2. Nhấn `Ctrl + Shift + Alt + C`. Một toast báo đang dựng trang, rồi báo đã chép ảnh.
+2. Nhấn `Ctrl + Shift + Alt + C`. Một toast báo đã chép ảnh. Với trang dài hơn cửa sổ, toast báo đang dựng trang hiện trước.
 3. Dán ảnh vào chat, tài liệu hoặc báo lỗi.
 4. `Ctrl + Shift + Alt + S` thì tải chính bức ảnh đó về thành file (xem Chụp màn hình kèm marker).
 
@@ -66,7 +66,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Cắt một vùng với Crop
 
 1. Nhấn `Alt + C` để bật chế độ Crop. Một toast báo chế độ đã bật.
-2. Kéo một hộp lên phần bạn muốn rồi thả. Chỉ vùng đó được xuất, cắt từ cùng một lần dựng, kèm các marker của bạn.
+2. Kéo một hộp lên phần bạn muốn rồi thả. Bạn thấy gì trong hộp thì ảnh đúng như vậy, kèm các marker của bạn và nét như trên màn hình.
 3. Hộp nhỏ hơn 8 px ở một cạnh thì không xuất gì. Sau một lần chụp, chế độ tự tắt.
 4. Ảnh đi đâu: Options > `Chụp & Xuất` (Capture & Export) > `Chế độ Crop lưu vào` (Crop mode saves to): `File` (mặc định, tải về một file `...-region.png`) hoặc `Clipboard`.
 
@@ -79,7 +79,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 ### Mẹo
 
-- Menu chỉ mở khi rê chuột (CSS `:hover`) sẽ không có trong ảnh, vì ảnh được vẽ từ một bản sao của trang không có trạng thái rê chuột. Menu bạn mở bằng click thì có.
+- Trang dài hơn cửa sổ được vẽ lại từ một bản sao của trang. Menu chỉ mở khi rê chuột (CSS `:hover`) và video hay trang nhúng của site khác sẽ không có trong ảnh. Crop thì chụp đúng những gì trên màn hình, gồm cả video và trang nhúng.
 - Ảnh được tạo ngay trong trình duyệt của bạn và không có gì được tải lên.
 - Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, thì không chụp được: toast báo xuất ảnh chụp thất bại.
 - Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.

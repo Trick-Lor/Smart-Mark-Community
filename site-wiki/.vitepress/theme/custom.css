@@ -286,7 +286,7 @@ html[data-sm-theme="neon"] .vp-doc h2 {
 }
 
 /* Media and tables carry the theme's corners and shadow */
-.vp-doc img.sm-demo {
+.vp-doc video.sm-demo {
   display: block;
   width: 100%;
   max-width: 720px;

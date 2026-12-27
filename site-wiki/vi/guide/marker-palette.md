@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/marker-palette-before.jpg" alt="Bảng màu marker - Trước" loading="lazy">
+    <img src="/media/marker-palette-before.vi.jpg" alt="Bảng màu marker - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/marker-palette-after.jpg" alt="Bảng màu marker - Sau" loading="lazy">
+    <img src="/media/marker-palette-after.vi.jpg" alt="Bảng màu marker - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Bảng màu marker](/media/marker-palette.gif)
+<video class="sm-demo" src="/media/marker-palette.vi.mp4" poster="/media/marker-palette-before.vi.jpg" width="1280" height="720" aria-label="Bảng màu marker" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

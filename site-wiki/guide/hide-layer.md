@@ -13,16 +13,16 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/hide-layer-before.jpg" alt="Hide Layer Mode - Before" loading="lazy">
+    <img src="/media/hide-layer-before.en.jpg" alt="Hide Layer Mode - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/hide-layer-after.jpg" alt="Hide Layer Mode - After" loading="lazy">
+    <img src="/media/hide-layer-after.en.jpg" alt="Hide Layer Mode - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Hide Layer Mode](/media/hide-layer.gif)
+<video class="sm-demo" src="/media/hide-layer.en.mp4" poster="/media/hide-layer-before.en.jpg" width="1280" height="720" aria-label="Hide Layer Mode" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

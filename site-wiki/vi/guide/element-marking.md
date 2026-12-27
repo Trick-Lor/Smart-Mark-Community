@@ -9,16 +9,16 @@ Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, th�
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/element-marking-before.jpg" alt="Chế độ Element - Trước" loading="lazy">
+    <img src="/media/element-marking-before.vi.jpg" alt="Chế độ Element - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/element-marking-after.jpg" alt="Chế độ Element - Sau" loading="lazy">
+    <img src="/media/element-marking-after.vi.jpg" alt="Chế độ Element - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Element](/media/element-marking.gif)
+<video class="sm-demo" src="/media/element-marking.vi.mp4" poster="/media/element-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Element" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

@@ -9,16 +9,16 @@ Draw a rectangular marker anywhere on the page, not tied to any element. Drag it
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/free-draw-before.jpg" alt="Free Draw Mode - Before" loading="lazy">
+    <img src="/media/free-draw-before.en.jpg" alt="Free Draw Mode - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/free-draw-after.jpg" alt="Free Draw Mode - After" loading="lazy">
+    <img src="/media/free-draw-after.en.jpg" alt="Free Draw Mode - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Free Draw Mode](/media/free-draw.gif)
+<video class="sm-demo" src="/media/free-draw.en.mp4" poster="/media/free-draw-before.en.jpg" width="1280" height="720" aria-label="Free Draw Mode" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

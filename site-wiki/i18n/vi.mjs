@@ -40,7 +40,6 @@ export const LABELS_VI = {
         explain  : "Giải thích",
         capture  : "Chụp và xuất",
         manage   : "Quản lý marker",
-        test     : "Cho tester",
         customize: "Tùy biến"
     },
     nav            : {
@@ -608,7 +607,7 @@ export const FEATURES_VI = {
                 heading: "Chép vào clipboard",
                 lines: [
                     "1. Đánh dấu những gì bạn muốn chỉ ra.",
-                    "2. Nhấn `Ctrl + Shift + Alt + C`. Một toast báo đang dựng trang, rồi báo đã chép ảnh.",
+                    "2. Nhấn `Ctrl + Shift + Alt + C`. Một toast báo đã chép ảnh. Với trang dài hơn cửa sổ, toast báo đang dựng trang hiện trước.",
                     "3. Dán ảnh vào chat, tài liệu hoặc báo lỗi.",
                     "4. `Ctrl + Shift + Alt + S` thì tải chính bức ảnh đó về thành file (xem Chụp màn hình kèm marker)."
                 ]
@@ -624,7 +623,7 @@ export const FEATURES_VI = {
                 heading: "Cắt một vùng với Crop",
                 lines: [
                     "1. Nhấn `Alt + C` để bật chế độ Crop. Một toast báo chế độ đã bật.",
-                    "2. Kéo một hộp lên phần bạn muốn rồi thả. Chỉ vùng đó được xuất, cắt từ cùng một lần dựng, kèm các marker của bạn.",
+                    "2. Kéo một hộp lên phần bạn muốn rồi thả. Bạn thấy gì trong hộp thì ảnh đúng như vậy, kèm các marker của bạn và nét như trên màn hình.",
                     "3. Hộp nhỏ hơn 8 px ở một cạnh thì không xuất gì. Sau một lần chụp, chế độ tự tắt.",
                     "4. Ảnh đi đâu: Options > {{ui:UI_SECTION_CAPTURE_EXPORT}} > {{ui:UI_EXPORT_REGION_TARGET_LABEL}}: {{ui:UI_EXPORT_TARGET_FILE}} (mặc định, tải về một file `...-region.png`) hoặc {{ui:UI_EXPORT_TARGET_CLIPBOARD}}."
                 ]
@@ -641,7 +640,7 @@ export const FEATURES_VI = {
             {
                 heading: "Mẹo",
                 lines: [
-                    "- Menu chỉ mở khi rê chuột (CSS `:hover`) sẽ không có trong ảnh, vì ảnh được vẽ từ một bản sao của trang không có trạng thái rê chuột. Menu bạn mở bằng click thì có.",
+                    "- Trang dài hơn cửa sổ được vẽ lại từ một bản sao của trang. Menu chỉ mở khi rê chuột (CSS `:hover`) và video hay trang nhúng của site khác sẽ không có trong ảnh. Crop thì chụp đúng những gì trên màn hình, gồm cả video và trang nhúng.",
                     "- Ảnh được tạo ngay trong trình duyệt của bạn và không có gì được tải lên.",
                     "- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, thì không chụp được: toast báo xuất ảnh chụp thất bại.",
                     "- Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào."
@@ -1214,13 +1213,14 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Đánh dấu những gì bạn muốn chỉ ra.",
                     "2. Nhấn `Ctrl + Shift + Alt + S`.",
-                    "3. Smart Mark dựng ảnh trang cùng các marker và tải về file `smart-mark-<site>-<date>.png`.",
-                    "4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không dựng được ảnh trang (xuất ảnh chụp thất bại)."
+                    "3. Smart Mark chụp cả trang cùng các marker và tải về file `smart-mark-<site>-<date>.png`.",
+                    "4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không tạo được ảnh (xuất ảnh chụp thất bại)."
                 ]
             },
             {
                 heading: "Mẹo",
                 lines: [
+                    "- Trang dài hơn cửa sổ được vẽ lại để làm ảnh: video hay trang nhúng của site khác sẽ bị thiếu. Crop (`Alt + C`) thì chụp đúng những gì đang có trên màn hình.",
                     "- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại.",
                     "- Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.",
                     "- Toast và các khung nhãn của chế độ Image không xuất hiện trong ảnh.",

@@ -20,16 +20,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/redact-mode-before.jpg" alt="Chế độ Redact - Trước" loading="lazy">
+    <img src="/media/redact-mode-before.vi.jpg" alt="Chế độ Redact - Trước" loading="lazy">
     <figcaption>Trước</figcaption>
   </figure>
   <figure>
-    <img src="/media/redact-mode-after.jpg" alt="Chế độ Redact - Sau" loading="lazy">
+    <img src="/media/redact-mode-after.vi.jpg" alt="Chế độ Redact - Sau" loading="lazy">
     <figcaption>Sau</figcaption>
   </figure>
 </div>
 
-![Chế độ Redact](/media/redact-mode.gif)
+<video class="sm-demo" src="/media/redact-mode.vi.mp4" poster="/media/redact-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Redact" muted loop playsinline controls preload="none"></video>
 
 ## Dùng nhanh
 

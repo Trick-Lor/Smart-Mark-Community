@@ -13,16 +13,16 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/site-control-before.jpg" alt="Typing and Site Access - Before" loading="lazy">
+    <img src="/media/site-control-before.en.jpg" alt="Typing and Site Access - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/site-control-after.jpg" alt="Typing and Site Access - After" loading="lazy">
+    <img src="/media/site-control-after.en.jpg" alt="Typing and Site Access - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Typing and Site Access](/media/site-control.gif)
+<video class="sm-demo" src="/media/site-control.en.mp4" poster="/media/site-control-before.en.jpg" width="1280" height="720" aria-label="Typing and Site Access" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

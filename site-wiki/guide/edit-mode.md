@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/edit-mode-before.jpg" alt="Edit Mode: Move and Resize - Before" loading="lazy">
+    <img src="/media/edit-mode-before.en.jpg" alt="Edit Mode: Move and Resize - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/edit-mode-after.jpg" alt="Edit Mode: Move and Resize - After" loading="lazy">
+    <img src="/media/edit-mode-after.en.jpg" alt="Edit Mode: Move and Resize - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Edit Mode: Move and Resize](/media/edit-mode.gif)
+<video class="sm-demo" src="/media/edit-mode.en.mp4" poster="/media/edit-mode-before.en.jpg" width="1280" height="720" aria-label="Edit Mode: Move and Resize" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 

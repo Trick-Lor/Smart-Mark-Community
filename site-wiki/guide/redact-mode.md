@@ -20,16 +20,16 @@ Needs Smart Mark 1.1.0 or later.
 
 <div class="sm-before-after">
   <figure>
-    <img src="/media/redact-mode-before.jpg" alt="Redact Mode - Before" loading="lazy">
+    <img src="/media/redact-mode-before.en.jpg" alt="Redact Mode - Before" loading="lazy">
     <figcaption>Before</figcaption>
   </figure>
   <figure>
-    <img src="/media/redact-mode-after.jpg" alt="Redact Mode - After" loading="lazy">
+    <img src="/media/redact-mode-after.en.jpg" alt="Redact Mode - After" loading="lazy">
     <figcaption>After</figcaption>
   </figure>
 </div>
 
-![Redact Mode](/media/redact-mode.gif)
+<video class="sm-demo" src="/media/redact-mode.en.mp4" poster="/media/redact-mode-before.en.jpg" width="1280" height="720" aria-label="Redact Mode" muted loop playsinline controls preload="none"></video>
 
 ## Quick use
 
