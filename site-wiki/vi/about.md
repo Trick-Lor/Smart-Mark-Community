@@ -1,6 +1,6 @@
 ---
 title: "Giới thiệu Smart Mark"
-description: "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
+description: "Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
 head:
   - - script
     - type: application/ld+json
@@ -9,7 +9,7 @@ head:
 
 # Giới thiệu Smart Mark
 
-Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi.
+Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong.
 
 ## Quyền riêng tư {#privacy}
 

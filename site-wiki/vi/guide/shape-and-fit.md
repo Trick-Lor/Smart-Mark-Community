@@ -1,11 +1,11 @@
 ---
 title: "Hình dạng và cách ôm"
-description: "Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ôm sát mục tiêu ngay bằng bàn phím."
+description: "Đổi hình dạng marker, chỉnh marker ôm sát hay rộng hơn."
 ---
 
 # Hình dạng và cách ôm
 
-Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ôm sát mục tiêu ngay bằng bàn phím. Thay đổi áp dụng cho các marker bạn vẽ tiếp theo, ở mọi chế độ đánh dấu.
+Đổi hình dạng marker, chỉnh marker ôm sát hay rộng hơn.
 
 <div class="sm-before-after">
   <figure>

@@ -1,11 +1,11 @@
 ---
 title: "Merge Mode"
-description: "Mark a precise rectangular area defined by two elements."
+description: "Click 2 elements, one marker covers both."
 ---
 
 # Merge Mode
 
-Mark a precise rectangular area defined by two elements. The box spans from the first element's top-left corner to the second element's bottom-right corner - perfect for marking a whole section that covers several elements.
+Click 2 elements, one marker covers both.
 
 <div class="sm-before-after">
   <figure>

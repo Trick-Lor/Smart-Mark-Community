@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Image"
-description: "Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột."
+description: "Smart Mark tự tìm các khối trên trang, bạn bấm để chọn."
 ---
 
 # Chế độ Image
 
-Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Chế độ Image quét trang, tìm các khối hình và cho bạn chọn bằng cú bấm chuột hoặc một phím.
+Smart Mark tự tìm các khối trên trang, bạn bấm để chọn.
 
 ::: info
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.

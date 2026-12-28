@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Edit: di chuyển và đổi cỡ"
-description: "Đặt marker lệch một chút?"
+description: "Kéo marker để di chuyển hoặc đổi cỡ."
 ---
 
 # Chế độ Edit: di chuyển và đổi cỡ
 
-Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xóa rồi vẽ lại.
+Kéo marker để di chuyển hoặc đổi cỡ.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

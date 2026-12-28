@@ -1,11 +1,11 @@
 ---
 title: "Undo and Redo"
-description: "Step backward and forward through your marking actions, so a mistake is never more than one keypress away."
+description: "Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo."
 ---
 
 # Undo and Redo
 
-Step backward and forward through your marking actions, so a mistake is never more than one keypress away.
+Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo.
 
 <div class="sm-before-after">
   <figure>

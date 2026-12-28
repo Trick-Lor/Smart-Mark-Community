@@ -1,11 +1,11 @@
 ---
 title: "Redact Mode"
-description: "Hide something with a blur or a solid box: one drag over it."
+description: "Drag to blur or cover private details."
 ---
 
 # Redact Mode
 
-Hide something with a blur or a solid box: one drag over it. The box covers it on the page and in every picture Smart Mark makes.
+Drag to blur or cover private details.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

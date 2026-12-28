@@ -22,8 +22,8 @@
     "vi": "Smart Mark - Mark và highlight trang web bằng phím tắt."
   },
   "description": {
-    "en": "Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking.",
-    "vi": "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
+    "en": "Press Alt+Z, point at anything, click. Done.",
+    "vi": "Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
   },
   "ogImage": "https://smartmark.hoducanh.com/og-image.png",
   "jsonLd": [
@@ -31,7 +31,7 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Smart Mark",
-      "description": "Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking.",
+      "description": "Press Alt+Z, point at anything, click. Done.",
       "applicationCategory": "BrowserApplication",
       "operatingSystem": "Chrome",
       "offers": {

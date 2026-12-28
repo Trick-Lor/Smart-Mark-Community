@@ -1,11 +1,11 @@
 ---
 title: "Arrow Mode"
-description: "Point at something with an arrow: one drag from the start to the tip."
+description: "Drag to draw an arrow."
 ---
 
 # Arrow Mode
 
-Point at something with an arrow: one drag from the start to the tip. An arrow is an ordinary marker, so undo, slots and the screenshot export treat it like any other.
+Drag to draw an arrow.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

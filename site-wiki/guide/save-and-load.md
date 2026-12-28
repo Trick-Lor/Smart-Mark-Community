@@ -1,11 +1,11 @@
 ---
 title: "Save and Load Layouts"
-description: "Save the markers on a page into a numbered slot, then restore them any time - 10 slots in total, shared by every page."
+description: "Save your markers, load them again later. 10 slots."
 ---
 
 # Save and Load Layouts
 
-Save the markers on a page into a numbered slot, then restore them any time - 10 slots in total, shared by every page. Great for reusable review checklists or coming back to a page later.
+Save your markers, load them again later. 10 slots.
 
 <div class="sm-before-after">
   <figure>

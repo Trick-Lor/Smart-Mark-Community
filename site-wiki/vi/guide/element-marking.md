@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Element"
-description: "Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, thẻ hay đoạn văn - rồi thả một marker hình hộp ôm sát phần tử đó."
+description: "Trỏ vào thứ bạn muốn, bấm chuột là có marker."
 ---
 
 # Chế độ Element
 
-Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, thẻ hay đoạn văn - rồi thả một marker hình hộp ôm sát phần tử đó. Rất hợp để chỉ điểm trong ảnh chụp màn hình, báo lỗi và bài hướng dẫn.
+Trỏ vào thứ bạn muốn, bấm chuột là có marker.
 
 <div class="sm-before-after">
   <figure>

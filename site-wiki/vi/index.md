@@ -1,7 +1,7 @@
 ---
 title: "Smart Mark - Mark và highlight trang web bằng phím tắt."
 titleTemplate: false
-description: "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
+description: "Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
 outline: [2, 3]
 pageClass: sm-home
 ---
@@ -10,7 +10,7 @@ pageClass: sm-home
 
 <p class="sm-lead">Mark và highlight trang web bằng phím tắt.</p>
 
-Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi.
+Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong.
 
 <div class="sm-actions"><a class="sm-button sm-button--brand" href="https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl">Thêm vào Chrome</a><a class="sm-button" href="https://github.com/Trick-Lor/smart-mark-community/issues">Góp ý</a><a class="sm-button" href="#quick-start">Bắt đầu nhanh</a></div>
 
@@ -30,7 +30,7 @@ Mỗi mục bên dưới tóm tắt một tính năng; bấm liên kết ở cu�
 
 ### Chế độ Element {#element-marking}
 
-Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, thẻ hay đoạn văn - rồi thả một marker hình hộp ôm sát phần tử đó. Rất hợp để chỉ điểm trong ảnh chụp màn hình, báo lỗi và bài hướng dẫn.
+Trỏ vào thứ bạn muốn, bấm chuột là có marker.
 
 <video class="sm-demo" src="/media/element-marking.vi.mp4" poster="/media/element-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Element" muted loop playsinline controls preload="none"></video>
 
@@ -45,7 +45,7 @@ Rê chuột lên bất kỳ phần tử nào trên trang web - nút, ảnh, th�
 
 ### Chế độ Free Draw {#free-draw}
 
-Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ thuộc phần tử nào. Kéo thả tự do, hoặc bấm hai góc đối diện để chính xác hơn.
+Kéo chuột để vẽ marker ở bất kỳ đâu.
 
 <video class="sm-demo" src="/media/free-draw.vi.mp4" poster="/media/free-draw-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Free Draw" muted loop playsinline controls preload="none"></video>
 
@@ -60,7 +60,7 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 
 ### Chế độ Merge {#element-merge}
 
-Đánh dấu chính xác một vùng chữ nhật xác định bởi hai phần tử. Hộp trải từ góc trên trái của phần tử thứ nhất tới góc dưới phải của phần tử thứ hai - lý tưởng để đánh dấu cả một khu vực gồm nhiều phần tử.
+Bấm 2 phần tử, marker bao trọn cả 2.
 
 <video class="sm-demo" src="/media/element-merge.vi.mp4" poster="/media/element-merge-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Merge" muted loop playsinline controls preload="none"></video>
 
@@ -75,7 +75,7 @@ Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ th
 
 ### Chế độ Image {#image-marking}
 
-Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh chụp màn hình thì không có phần tử nào để rê chuột. Chế độ Image quét trang, tìm các khối hình và cho bạn chọn bằng cú bấm chuột hoặc một phím.
+Smart Mark tự tìm các khối trên trang, bạn bấm để chọn.
 
 <video class="sm-demo" src="/media/image-marking.vi.mp4" poster="/media/image-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Image" muted loop playsinline controls preload="none"></video>
 
@@ -88,7 +88,7 @@ Khi cả trang là một ảnh lớn, một video, một SVG hay một ảnh ch�
 
 ### Chế độ Hide Layer {#hide-layer}
 
-Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xóa.
+Banner che mất trang? Bấm 1 cái là ẩn.
 
 <video class="sm-demo" src="/media/hide-layer.vi.mp4" poster="/media/hide-layer-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Hide Layer" muted loop playsinline controls preload="none"></video>
 
@@ -103,7 +103,7 @@ Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn �
 
 ### Đánh dấu chữ đã bôi đen {#mark-text}
 
-Bôi đen một đoạn chữ, chuột phải, rồi đánh dấu đúng đoạn đó: thành một khung bao quanh, hoặc tô một dải màu lên từng dòng như bút dạ quang.
+Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó.
 
 <video class="sm-demo" src="/media/mark-text.vi.mp4" poster="/media/mark-text-before.vi.jpg" width="1280" height="720" aria-label="Đánh dấu chữ đã bôi đen" muted loop playsinline controls preload="none"></video>
 
@@ -116,7 +116,7 @@ Bôi đen một đoạn chữ, chuột phải, rồi đánh dấu đúng đoạn
 
 ### Chế độ Arrow {#arrow-mode}
 
-Chỉ vào một thứ bằng mũi tên: kéo một lần từ điểm đầu tới đầu mũi tên. Mũi tên là marker bình thường, nên hoàn tác, ô lưu và ảnh chụp màn hình đối xử với nó như mọi marker khác.
+Kéo chuột để vẽ mũi tên.
 
 <video class="sm-demo" src="/media/arrow-mode.vi.mp4" poster="/media/arrow-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Arrow" muted loop playsinline controls preload="none"></video>
 
@@ -132,7 +132,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Chế độ Redact {#redact-mode}
 
-Che một thứ bằng vùng làm mờ hoặc hộp đặc: kéo một lần lên nó. Hộp che nó trên trang và trong mọi ảnh Smart Mark tạo ra.
+Kéo chuột để làm mờ hoặc che thông tin riêng tư.
 
 <video class="sm-demo" src="/media/redact-mode.vi.mp4" poster="/media/redact-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Redact" muted loop playsinline controls preload="none"></video>
 
@@ -148,7 +148,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Chế độ Edit: di chuyển và đổi cỡ {#edit-mode}
 
-Đặt marker lệch một chút? Bật chế độ Edit rồi kéo marker để di chuyển, hoặc kéo một tay nắm để đổi cỡ, không cần xóa rồi vẽ lại.
+Kéo marker để di chuyển hoặc đổi cỡ.
 
 <video class="sm-demo" src="/media/edit-mode.vi.mp4" poster="/media/edit-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Edit: di chuyển và đổi cỡ" muted loop playsinline controls preload="none"></video>
 
@@ -166,7 +166,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Nhãn, ghi chú và số bước {#labels-notes-steps}
 
-Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đánh số marker 1, 2, 3 để trang đọc như một danh sách các bước. Rất tiện cho báo lỗi và bài hướng dẫn.
+Thêm nhãn, ghi chú và số bước 1, 2, 3 vào marker.
 
 <video class="sm-demo" src="/media/labels-notes-steps.vi.mp4" poster="/media/labels-notes-steps-before.vi.jpg" width="1280" height="720" aria-label="Nhãn, ghi chú và số bước" muted loop playsinline controls preload="none"></video>
 
@@ -183,7 +183,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Bảng màu marker {#marker-palette}
 
-Đổi màu các marker kế tiếp bằng một phím hoặc một cú click: tám màu có sẵn có tên, cùng những màu tự chọn bạn dùng gần đây.
+Đổi màu marker, có sẵn 8 màu.
 
 <video class="sm-demo" src="/media/marker-palette.vi.mp4" poster="/media/marker-palette-before.vi.jpg" width="1280" height="720" aria-label="Bảng màu marker" muted loop playsinline controls preload="none"></video>
 
@@ -197,7 +197,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Hình dạng và cách ôm {#shape-and-fit}
 
-Đổi hình dạng marker (Chữ nhật, Oval, Thoi) và độ ôm sát mục tiêu ngay bằng bàn phím. Thay đổi áp dụng cho các marker bạn vẽ tiếp theo, ở mọi chế độ đánh dấu.
+Đổi hình dạng marker, chỉnh marker ôm sát hay rộng hơn.
 
 <video class="sm-demo" src="/media/shape-and-fit.vi.mp4" poster="/media/shape-and-fit-before.vi.jpg" width="1280" height="720" aria-label="Hình dạng và cách ôm" muted loop playsinline controls preload="none"></video>
 
@@ -214,7 +214,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Chụp màn hình kèm marker {#screenshot-export}
 
-Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - sẵn sàng để dán vào báo cáo lỗi, tài liệu hay khung chat.
+Chụp trang kèm marker, tải về thành ảnh PNG.
 
 <video class="sm-demo" src="/media/screenshot-export.vi.mp4" poster="/media/screenshot-export-before.vi.jpg" width="1280" height="720" aria-label="Chụp màn hình kèm marker" muted loop playsinline controls preload="none"></video>
 
@@ -228,7 +228,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Crop, clipboard và độ trễ khi chụp {#crop-clipboard}
 
-Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, cắt riêng một vùng, hoặc chờ vài giây trước để kịp mở một menu.
+Chụp một vùng, copy ảnh, hoặc hẹn giờ chụp.
 
 <video class="sm-demo" src="/media/crop-clipboard.vi.mp4" poster="/media/crop-clipboard-before.vi.jpg" width="1280" height="720" aria-label="Crop, clipboard và độ trễ khi chụp" muted loop playsinline controls preload="none"></video>
 
@@ -245,7 +245,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Xuất hướng dẫn từng bước {#guide-export}
 
-Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một phím tải về file ZIP gồm hướng dẫn Markdown, ảnh cả trang và ảnh cận cảnh của từng bước đã đánh số.
+Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh.
 
 <video class="sm-demo" src="/media/guide-export.vi.mp4" poster="/media/guide-export-before.vi.jpg" width="1280" height="720" aria-label="Xuất hướng dẫn từng bước" muted loop playsinline controls preload="none"></video>
 
@@ -260,7 +260,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Chép locator {#copy-locator}
 
-Trỏ vào một marker hoặc một phần tử và chép một dòng để bài test dùng tìm lại nó: Playwright assertion, Playwright locator, CSS selector hoặc XPath.
+Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath.
 
 <video class="sm-demo" src="/media/copy-locator.vi.mp4" poster="/media/copy-locator-before.vi.jpg" width="1280" height="720" aria-label="Chép locator" muted loop playsinline controls preload="none"></video>
 
@@ -274,7 +274,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Chế độ Record và file ghi lại {#record-mode}
 
-Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thành marker đánh số và các bước test. Xuất chúng ra file cho bài test, hoặc nhập một file ghi lại và xem các bước của nó thành marker trên trang.
+Ghi thao tác của bạn thành từng bước, xuất ra test Playwright.
 
 <video class="sm-demo" src="/media/record-mode.vi.mp4" poster="/media/record-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Record và file ghi lại" muted loop playsinline controls preload="none"></video>
 
@@ -291,7 +291,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### So sánh trực quan {#visual-compare}
 
-Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn. Về sau, so vùng đó với ảnh chuẩn: Smart Mark cho biết nó có đổi không và đổi ở đâu.
+Save ảnh của một vùng, lần sau so lại xem có gì đổi.
 
 <video class="sm-demo" src="/media/visual-compare.vi.mp4" poster="/media/visual-compare-before.vi.jpg" width="1280" height="720" aria-label="So sánh trực quan" muted loop playsinline controls preload="none"></video>
 
@@ -309,7 +309,7 @@ _Phím tắt sẵn: bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 ### Hoàn tác và làm lại {#history}
 
-Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay chỉ cách một phím bấm.
+Lỡ tay? Bấm Ctrl+Z để hoàn tác, Ctrl+Y để làm lại.
 
 <video class="sm-demo" src="/media/history.vi.mp4" poster="/media/history-before.vi.jpg" width="1280" height="720" aria-label="Hoàn tác và làm lại" muted loop playsinline controls preload="none"></video>
 
@@ -322,7 +322,7 @@ Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay ch�
 
 ### Xóa marker {#cleanup}
 
-Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.
+Bấm vào marker để xóa, hoặc xóa hết một lần.
 
 <video class="sm-demo" src="/media/cleanup.vi.mp4" poster="/media/cleanup-before.vi.jpg" width="1280" height="720" aria-label="Xóa marker" muted loop playsinline controls preload="none"></video>
 
@@ -336,7 +336,7 @@ Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một l�
 
 ### Lưu và nạp bố cục {#save-and-load}
 
-Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.
+Save marker lại, lần sau load ra dùng tiếp. Có 10 ô.
 
 <video class="sm-demo" src="/media/save-and-load.vi.mp4" poster="/media/save-and-load-before.vi.jpg" width="1280" height="720" aria-label="Lưu và nạp bố cục" muted loop playsinline controls preload="none"></video>
 
@@ -349,7 +349,7 @@ Lưu các marker trên một trang vào một ô có số, rồi khôi phục b�
 
 ### Bám theo, giữ lại và tự đánh dấu {#keep-and-auto-mark}
 
-Cho marker sống lâu hơn trang: để chúng bám theo phần tử khi bố cục xê dịch, giữ marker của một trang cho lần ghé sau, hoặc lưu một quy tắc đánh dấu lại đúng các phần tử đó mỗi lần trang mở ra.
+Cho marker bám theo phần tử, giữ lại cho lần sau, hoặc tự đánh dấu lại khi mở trang.
 
 <video class="sm-demo" src="/media/keep-and-auto-mark.vi.mp4" poster="/media/keep-and-auto-mark-before.vi.jpg" width="1280" height="720" aria-label="Bám theo, giữ lại và tự đánh dấu" muted loop playsinline controls preload="none"></video>
 
@@ -364,7 +364,7 @@ Cho marker sống lâu hơn trang: để chúng bám theo phần tử khi bố c
 
 ### Bảng lệnh {#command-palette}
 
-Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nhấn Enter. Mọi lệnh của Smart Mark nằm trong một danh sách tìm kiếm được, kể cả những lệnh không có phím tắt.
+Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter.
 
 <video class="sm-demo" src="/media/command-palette.vi.mp4" poster="/media/command-palette-before.vi.jpg" width="1280" height="720" aria-label="Bảng lệnh" muted loop playsinline controls preload="none"></video>
 
@@ -378,7 +378,7 @@ Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nh
 
 ### Phím tắt tùy chỉnh {#custom-shortcuts}
 
-Đặt tổ hợp phím hợp tay bạn ngay trong trang Options - không cần tải lại. Gần như mọi phím tắt đều đổi được, và phím nào cũng tắt riêng được.
+Đổi hoặc tắt từng phím tắt trong Options.
 
 <video class="sm-demo" src="/media/custom-shortcuts.vi.mp4" poster="/media/custom-shortcuts-before.vi.jpg" width="1280" height="720" aria-label="Phím tắt tùy chỉnh" muted loop playsinline controls preload="none"></video>
 
@@ -391,7 +391,7 @@ Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nh
 
 ### Khi gõ chữ và tắt theo site {#site-control}
 
-Smart Mark không cản đường bạn: phím tắt tạm nghỉ khi bạn đang gõ chữ, một phím chỉ bị giữ lại khi thật sự có việc để làm, và bạn có thể tắt extension trên những site bạn chọn.
+Tắt Smart Mark trên trang web bạn chọn. Đang gõ chữ thì phím tắt tự nghỉ.
 
 <video class="sm-demo" src="/media/site-control.vi.mp4" poster="/media/site-control-before.vi.jpg" width="1280" height="720" aria-label="Khi gõ chữ và tắt theo site" muted loop playsinline controls preload="none"></video>
 

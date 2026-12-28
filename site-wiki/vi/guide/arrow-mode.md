@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Arrow"
-description: "Chỉ vào một thứ bằng mũi tên: kéo một lần từ điểm đầu tới đầu mũi tên."
+description: "Kéo chuột để vẽ mũi tên."
 ---
 
 # Chế độ Arrow
 
-Chỉ vào một thứ bằng mũi tên: kéo một lần từ điểm đầu tới đầu mũi tên. Mũi tên là marker bình thường, nên hoàn tác, ô lưu và ảnh chụp màn hình đối xử với nó như mọi marker khác.
+Kéo chuột để vẽ mũi tên.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

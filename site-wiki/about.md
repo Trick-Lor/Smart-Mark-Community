@@ -1,6 +1,6 @@
 ---
 title: "About Smart Mark"
-description: "Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking."
+description: "Press Alt+Z, point at anything, click. Done."
 head:
   - - script
     - type: application/ld+json
@@ -9,7 +9,7 @@ head:
 
 # About Smart Mark
 
-Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking.
+Press Alt+Z, point at anything, click. Done.
 
 ## Privacy {#privacy}
 

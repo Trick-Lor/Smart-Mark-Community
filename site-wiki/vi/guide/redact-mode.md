@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Redact"
-description: "Che một thứ bằng vùng làm mờ hoặc hộp đặc: kéo một lần lên nó."
+description: "Kéo chuột để làm mờ hoặc che thông tin riêng tư."
 ---
 
 # Chế độ Redact
 
-Che một thứ bằng vùng làm mờ hoặc hộp đặc: kéo một lần lên nó. Hộp che nó trên trang và trong mọi ảnh Smart Mark tạo ra.
+Kéo chuột để làm mờ hoặc che thông tin riêng tư.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

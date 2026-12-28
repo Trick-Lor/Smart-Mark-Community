@@ -1,11 +1,11 @@
 ---
 title: "Crop, Clipboard and Capture Delay"
-description: "Capture the page with its markers the way you need it: copy the picture to the clipboard, cut out only one region, or wait a few seconds first so you can open a menu."
+description: "Capture one region, copy the picture, or capture with a delay."
 ---
 
 # Crop, Clipboard and Capture Delay
 
-Capture the page with its markers the way you need it: copy the picture to the clipboard, cut out only one region, or wait a few seconds first so you can open a menu.
+Capture one region, copy the picture, or capture with a delay.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

@@ -1,11 +1,11 @@
 ---
 title: "Screenshot with Markers"
-description: "Download a PNG of the page with your markers drawn on it - ready to paste into a bug report, a document, or a chat."
+description: "Capture the page with your markers as a PNG."
 ---
 
 # Screenshot with Markers
 
-Download a PNG of the page with your markers drawn on it - ready to paste into a bug report, a document, or a chat.
+Capture the page with your markers as a PNG.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

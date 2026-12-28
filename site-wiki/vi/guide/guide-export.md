@@ -1,11 +1,11 @@
 ---
 title: "Xuất hướng dẫn từng bước"
-description: "Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một phím tải về file ZIP gồm hướng dẫn Markdown, ảnh cả trang và ảnh cận cảnh của từng bước đã đánh số."
+description: "Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh."
 ---
 
 # Xuất hướng dẫn từng bước
 
-Biến một trang đã đánh dấu thành bài hướng dẫn nhỏ: một phím tải về file ZIP gồm hướng dẫn Markdown, ảnh cả trang và ảnh cận cảnh của từng bước đã đánh số.
+Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

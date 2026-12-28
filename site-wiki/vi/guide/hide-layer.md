@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Hide Layer"
-description: "Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu?"
+description: "Banner che mất trang? Bấm 1 cái là ẩn."
 ---
 
 # Chế độ Hide Layer
 
-Banner cookie, thanh header dính hay một popup đang che chỗ bạn muốn đánh dấu? Ẩn nó bằng một cú bấm, đánh dấu phần bên dưới, rồi cho nó hiện lại khi xong. Không có gì trên trang bị xóa.
+Banner che mất trang? Bấm 1 cái là ẩn.
 
 ::: info
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.

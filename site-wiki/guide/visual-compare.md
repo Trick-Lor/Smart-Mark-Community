@@ -1,11 +1,11 @@
 ---
 title: "Visual Compare"
-description: "Save a picture of a marked region as a baseline."
+description: "Save a picture of a region, compare later to see what changed."
 ---
 
 # Visual Compare
 
-Save a picture of a marked region as a baseline. Later, compare the region with it: Smart Mark says whether it changed and shows where.
+Save a picture of a region, compare later to see what changed.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

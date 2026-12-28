@@ -1,11 +1,11 @@
 ---
 title: "Hide Layer Mode"
-description: "A cookie banner, a sticky header, or a popup covers what you want to mark?"
+description: "A banner in the way? One click hides it."
 ---
 
 # Hide Layer Mode
 
-A cookie banner, a sticky header, or a popup covers what you want to mark? Hide it with one click, mark what is under it, and bring it back when you are done. Nothing on the page is deleted.
+A banner in the way? One click hides it.
 
 ::: info
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.

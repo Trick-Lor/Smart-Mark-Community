@@ -1,11 +1,11 @@
 ---
 title: "So sánh trực quan"
-description: "Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn."
+description: "Save ảnh của một vùng, lần sau so lại xem có gì đổi."
 ---
 
 # So sánh trực quan
 
-Lưu ảnh của một vùng đã đánh dấu làm ảnh chuẩn. Về sau, so vùng đó với ảnh chuẩn: Smart Mark cho biết nó có đổi không và đổi ở đâu.
+Save ảnh của một vùng, lần sau so lại xem có gì đổi.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

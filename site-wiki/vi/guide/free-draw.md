@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Free Draw"
-description: "Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ thuộc phần tử nào."
+description: "Kéo chuột để vẽ marker ở bất kỳ đâu."
 ---
 
 # Chế độ Free Draw
 
-Vẽ một marker chữ nhật ở bất kỳ đâu trên trang, không phụ thuộc phần tử nào. Kéo thả tự do, hoặc bấm hai góc đối diện để chính xác hơn.
+Kéo chuột để vẽ marker ở bất kỳ đâu.
 
 <div class="sm-before-after">
   <figure>

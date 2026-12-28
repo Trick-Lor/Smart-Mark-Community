@@ -1,11 +1,11 @@
 ---
 title: "Record Mode and Recordings"
-description: "Click through a page and Smart Mark turns what you do into numbered markers and test steps."
+description: "Record what you do as steps, export them as a Playwright test."
 ---
 
 # Record Mode and Recordings
 
-Click through a page and Smart Mark turns what you do into numbered markers and test steps. Export them as files for a test, or import a recording file and see its steps as markers on the page.
+Record what you do as steps, export them as a Playwright test.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

@@ -1,11 +1,11 @@
 ---
 title: "Follow, Keep and Auto-mark"
-description: "Make markers outlast the page: let them follow their element when the layout shifts, keep a page's markers for your next visit, or save a rule that marks the same elements every time a page opens."
+description: "Let markers follow their element, keep them for next time, or mark again every time the page opens."
 ---
 
 # Follow, Keep and Auto-mark
 
-Make markers outlast the page: let them follow their element when the layout shifts, keep a page's markers for your next visit, or save a rule that marks the same elements every time a page opens.
+Let markers follow their element, keep them for next time, or mark again every time the page opens.
 
 ::: info
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.

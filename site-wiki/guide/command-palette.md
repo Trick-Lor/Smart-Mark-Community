@@ -1,11 +1,11 @@
 ---
 title: "Command Palette"
-description: "Forgot a key?"
+description: "Forgot a key? Press Alt+Y, type the command, press Enter."
 ---
 
 # Command Palette
 
-Forgot a key? Press one key, type a few letters of the action and press Enter. Every Smart Mark action is in one searchable list, including those that have no shortcut.
+Forgot a key? Press Alt+Y, type the command, press Enter.
 
 ::: info
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.

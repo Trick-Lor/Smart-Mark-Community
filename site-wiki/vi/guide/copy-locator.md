@@ -1,11 +1,11 @@
 ---
 title: "Chép locator"
-description: "Trỏ vào một marker hoặc một phần tử và chép một dòng để bài test dùng tìm lại nó: Playwright assertion, Playwright locator, CSS selector hoặc XPath."
+description: "Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath."
 ---
 
 # Chép locator
 
-Trỏ vào một marker hoặc một phần tử và chép một dòng để bài test dùng tìm lại nó: Playwright assertion, Playwright locator, CSS selector hoặc XPath.
+Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

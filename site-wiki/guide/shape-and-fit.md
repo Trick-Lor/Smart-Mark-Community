@@ -1,11 +1,11 @@
 ---
 title: "Shape and Fit"
-description: "Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its target, on the fly with the keyboard."
+description: "Change the marker shape and how tightly it fits."
 ---
 
 # Shape and Fit
 
-Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its target, on the fly with the keyboard. The change applies to the markers you draw next, in any marking mode.
+Change the marker shape and how tightly it fits.
 
 <div class="sm-before-after">
   <figure>

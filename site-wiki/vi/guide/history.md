@@ -1,11 +1,11 @@
 ---
 title: "Hoàn tác và làm lại"
-description: "Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay chỉ cách một phím bấm."
+description: "Lỡ tay? Bấm Ctrl+Z để hoàn tác, Ctrl+Y để làm lại."
 ---
 
 # Hoàn tác và làm lại
 
-Lùi và tiến qua từng thao tác đánh dấu, nên một lần lỡ tay chỉ cách một phím bấm.
+Lỡ tay? Bấm Ctrl+Z để hoàn tác, Ctrl+Y để làm lại.
 
 <div class="sm-before-after">
   <figure>

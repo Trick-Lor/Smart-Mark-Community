@@ -1,11 +1,11 @@
 ---
 title: "Labels, Notes and Steps"
-description: "Write a short label on a marker, attach a longer note to it, and number your markers 1, 2, 3 so a page reads as a list of steps."
+description: "Add labels, notes and step numbers 1, 2, 3 to your markers."
 ---
 
 # Labels, Notes and Steps
 
-Write a short label on a marker, attach a longer note to it, and number your markers 1, 2, 3 so a page reads as a list of steps. Handy for bug reports and how-to pages.
+Add labels, notes and step numbers 1, 2, 3 to your markers.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

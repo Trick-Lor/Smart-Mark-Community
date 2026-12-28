@@ -1,11 +1,11 @@
 ---
 title: "Image Mode"
-description: "When a page is one big image, a video, an SVG, or a screenshot, there is no element to hover."
+description: "Smart Mark finds the blocks on the page, you click one."
 ---
 
 # Image Mode
 
-When a page is one big image, a video, an SVG, or a screenshot, there is no element to hover. Image mode scans the page, finds the blocks you can see, and lets you pick them with a click or one key.
+Smart Mark finds the blocks on the page, you click one.
 
 ::: info
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.

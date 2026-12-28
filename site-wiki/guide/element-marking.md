@@ -1,11 +1,11 @@
 ---
 title: "Element Mode"
-description: "Hover over any element on a web page - a button, image, card, or paragraph - and drop a clean box marker that hugs that element."
+description: "Point at anything, click, and it is marked."
 ---
 
 # Element Mode
 
-Hover over any element on a web page - a button, image, card, or paragraph - and drop a clean box marker that hugs that element. Great for pointing things out in screenshots, bug reports, and tutorials.
+Point at anything, click, and it is marked.
 
 <div class="sm-before-after">
   <figure>

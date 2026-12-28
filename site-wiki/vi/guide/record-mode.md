@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Record và file ghi lại"
-description: "Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thành marker đánh số và các bước test."
+description: "Ghi thao tác của bạn thành từng bước, xuất ra test Playwright."
 ---
 
 # Chế độ Record và file ghi lại
 
-Bạn cứ thao tác trên trang, Smart Mark biến những gì bạn làm thành marker đánh số và các bước test. Xuất chúng ra file cho bài test, hoặc nhập một file ghi lại và xem các bước của nó thành marker trên trang.
+Ghi thao tác của bạn thành từng bước, xuất ra test Playwright.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

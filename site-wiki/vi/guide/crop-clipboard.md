@@ -1,11 +1,11 @@
 ---
 title: "Crop, clipboard và độ trễ khi chụp"
-description: "Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, cắt riêng một vùng, hoặc chờ vài giây trước để kịp mở một menu."
+description: "Chụp một vùng, copy ảnh, hoặc hẹn giờ chụp."
 ---
 
 # Crop, clipboard và độ trễ khi chụp
 
-Chụp trang kèm marker theo cách bạn cần: chép ảnh vào clipboard, cắt riêng một vùng, hoặc chờ vài giây trước để kịp mở một menu.
+Chụp một vùng, copy ảnh, hoặc hẹn giờ chụp.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

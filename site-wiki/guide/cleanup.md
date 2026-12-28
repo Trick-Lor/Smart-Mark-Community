@@ -1,11 +1,11 @@
 ---
 title: "Remove Markers"
-description: "Remove one marker by clicking it, or clear the whole page at once - works across every marking mode."
+description: "Click a marker to remove it, or remove all at once."
 ---
 
 # Remove Markers
 
-Remove one marker by clicking it, or clear the whole page at once - works across every marking mode.
+Click a marker to remove it, or remove all at once.
 
 <div class="sm-before-after">
   <figure>

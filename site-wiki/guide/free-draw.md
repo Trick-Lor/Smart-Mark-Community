@@ -1,11 +1,11 @@
 ---
 title: "Free Draw Mode"
-description: "Draw a rectangular marker anywhere on the page, not tied to any element."
+description: "Drag to draw a marker anywhere."
 ---
 
 # Free Draw Mode
 
-Draw a rectangular marker anywhere on the page, not tied to any element. Drag it out freely, or click two opposite corners for precision.
+Drag to draw a marker anywhere.
 
 <div class="sm-before-after">
   <figure>

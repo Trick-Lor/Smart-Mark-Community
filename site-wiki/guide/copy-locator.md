@@ -1,11 +1,11 @@
 ---
 title: "Copy Locator"
-description: "Point at a marker or an element and copy one line that a test can use to find it again: a Playwright assertion, a Playwright locator, a CSS selector or an XPath."
+description: "Point at an element, copy its Playwright, CSS or XPath locator."
 ---
 
 # Copy Locator
 
-Point at a marker or an element and copy one line that a test can use to find it again: a Playwright assertion, a Playwright locator, a CSS selector or an XPath.
+Point at an element, copy its Playwright, CSS or XPath locator.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

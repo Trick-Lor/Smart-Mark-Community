@@ -1,11 +1,11 @@
 ---
 title: "Edit Mode: Move and Resize"
-description: "Placed a marker a little off?"
+description: "Drag a marker to move or resize it."
 ---
 
 # Edit Mode: Move and Resize
 
-Placed a marker a little off? Switch on Edit mode, then drag the marker to move it or drag a handle to resize it, with no need to remove it and draw it again.
+Drag a marker to move or resize it.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

@@ -1,11 +1,11 @@
 ---
 title: "Typing and Site Access"
-description: "Smart Mark stays out of your way: shortcuts pause while you type, a key is only taken when there is something to do, and you can switch the extension off on the sites you choose."
+description: "Turn Smart Mark off on the sites you choose. Shortcuts pause while you type."
 ---
 
 # Typing and Site Access
 
-Smart Mark stays out of your way: shortcuts pause while you type, a key is only taken when there is something to do, and you can switch the extension off on the sites you choose.
+Turn Smart Mark off on the sites you choose. Shortcuts pause while you type.
 
 ::: info
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.

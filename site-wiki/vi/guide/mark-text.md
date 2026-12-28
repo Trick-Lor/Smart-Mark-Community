@@ -1,11 +1,11 @@
 ---
 title: "Đánh dấu chữ đã bôi đen"
-description: "Bôi đen một đoạn chữ, chuột phải, rồi đánh dấu đúng đoạn đó: thành một khung bao quanh, hoặc tô một dải màu lên từng dòng như bút dạ quang."
+description: "Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó."
 ---
 
 # Đánh dấu chữ đã bôi đen
 
-Bôi đen một đoạn chữ, chuột phải, rồi đánh dấu đúng đoạn đó: thành một khung bao quanh, hoặc tô một dải màu lên từng dòng như bút dạ quang.
+Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó.
 
 ::: info
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.

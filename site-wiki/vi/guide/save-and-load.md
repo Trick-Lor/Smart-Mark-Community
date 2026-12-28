@@ -1,11 +1,11 @@
 ---
 title: "Lưu và nạp bố cục"
-description: "Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang."
+description: "Save marker lại, lần sau load ra dùng tiếp. Có 10 ô."
 ---
 
 # Lưu và nạp bố cục
 
-Lưu các marker trên một trang vào một ô có số, rồi khôi phục bất cứ lúc nào - tổng cộng 10 ô dùng chung cho mọi trang. Rất hợp cho checklist review dùng lại hoặc khi quay lại trang sau.
+Save marker lại, lần sau load ra dùng tiếp. Có 10 ô.
 
 <div class="sm-before-after">
   <figure>

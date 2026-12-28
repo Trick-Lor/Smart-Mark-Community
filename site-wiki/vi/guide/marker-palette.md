@@ -1,11 +1,11 @@
 ---
 title: "Bảng màu marker"
-description: "Đổi màu các marker kế tiếp bằng một phím hoặc một cú click: tám màu có sẵn có tên, cùng những màu tự chọn bạn dùng gần đây."
+description: "Đổi màu marker, có sẵn 8 màu."
 ---
 
 # Bảng màu marker
 
-Đổi màu các marker kế tiếp bằng một phím hoặc một cú click: tám màu có sẵn có tên, cùng những màu tự chọn bạn dùng gần đây.
+Đổi màu marker, có sẵn 8 màu.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

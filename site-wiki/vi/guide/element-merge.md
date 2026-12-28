@@ -1,11 +1,11 @@
 ---
 title: "Chế độ Merge"
-description: "Đánh dấu chính xác một vùng chữ nhật xác định bởi hai phần tử."
+description: "Bấm 2 phần tử, marker bao trọn cả 2."
 ---
 
 # Chế độ Merge
 
-Đánh dấu chính xác một vùng chữ nhật xác định bởi hai phần tử. Hộp trải từ góc trên trái của phần tử thứ nhất tới góc dưới phải của phần tử thứ hai - lý tưởng để đánh dấu cả một khu vực gồm nhiều phần tử.
+Bấm 2 phần tử, marker bao trọn cả 2.
 
 <div class="sm-before-after">
   <figure>

@@ -1,11 +1,11 @@
 ---
 title: "Marker Color Palette"
-description: "Change the color of your next markers with one key or one click: eight named presets, plus the custom colors you used last."
+description: "Change the marker color, 8 colors are ready."
 ---
 
 # Marker Color Palette
 
-Change the color of your next markers with one key or one click: eight named presets, plus the custom colors you used last.
+Change the marker color, 8 colors are ready.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

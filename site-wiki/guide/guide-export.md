@@ -1,11 +1,11 @@
 ---
 title: "Step-by-step Guide Export"
-description: "Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown guide, a picture of the page and a close-up picture of every numbered step."
+description: "Turn a marked page into a step-by-step guide with pictures."
 ---
 
 # Step-by-step Guide Export
 
-Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown guide, a picture of the page and a close-up picture of every numbered step.
+Turn a marked page into a step-by-step guide with pictures.
 
 ::: warning Keys off by default
 1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.

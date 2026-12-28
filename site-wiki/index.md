@@ -1,7 +1,7 @@
 ---
 title: "Smart Mark - Mark and highlight any web page with keyboard shortcuts."
 titleTemplate: false
-description: "Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking."
+description: "Press Alt+Z, point at anything, click. Done."
 outline: [2, 3]
 pageClass: sm-home
 ---
@@ -10,7 +10,7 @@ pageClass: sm-home
 
 <p class="sm-lead">Mark and highlight any web page with keyboard shortcuts.</p>
 
-Outline elements, draw boxes, pick out blocks on pages that are one big picture, add labels and numbered steps, then export a screenshot or a step-by-step guide - all from the keyboard. No server, no tracking.
+Press Alt+Z, point at anything, click. Done.
 
 <div class="sm-actions"><a class="sm-button sm-button--brand" href="https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl">Add to Chrome</a><a class="sm-button" href="https://github.com/Trick-Lor/smart-mark-community/issues">Feedback</a><a class="sm-button" href="#quick-start">Quick start</a></div>
 
@@ -30,7 +30,7 @@ Each block below sums up one feature; the link at the end of a block opens its f
 
 ### Element Mode {#element-marking}
 
-Hover over any element on a web page - a button, image, card, or paragraph - and drop a clean box marker that hugs that element. Great for pointing things out in screenshots, bug reports, and tutorials.
+Point at anything, click, and it is marked.
 
 <video class="sm-demo" src="/media/element-marking.en.mp4" poster="/media/element-marking-before.en.jpg" width="1280" height="720" aria-label="Element Mode" muted loop playsinline controls preload="none"></video>
 
@@ -45,7 +45,7 @@ Hover over any element on a web page - a button, image, card, or paragraph - and
 
 ### Free Draw Mode {#free-draw}
 
-Draw a rectangular marker anywhere on the page, not tied to any element. Drag it out freely, or click two opposite corners for precision.
+Drag to draw a marker anywhere.
 
 <video class="sm-demo" src="/media/free-draw.en.mp4" poster="/media/free-draw-before.en.jpg" width="1280" height="720" aria-label="Free Draw Mode" muted loop playsinline controls preload="none"></video>
 
@@ -60,7 +60,7 @@ Draw a rectangular marker anywhere on the page, not tied to any element. Drag it
 
 ### Merge Mode {#element-merge}
 
-Mark a precise rectangular area defined by two elements. The box spans from the first element's top-left corner to the second element's bottom-right corner - perfect for marking a whole section that covers several elements.
+Click 2 elements, one marker covers both.
 
 <video class="sm-demo" src="/media/element-merge.en.mp4" poster="/media/element-merge-before.en.jpg" width="1280" height="720" aria-label="Merge Mode" muted loop playsinline controls preload="none"></video>
 
@@ -75,7 +75,7 @@ Mark a precise rectangular area defined by two elements. The box spans from the 
 
 ### Image Mode {#image-marking}
 
-When a page is one big image, a video, an SVG, or a screenshot, there is no element to hover. Image mode scans the page, finds the blocks you can see, and lets you pick them with a click or one key.
+Smart Mark finds the blocks on the page, you click one.
 
 <video class="sm-demo" src="/media/image-marking.en.mp4" poster="/media/image-marking-before.en.jpg" width="1280" height="720" aria-label="Image Mode" muted loop playsinline controls preload="none"></video>
 
@@ -88,7 +88,7 @@ When a page is one big image, a video, an SVG, or a screenshot, there is no elem
 
 ### Hide Layer Mode {#hide-layer}
 
-A cookie banner, a sticky header, or a popup covers what you want to mark? Hide it with one click, mark what is under it, and bring it back when you are done. Nothing on the page is deleted.
+A banner in the way? One click hides it.
 
 <video class="sm-demo" src="/media/hide-layer.en.mp4" poster="/media/hide-layer-before.en.jpg" width="1280" height="720" aria-label="Hide Layer Mode" muted loop playsinline controls preload="none"></video>
 
@@ -103,7 +103,7 @@ A cookie banner, a sticky header, or a popup covers what you want to mark? Hide 
 
 ### Mark Selected Text {#mark-text}
 
-Select some text, right-click it, and mark exactly that text: as one box around it, or as a highlight band on each line, like a highlighter pen.
+Select text, right-click, and that text is marked.
 
 <video class="sm-demo" src="/media/mark-text.en.mp4" poster="/media/mark-text-before.en.jpg" width="1280" height="720" aria-label="Mark Selected Text" muted loop playsinline controls preload="none"></video>
 
@@ -116,7 +116,7 @@ Select some text, right-click it, and mark exactly that text: as one box around 
 
 ### Arrow Mode {#arrow-mode}
 
-Point at something with an arrow: one drag from the start to the tip. An arrow is an ordinary marker, so undo, slots and the screenshot export treat it like any other.
+Drag to draw an arrow.
 
 <video class="sm-demo" src="/media/arrow-mode.en.mp4" poster="/media/arrow-mode-before.en.jpg" width="1280" height="720" aria-label="Arrow Mode" muted loop playsinline controls preload="none"></video>
 
@@ -132,7 +132,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Redact Mode {#redact-mode}
 
-Hide something with a blur or a solid box: one drag over it. The box covers it on the page and in every picture Smart Mark makes.
+Drag to blur or cover private details.
 
 <video class="sm-demo" src="/media/redact-mode.en.mp4" poster="/media/redact-mode-before.en.jpg" width="1280" height="720" aria-label="Redact Mode" muted loop playsinline controls preload="none"></video>
 
@@ -148,7 +148,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Edit Mode: Move and Resize {#edit-mode}
 
-Placed a marker a little off? Switch on Edit mode, then drag the marker to move it or drag a handle to resize it, with no need to remove it and draw it again.
+Drag a marker to move or resize it.
 
 <video class="sm-demo" src="/media/edit-mode.en.mp4" poster="/media/edit-mode-before.en.jpg" width="1280" height="720" aria-label="Edit Mode: Move and Resize" muted loop playsinline controls preload="none"></video>
 
@@ -166,7 +166,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Labels, Notes and Steps {#labels-notes-steps}
 
-Write a short label on a marker, attach a longer note to it, and number your markers 1, 2, 3 so a page reads as a list of steps. Handy for bug reports and how-to pages.
+Add labels, notes and step numbers 1, 2, 3 to your markers.
 
 <video class="sm-demo" src="/media/labels-notes-steps.en.mp4" poster="/media/labels-notes-steps-before.en.jpg" width="1280" height="720" aria-label="Labels, Notes and Steps" muted loop playsinline controls preload="none"></video>
 
@@ -183,7 +183,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Marker Color Palette {#marker-palette}
 
-Change the color of your next markers with one key or one click: eight named presets, plus the custom colors you used last.
+Change the marker color, 8 colors are ready.
 
 <video class="sm-demo" src="/media/marker-palette.en.mp4" poster="/media/marker-palette-before.en.jpg" width="1280" height="720" aria-label="Marker Color Palette" muted loop playsinline controls preload="none"></video>
 
@@ -197,7 +197,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Shape and Fit {#shape-and-fit}
 
-Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its target, on the fly with the keyboard. The change applies to the markers you draw next, in any marking mode.
+Change the marker shape and how tightly it fits.
 
 <video class="sm-demo" src="/media/shape-and-fit.en.mp4" poster="/media/shape-and-fit-before.en.jpg" width="1280" height="720" aria-label="Shape and Fit" muted loop playsinline controls preload="none"></video>
 
@@ -214,7 +214,7 @@ Change the marker shape (Rectangle, Oval, Diamond) and how tightly it fits its t
 
 ### Screenshot with Markers {#screenshot-export}
 
-Download a PNG of the page with your markers drawn on it - ready to paste into a bug report, a document, or a chat.
+Capture the page with your markers as a PNG.
 
 <video class="sm-demo" src="/media/screenshot-export.en.mp4" poster="/media/screenshot-export-before.en.jpg" width="1280" height="720" aria-label="Screenshot with Markers" muted loop playsinline controls preload="none"></video>
 
@@ -228,7 +228,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Crop, Clipboard and Capture Delay {#crop-clipboard}
 
-Capture the page with its markers the way you need it: copy the picture to the clipboard, cut out only one region, or wait a few seconds first so you can open a menu.
+Capture one region, copy the picture, or capture with a delay.
 
 <video class="sm-demo" src="/media/crop-clipboard.en.mp4" poster="/media/crop-clipboard-before.en.jpg" width="1280" height="720" aria-label="Crop, Clipboard and Capture Delay" muted loop playsinline controls preload="none"></video>
 
@@ -245,7 +245,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Step-by-step Guide Export {#guide-export}
 
-Turn a marked page into a small how-to: one key downloads a ZIP with a Markdown guide, a picture of the page and a close-up picture of every numbered step.
+Turn a marked page into a step-by-step guide with pictures.
 
 <video class="sm-demo" src="/media/guide-export.en.mp4" poster="/media/guide-export-before.en.jpg" width="1280" height="720" aria-label="Step-by-step Guide Export" muted loop playsinline controls preload="none"></video>
 
@@ -260,7 +260,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Copy Locator {#copy-locator}
 
-Point at a marker or an element and copy one line that a test can use to find it again: a Playwright assertion, a Playwright locator, a CSS selector or an XPath.
+Point at an element, copy its Playwright, CSS or XPath locator.
 
 <video class="sm-demo" src="/media/copy-locator.en.mp4" poster="/media/copy-locator-before.en.jpg" width="1280" height="720" aria-label="Copy Locator" muted loop playsinline controls preload="none"></video>
 
@@ -274,7 +274,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Record Mode and Recordings {#record-mode}
 
-Click through a page and Smart Mark turns what you do into numbered markers and test steps. Export them as files for a test, or import a recording file and see its steps as markers on the page.
+Record what you do as steps, export them as a Playwright test.
 
 <video class="sm-demo" src="/media/record-mode.en.mp4" poster="/media/record-mode-before.en.jpg" width="1280" height="720" aria-label="Record Mode and Recordings" muted loop playsinline controls preload="none"></video>
 
@@ -291,7 +291,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Visual Compare {#visual-compare}
 
-Save a picture of a marked region as a baseline. Later, compare the region with it: Smart Mark says whether it changed and shows where.
+Save a picture of a region, compare later to see what changed.
 
 <video class="sm-demo" src="/media/visual-compare.en.mp4" poster="/media/visual-compare-before.en.jpg" width="1280" height="720" aria-label="Visual Compare" muted loop playsinline controls preload="none"></video>
 
@@ -309,7 +309,7 @@ _Keys off at first: switch them on in Options > `Keyboard Shortcuts`._
 
 ### Undo and Redo {#history}
 
-Step backward and forward through your marking actions, so a mistake is never more than one keypress away.
+Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo.
 
 <video class="sm-demo" src="/media/history.en.mp4" poster="/media/history-before.en.jpg" width="1280" height="720" aria-label="Undo and Redo" muted loop playsinline controls preload="none"></video>
 
@@ -322,7 +322,7 @@ Step backward and forward through your marking actions, so a mistake is never mo
 
 ### Remove Markers {#cleanup}
 
-Remove one marker by clicking it, or clear the whole page at once - works across every marking mode.
+Click a marker to remove it, or remove all at once.
 
 <video class="sm-demo" src="/media/cleanup.en.mp4" poster="/media/cleanup-before.en.jpg" width="1280" height="720" aria-label="Remove Markers" muted loop playsinline controls preload="none"></video>
 
@@ -336,7 +336,7 @@ Remove one marker by clicking it, or clear the whole page at once - works across
 
 ### Save and Load Layouts {#save-and-load}
 
-Save the markers on a page into a numbered slot, then restore them any time - 10 slots in total, shared by every page. Great for reusable review checklists or coming back to a page later.
+Save your markers, load them again later. 10 slots.
 
 <video class="sm-demo" src="/media/save-and-load.en.mp4" poster="/media/save-and-load-before.en.jpg" width="1280" height="720" aria-label="Save and Load Layouts" muted loop playsinline controls preload="none"></video>
 
@@ -349,7 +349,7 @@ Save the markers on a page into a numbered slot, then restore them any time - 10
 
 ### Follow, Keep and Auto-mark {#keep-and-auto-mark}
 
-Make markers outlast the page: let them follow their element when the layout shifts, keep a page's markers for your next visit, or save a rule that marks the same elements every time a page opens.
+Let markers follow their element, keep them for next time, or mark again every time the page opens.
 
 <video class="sm-demo" src="/media/keep-and-auto-mark.en.mp4" poster="/media/keep-and-auto-mark-before.en.jpg" width="1280" height="720" aria-label="Follow, Keep and Auto-mark" muted loop playsinline controls preload="none"></video>
 
@@ -364,7 +364,7 @@ Make markers outlast the page: let them follow their element when the layout shi
 
 ### Command Palette {#command-palette}
 
-Forgot a key? Press one key, type a few letters of the action and press Enter. Every Smart Mark action is in one searchable list, including those that have no shortcut.
+Forgot a key? Press Alt+Y, type the command, press Enter.
 
 <video class="sm-demo" src="/media/command-palette.en.mp4" poster="/media/command-palette-before.en.jpg" width="1280" height="720" aria-label="Command Palette" muted loop playsinline controls preload="none"></video>
 
@@ -378,7 +378,7 @@ Forgot a key? Press one key, type a few letters of the action and press Enter. E
 
 ### Custom Shortcuts {#custom-shortcuts}
 
-Set the key combos that fit your hands from the Options page - no reload needed. Almost every shortcut can be changed, and any one can be switched off.
+Change or switch off any shortcut in Options.
 
 <video class="sm-demo" src="/media/custom-shortcuts.en.mp4" poster="/media/custom-shortcuts-before.en.jpg" width="1280" height="720" aria-label="Custom Shortcuts" muted loop playsinline controls preload="none"></video>
 
@@ -391,7 +391,7 @@ Set the key combos that fit your hands from the Options page - no reload needed.
 
 ### Typing and Site Access {#site-control}
 
-Smart Mark stays out of your way: shortcuts pause while you type, a key is only taken when there is something to do, and you can switch the extension off on the sites you choose.
+Turn Smart Mark off on the sites you choose. Shortcuts pause while you type.
 
 <video class="sm-demo" src="/media/site-control.en.mp4" poster="/media/site-control-before.en.jpg" width="1280" height="720" aria-label="Typing and Site Access" muted loop playsinline controls preload="none"></video>
 

@@ -1,11 +1,11 @@
 ---
 title: "Mark Selected Text"
-description: "Select some text, right-click it, and mark exactly that text: as one box around it, or as a highlight band on each line, like a highlighter pen."
+description: "Select text, right-click, and that text is marked."
 ---
 
 # Mark Selected Text
 
-Select some text, right-click it, and mark exactly that text: as one box around it, or as a highlight band on each line, like a highlighter pen.
+Select text, right-click, and that text is marked.
 
 ::: info
 Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.

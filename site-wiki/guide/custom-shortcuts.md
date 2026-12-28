@@ -1,11 +1,11 @@
 ---
 title: "Custom Shortcuts"
-description: "Set the key combos that fit your hands from the Options page - no reload needed."
+description: "Change or switch off any shortcut in Options."
 ---
 
 # Custom Shortcuts
 
-Set the key combos that fit your hands from the Options page - no reload needed. Almost every shortcut can be changed, and any one can be switched off.
+Change or switch off any shortcut in Options.
 
 <div class="sm-before-after">
   <figure>

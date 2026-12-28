@@ -1,11 +1,11 @@
 ---
 title: "Nhãn, ghi chú và số bước"
-description: "Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đánh số marker 1, 2, 3 để trang đọc như một danh sách các bước."
+description: "Thêm nhãn, ghi chú và số bước 1, 2, 3 vào marker."
 ---
 
 # Nhãn, ghi chú và số bước
 
-Viết một nhãn ngắn lên marker, gắn thêm ghi chú dài hơn, và đánh số marker 1, 2, 3 để trang đọc như một danh sách các bước. Rất tiện cho báo lỗi và bài hướng dẫn.
+Thêm nhãn, ghi chú và số bước 1, 2, 3 vào marker.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

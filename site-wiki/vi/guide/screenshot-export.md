@@ -1,11 +1,11 @@
 ---
 title: "Chụp màn hình kèm marker"
-description: "Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - sẵn sàng để dán vào báo cáo lỗi, tài liệu hay khung chat."
+description: "Chụp trang kèm marker, tải về thành ảnh PNG."
 ---
 
 # Chụp màn hình kèm marker
 
-Tải về một ảnh PNG của trang có vẽ sẵn các marker của bạn - sẵn sàng để dán vào báo cáo lỗi, tài liệu hay khung chat.
+Chụp trang kèm marker, tải về thành ảnh PNG.
 
 ::: warning Phím tắt sẵn
 1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).

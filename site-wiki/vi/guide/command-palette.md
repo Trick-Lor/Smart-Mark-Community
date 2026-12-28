@@ -1,11 +1,11 @@
 ---
 title: "Bảng lệnh"
-description: "Quên phím tắt?"
+description: "Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter."
 ---
 
 # Bảng lệnh
 
-Quên phím tắt? Nhấn một phím, gõ vài chữ của tên lệnh rồi nhấn Enter. Mọi lệnh của Smart Mark nằm trong một danh sách tìm kiếm được, kể cả những lệnh không có phím tắt.
+Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter.
 
 ::: info
 Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.

@@ -1,11 +1,11 @@
 ---
 title: "Phím tắt tùy chỉnh"
-description: "Đặt tổ hợp phím hợp tay bạn ngay trong trang Options - không cần tải lại."
+description: "Đổi hoặc tắt từng phím tắt trong Options."
 ---
 
 # Phím tắt tùy chỉnh
 
-Đặt tổ hợp phím hợp tay bạn ngay trong trang Options - không cần tải lại. Gần như mọi phím tắt đều đổi được, và phím nào cũng tắt riêng được.
+Đổi hoặc tắt từng phím tắt trong Options.
 
 <div class="sm-before-after">
   <figure>

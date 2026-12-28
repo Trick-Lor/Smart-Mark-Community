@@ -1,11 +1,11 @@
 ---
 title: "Xóa marker"
-description: "Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu."
+description: "Bấm vào marker để xóa, hoặc xóa hết một lần."
 ---
 
 # Xóa marker
 
-Xóa một marker bằng cách bấm vào nó, hoặc dọn cả trang một lần - dùng được ở mọi chế độ đánh dấu.
+Bấm vào marker để xóa, hoặc xóa hết một lần.
 
 <div class="sm-before-after">
   <figure>
