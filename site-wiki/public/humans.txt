@@ -1,6 +1,5 @@
 /* SITE */
 Name: Smart Mark
 Site: https://smartmark.hoducanh.com
-Publisher: Trick Lor
 Contact: https://github.com/Trick-Lor/Smart-Mark-Community/issues
 Language: English, Vietnamese

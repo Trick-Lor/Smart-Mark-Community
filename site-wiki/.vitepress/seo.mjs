@@ -15,21 +15,12 @@ const localeOf = (relativePath) => (relativePath.startsWith(VI_PREFIX) ? "vi" : 
 
 const homePath = (locale) => (locale === "vi" ? "/vi/" : "/");
 
-const publisherNode = (meta) => ({
-  "@type": "Organization",
-  "@id": `${meta.url}/#publisher`,
-  name: meta.publisher.name,
-  url: meta.publisher.url,
-  sameAs: [meta.publisher.channelUrl, meta.githubUrl]
-});
-
 const websiteNode = (meta) => ({
   "@type": "WebSite",
   "@id": `${meta.url}/#website`,
   url: `${meta.url}/`,
   name: meta.name,
-  inLanguage: Object.keys(LANGUAGES),
-  publisher: { "@id": `${meta.url}/#publisher` }
+  inLanguage: Object.keys(LANGUAGES)
 });
 
 const appNode = (meta, locale) => ({
@@ -46,7 +37,7 @@ const appNode = (meta, locale) => ({
   image: `${meta.url}/icon-128.png`,
   screenshot: meta.ogImage,
   featureList: meta.pages[locale].flatMap((group) => group.items.map((item) => item.title)),
-  publisher: { "@id": `${meta.url}/#publisher` }
+  sameAs: [meta.storeUrl, meta.githubUrl]
 });
 
 const videoNode = (meta, locale) => ({
@@ -89,7 +80,7 @@ export const structuredData = (meta, { relativePath, pageUrl, title, description
       videoNode(meta, locale)
     ]
     : [page, breadcrumbNode(meta, locale, pageUrl, title)];
-  const graph = { "@context": "https://schema.org", "@graph": [publisherNode(meta), websiteNode(meta), ...nodes] };
+  const graph = { "@context": "https://schema.org", "@graph": [websiteNode(meta), ...nodes] };
   return JSON.stringify(graph).replace(/</g, "\\u003c");
 };
 
