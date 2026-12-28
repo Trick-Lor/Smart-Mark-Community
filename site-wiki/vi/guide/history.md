@@ -1,6 +1,6 @@
 ---
-title: "Hoàn tác và làm lại"
-description: "Lỡ tay? Bấm Ctrl+Z để hoàn tác, Ctrl+Y để làm lại."
+title: "Hoàn tác, làm lại marker"
+description: "Lỡ tay? Bấm Ctrl+Z để hoàn tác, Ctrl+Y để làm lại. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Hoàn tác và làm lại

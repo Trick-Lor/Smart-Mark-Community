@@ -1,6 +1,6 @@
 ---
-title: "Crop, Clipboard and Capture Delay"
-description: "Capture one region, copy the picture, or capture with a delay."
+title: "Capture part of a web page and copy it"
+description: "Capture one region, copy the picture, or capture with a delay. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Crop, Clipboard and Capture Delay

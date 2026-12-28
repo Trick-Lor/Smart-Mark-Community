@@ -1,6 +1,6 @@
 ---
-title: "Labels, Notes and Steps"
-description: "Add labels, notes and step numbers 1, 2, 3 to your markers."
+title: "Add notes and step numbers to a web page"
+description: "Add labels, notes and step numbers 1, 2, 3 to your markers. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Labels, Notes and Steps

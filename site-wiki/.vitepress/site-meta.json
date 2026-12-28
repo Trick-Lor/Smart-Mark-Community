@@ -9,37 +9,346 @@
     "en": {
       "guide": "Guide",
       "about": "About",
-      "themeLabel": "Theme"
+      "themeLabel": "Theme",
+      "demoTitle": "Smart Mark demo"
     },
     "vi": {
       "guide": "Hướng dẫn",
       "about": "Giới thiệu",
-      "themeLabel": "Chủ đề"
+      "themeLabel": "Chủ đề",
+      "demoTitle": "Video giới thiệu Smart Mark"
     }
   },
   "title": {
-    "en": "Smart Mark - Mark and highlight any web page with keyboard shortcuts.",
-    "vi": "Smart Mark - Mark và highlight trang web bằng phím tắt."
+    "en": "Smart Mark - Mark and highlight any web page with keyboard shortcuts",
+    "vi": "Smart Mark - Mark và highlight trang web bằng phím tắt"
   },
   "description": {
-    "en": "Press Alt+Z, point at anything, click. Done.",
-    "vi": "Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
+    "en": "Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts. Press Alt+Z, point at anything, click. Done.",
+    "vi": "Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt. Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
   },
   "ogImage": "https://smartmark.hoducanh.com/og-image.png",
-  "jsonLd": [
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Smart Mark",
-      "description": "Press Alt+Z, point at anything, click. Done.",
-      "applicationCategory": "BrowserApplication",
-      "operatingSystem": "Chrome",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD"
-      },
-      "url": "https://smartmark.hoducanh.com"
+  "publisher": {
+    "name": "Trick Lor",
+    "url": "https://github.com/Trick-Lor",
+    "channelUrl": "https://www.youtube.com/@trick-lo"
+  },
+  "video": {
+    "en": {
+      "id": "GYL93BwKc4g",
+      "date": "2026-12-27T23:57:00+07:00",
+      "length": "PT1M44S"
+    },
+    "vi": {
+      "id": "lzcBs6ZAfHA",
+      "date": "2026-12-27T23:57:00+07:00",
+      "length": "PT1M44S"
     }
-  ]
+  },
+  "pages": {
+    "en": [
+      {
+        "heading": "Mark",
+        "items": [
+          {
+            "path": "/guide/element-marking",
+            "title": "Element Mode",
+            "summary": "Point at anything, click, and it is marked."
+          },
+          {
+            "path": "/guide/free-draw",
+            "title": "Free Draw Mode",
+            "summary": "Drag to draw a marker anywhere."
+          },
+          {
+            "path": "/guide/element-merge",
+            "title": "Merge Mode",
+            "summary": "Click 2 elements, one marker covers both."
+          },
+          {
+            "path": "/guide/image-marking",
+            "title": "Image Mode",
+            "summary": "Smart Mark finds the blocks on the page, you click one."
+          },
+          {
+            "path": "/guide/hide-layer",
+            "title": "Hide Layer Mode",
+            "summary": "A banner in the way? One click hides it."
+          },
+          {
+            "path": "/guide/mark-text",
+            "title": "Mark Selected Text",
+            "summary": "Select text, right-click, and that text is marked."
+          },
+          {
+            "path": "/guide/arrow-mode",
+            "title": "Arrow Mode",
+            "summary": "Drag to draw an arrow."
+          },
+          {
+            "path": "/guide/redact-mode",
+            "title": "Redact Mode",
+            "summary": "Drag to blur or cover private details."
+          },
+          {
+            "path": "/guide/edit-mode",
+            "title": "Edit Mode: Move and Resize",
+            "summary": "Drag a marker to move or resize it."
+          }
+        ]
+      },
+      {
+        "heading": "Explain",
+        "items": [
+          {
+            "path": "/guide/labels-notes-steps",
+            "title": "Labels, Notes and Steps",
+            "summary": "Add labels, notes and step numbers 1, 2, 3 to your markers."
+          },
+          {
+            "path": "/guide/marker-palette",
+            "title": "Marker Color Palette",
+            "summary": "Change the marker color, 8 colors are ready."
+          },
+          {
+            "path": "/guide/shape-and-fit",
+            "title": "Shape and Fit",
+            "summary": "Change the marker shape and how tightly it fits."
+          }
+        ]
+      },
+      {
+        "heading": "Capture",
+        "items": [
+          {
+            "path": "/guide/screenshot-export",
+            "title": "Screenshot with Markers",
+            "summary": "Capture the page with your markers as a PNG."
+          },
+          {
+            "path": "/guide/crop-clipboard",
+            "title": "Crop, Clipboard and Capture Delay",
+            "summary": "Capture one region, copy the picture, or capture with a delay."
+          },
+          {
+            "path": "/guide/guide-export",
+            "title": "Step-by-step Guide Export",
+            "summary": "Turn a marked page into a step-by-step guide with pictures."
+          },
+          {
+            "path": "/guide/copy-locator",
+            "title": "Copy Locator",
+            "summary": "Point at an element, copy its Playwright, CSS or XPath locator."
+          },
+          {
+            "path": "/guide/record-mode",
+            "title": "Record Mode and Recordings",
+            "summary": "Record what you do as steps, export them as a Playwright test."
+          },
+          {
+            "path": "/guide/visual-compare",
+            "title": "Visual Compare",
+            "summary": "Save a picture of a region, compare later to see what changed."
+          }
+        ]
+      },
+      {
+        "heading": "Manage markers",
+        "items": [
+          {
+            "path": "/guide/history",
+            "title": "Undo and Redo",
+            "summary": "Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo."
+          },
+          {
+            "path": "/guide/cleanup",
+            "title": "Remove Markers",
+            "summary": "Click a marker to remove it, or remove all at once."
+          },
+          {
+            "path": "/guide/save-and-load",
+            "title": "Save and Load Layouts",
+            "summary": "Save your markers, load them again later. 10 slots."
+          },
+          {
+            "path": "/guide/keep-and-auto-mark",
+            "title": "Follow, Keep and Auto-mark",
+            "summary": "Let markers follow their element, keep them for next time, or mark again every time the page opens."
+          }
+        ]
+      },
+      {
+        "heading": "Customize",
+        "items": [
+          {
+            "path": "/guide/command-palette",
+            "title": "Command Palette",
+            "summary": "Forgot a key? Press Alt+Y, type the command, press Enter."
+          },
+          {
+            "path": "/guide/custom-shortcuts",
+            "title": "Custom Shortcuts",
+            "summary": "Change or switch off any shortcut in Options."
+          },
+          {
+            "path": "/guide/site-control",
+            "title": "Typing and Site Access",
+            "summary": "Turn Smart Mark off on the sites you choose. Shortcuts pause while you type."
+          }
+        ]
+      }
+    ],
+    "vi": [
+      {
+        "heading": "Đánh dấu",
+        "items": [
+          {
+            "path": "/vi/guide/element-marking",
+            "title": "Chế độ Element",
+            "summary": "Trỏ vào thứ bạn muốn, bấm chuột là có marker."
+          },
+          {
+            "path": "/vi/guide/free-draw",
+            "title": "Chế độ Free Draw",
+            "summary": "Kéo chuột để vẽ marker ở bất kỳ đâu."
+          },
+          {
+            "path": "/vi/guide/element-merge",
+            "title": "Chế độ Merge",
+            "summary": "Bấm 2 phần tử, marker bao trọn cả 2."
+          },
+          {
+            "path": "/vi/guide/image-marking",
+            "title": "Chế độ Image",
+            "summary": "Smart Mark tự tìm các khối trên trang, bạn bấm để chọn."
+          },
+          {
+            "path": "/vi/guide/hide-layer",
+            "title": "Chế độ Hide Layer",
+            "summary": "Banner che mất trang? Bấm 1 cái là ẩn."
+          },
+          {
+            "path": "/vi/guide/mark-text",
+            "title": "Đánh dấu chữ đã bôi đen",
+            "summary": "Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó."
+          },
+          {
+            "path": "/vi/guide/arrow-mode",
+            "title": "Chế độ Arrow",
+            "summary": "Kéo chuột để vẽ mũi tên."
+          },
+          {
+            "path": "/vi/guide/redact-mode",
+            "title": "Chế độ Redact",
+            "summary": "Kéo chuột để làm mờ hoặc che thông tin riêng tư."
+          },
+          {
+            "path": "/vi/guide/edit-mode",
+            "title": "Chế độ Edit: di chuyển và đổi cỡ",
+            "summary": "Kéo marker để di chuyển hoặc đổi cỡ."
+          }
+        ]
+      },
+      {
+        "heading": "Giải thích",
+        "items": [
+          {
+            "path": "/vi/guide/labels-notes-steps",
+            "title": "Nhãn, ghi chú và số bước",
+            "summary": "Thêm nhãn, ghi chú và số bước 1, 2, 3 vào marker."
+          },
+          {
+            "path": "/vi/guide/marker-palette",
+            "title": "Bảng màu marker",
+            "summary": "Đổi màu marker, có sẵn 8 màu."
+          },
+          {
+            "path": "/vi/guide/shape-and-fit",
+            "title": "Hình dạng và cách ôm",
+            "summary": "Đổi hình dạng marker, chỉnh marker ôm sát hay rộng hơn."
+          }
+        ]
+      },
+      {
+        "heading": "Chụp và xuất",
+        "items": [
+          {
+            "path": "/vi/guide/screenshot-export",
+            "title": "Chụp màn hình kèm marker",
+            "summary": "Chụp trang kèm marker, tải về thành ảnh PNG."
+          },
+          {
+            "path": "/vi/guide/crop-clipboard",
+            "title": "Crop, clipboard và độ trễ khi chụp",
+            "summary": "Chụp một vùng, copy ảnh, hoặc hẹn giờ chụp."
+          },
+          {
+            "path": "/vi/guide/guide-export",
+            "title": "Xuất hướng dẫn từng bước",
+            "summary": "Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh."
+          },
+          {
+            "path": "/vi/guide/copy-locator",
+            "title": "Chép locator",
+            "summary": "Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath."
+          },
+          {
+            "path": "/vi/guide/record-mode",
+            "title": "Chế độ Record và file ghi lại",
+            "summary": "Ghi thao tác của bạn thành từng bước, xuất ra test Playwright."
+          },
+          {
+            "path": "/vi/guide/visual-compare",
+            "title": "So sánh trực quan",
+            "summary": "Save ảnh của một vùng, lần sau so lại xem có gì đổi."
+          }
+        ]
+      },
+      {
+        "heading": "Quản lý marker",
+        "items": [
+          {
+            "path": "/vi/guide/history",
+            "title": "Hoàn tác và làm lại",
+            "summary": "Lỡ tay? Bấm Ctrl+Z để hoàn tác, Ctrl+Y để làm lại."
+          },
+          {
+            "path": "/vi/guide/cleanup",
+            "title": "Xóa marker",
+            "summary": "Bấm vào marker để xóa, hoặc xóa hết một lần."
+          },
+          {
+            "path": "/vi/guide/save-and-load",
+            "title": "Lưu và nạp bố cục",
+            "summary": "Save marker lại, lần sau load ra dùng tiếp. Có 10 ô."
+          },
+          {
+            "path": "/vi/guide/keep-and-auto-mark",
+            "title": "Bám theo, giữ lại và tự đánh dấu",
+            "summary": "Cho marker bám theo phần tử, giữ lại cho lần sau, hoặc tự đánh dấu lại khi mở trang."
+          }
+        ]
+      },
+      {
+        "heading": "Tùy biến",
+        "items": [
+          {
+            "path": "/vi/guide/command-palette",
+            "title": "Bảng lệnh",
+            "summary": "Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter."
+          },
+          {
+            "path": "/vi/guide/custom-shortcuts",
+            "title": "Phím tắt tùy chỉnh",
+            "summary": "Đổi hoặc tắt từng phím tắt trong Options."
+          },
+          {
+            "path": "/vi/guide/site-control",
+            "title": "Khi gõ chữ và tắt theo site",
+            "summary": "Tắt Smart Mark trên trang web bạn chọn. Đang gõ chữ thì phím tắt tự nghỉ."
+          }
+        ]
+      }
+    ]
+  }
 }

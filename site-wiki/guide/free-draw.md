@@ -1,6 +1,6 @@
 ---
-title: "Free Draw Mode"
-description: "Drag to draw a marker anywhere."
+title: "Draw a box on any web page"
+description: "Drag to draw a marker anywhere. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Free Draw Mode

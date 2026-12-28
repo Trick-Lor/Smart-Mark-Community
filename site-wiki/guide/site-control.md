@@ -1,6 +1,6 @@
 ---
-title: "Typing and Site Access"
-description: "Turn Smart Mark off on the sites you choose. Shortcuts pause while you type."
+title: "Turn it off on the sites you choose"
+description: "Turn Smart Mark off on the sites you choose. Shortcuts pause while you type. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Typing and Site Access

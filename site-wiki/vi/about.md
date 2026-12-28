@@ -1,10 +1,10 @@
 ---
 title: "Giới thiệu Smart Mark"
-description: "Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
+description: "Giới thiệu Smart Mark: Quyền riêng tư, Liên kết, Câu hỏi thường gặp. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 head:
   - - script
     - type: application/ld+json
-    - "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Smart Mark có miễn phí không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Có. Smart Mark hoàn toàn miễn phí, không quảng cáo, không cần tài khoản.\"}},{\"@type\":\"Question\",\"name\":\"Nó có thu thập dữ liệu của tôi không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Không. Thiết lập và bố cục marker được lưu trong bộ nhớ riêng của Chrome. Nếu bạn bật đồng bộ Chrome, chính Google Chrome sao chép chúng giữa các trình duyệt bạn đã đăng nhập; Smart Mark không có server, không gửi gì cho nhà phát triển hay bên thứ ba, và extension không chứa analytics hay theo dõi nào.\"}},{\"@type\":\"Question\",\"name\":\"Nó chạy trên trình duyệt nào?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Google Chrome (Manifest V3). Chạy trên mọi trang web bình thường, nhưng không chạy trên các trang nội bộ chrome:// hay Web Store.\"}},{\"@type\":\"Question\",\"name\":\"Tôi có phải nhớ hết phím tắt không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Không. Popup hiện phím của các chế độ chính và ô tìm kiếm của nó tìm được mọi phím tắt còn lại, bảng lệnh (`Alt + Y`) tìm lệnh theo tên, một toast hiện chế độ đang bật trong lúc bạn làm việc, và bạn đổi được gần như mọi tổ hợp trong trang Options (phím mở popup đổi ở chrome://extensions/shortcuts, còn Esc thì giữ nguyên).\"}}]}"
+    - "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Smart Mark có miễn phí không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Có. Smart Mark hoàn toàn miễn phí, không quảng cáo, không cần tài khoản.\"}},{\"@type\":\"Question\",\"name\":\"Nó có thu thập dữ liệu của tôi không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Không. Thiết lập và bố cục marker được lưu trong bộ nhớ riêng của Chrome. Nếu bạn bật đồng bộ Chrome, chính Google Chrome sao chép chúng giữa các trình duyệt bạn đã đăng nhập; Smart Mark không có server, không gửi gì cho nhà phát triển hay bên thứ ba, và extension không chứa analytics hay theo dõi nào.\"}},{\"@type\":\"Question\",\"name\":\"Nó chạy trên trình duyệt nào?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Google Chrome (Manifest V3). Chạy trên mọi trang web bình thường, nhưng không chạy trên các trang nội bộ chrome:// hay Web Store.\"}},{\"@type\":\"Question\",\"name\":\"Tôi có phải nhớ hết phím tắt không?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Không. Popup hiện phím của các chế độ chính và ô tìm kiếm của nó tìm được mọi phím tắt còn lại, bảng lệnh (Alt + Y) tìm lệnh theo tên, một toast hiện chế độ đang bật trong lúc bạn làm việc, và bạn đổi được gần như mọi tổ hợp trong trang Options (phím mở popup đổi ở chrome://extensions/shortcuts, còn Esc thì giữ nguyên).\"}}]}"
 ---
 
 # Giới thiệu Smart Mark
@@ -21,6 +21,7 @@ Smart Mark không có máy chủ, không analytics và không theo dõi. Thiết
 - [Báo lỗi hoặc góp ý](https://github.com/Trick-Lor/smart-mark-community/issues)
 - [Chính sách quyền riêng tư (tiếng Anh)](https://github.com/Trick-Lor/smart-mark-community/blob/main/privacy.md)
 - [Video giới thiệu trên YouTube](https://www.youtube.com/watch?v=lzcBs6ZAfHA)
+- [Sơ đồ trang](/vi/site-map)
 
 ## Câu hỏi thường gặp {#faq}
 

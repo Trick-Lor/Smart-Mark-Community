@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Image"
-description: "Smart Mark tự tìm các khối trên trang, bạn bấm để chọn."
+title: "Tự tìm và đánh dấu các khối trên trang web"
+description: "Smart Mark tự tìm các khối trên trang, bạn bấm để chọn. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Image

@@ -1,6 +1,6 @@
 ---
-title: "Undo and Redo"
-description: "Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo."
+title: "Undo and redo markers"
+description: "Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Undo and Redo

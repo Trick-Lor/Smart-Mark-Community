@@ -1,6 +1,6 @@
 ---
-title: "Crop, clipboard và độ trễ khi chụp"
-description: "Chụp một vùng, copy ảnh, hoặc hẹn giờ chụp."
+title: "Chụp một vùng trang web rồi copy"
+description: "Chụp một vùng, copy ảnh, hoặc hẹn giờ chụp. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Crop, clipboard và độ trễ khi chụp

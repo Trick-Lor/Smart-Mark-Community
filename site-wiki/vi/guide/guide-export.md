@@ -1,6 +1,6 @@
 ---
-title: "Xuất hướng dẫn từng bước"
-description: "Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh."
+title: "Tạo hướng dẫn từng bước từ trang web"
+description: "Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Xuất hướng dẫn từng bước

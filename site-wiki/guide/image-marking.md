@@ -1,6 +1,6 @@
 ---
-title: "Image Mode"
-description: "Smart Mark finds the blocks on the page, you click one."
+title: "Find and mark the blocks on a web page"
+description: "Smart Mark finds the blocks on the page, you click one. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Image Mode

@@ -1,6 +1,6 @@
 ---
-title: "Lưu và nạp bố cục"
-description: "Save marker lại, lần sau load ra dùng tiếp. Có 10 ô."
+title: "Save marker, lần sau load ra dùng tiếp"
+description: "Save marker lại, lần sau load ra dùng tiếp. Có 10 ô. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Lưu và nạp bố cục

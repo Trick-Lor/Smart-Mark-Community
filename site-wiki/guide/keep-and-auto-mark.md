@@ -1,6 +1,6 @@
 ---
-title: "Follow, Keep and Auto-mark"
-description: "Let markers follow their element, keep them for next time, or mark again every time the page opens."
+title: "Mark a web page again every time it opens"
+description: "Let markers follow their element, keep them for next time, or mark again every time the page opens. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Follow, Keep and Auto-mark

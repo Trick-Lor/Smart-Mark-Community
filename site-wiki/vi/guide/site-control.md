@@ -1,6 +1,6 @@
 ---
-title: "Khi gõ chữ và tắt theo site"
-description: "Tắt Smart Mark trên trang web bạn chọn. Đang gõ chữ thì phím tắt tự nghỉ."
+title: "Tắt trên trang web bạn chọn"
+description: "Tắt Smart Mark trên trang web bạn chọn. Đang gõ chữ thì phím tắt tự nghỉ. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Khi gõ chữ và tắt theo site

@@ -1,7 +1,7 @@
 ---
-title: "Smart Mark - Mark và highlight trang web bằng phím tắt."
+title: "Smart Mark - Mark và highlight trang web bằng phím tắt"
 titleTemplate: false
-description: "Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
+description: "Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt. Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
 outline: [2, 3]
 pageClass: sm-home
 ---

@@ -1,6 +1,6 @@
 ---
-title: "Element Mode"
-description: "Point at anything, click, and it is marked."
+title: "Mark any element on a web page"
+description: "Point at anything, click, and it is marked. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Element Mode

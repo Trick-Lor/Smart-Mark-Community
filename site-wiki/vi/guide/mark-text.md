@@ -1,6 +1,6 @@
 ---
-title: "Đánh dấu chữ đã bôi đen"
-description: "Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó."
+title: "Highlight chữ trên trang web"
+description: "Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Đánh dấu chữ đã bôi đen

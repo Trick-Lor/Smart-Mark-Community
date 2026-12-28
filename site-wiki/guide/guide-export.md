@@ -1,6 +1,6 @@
 ---
-title: "Step-by-step Guide Export"
-description: "Turn a marked page into a step-by-step guide with pictures."
+title: "Make a step-by-step guide from a web page"
+description: "Turn a marked page into a step-by-step guide with pictures. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Step-by-step Guide Export

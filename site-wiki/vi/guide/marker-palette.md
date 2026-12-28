@@ -1,6 +1,6 @@
 ---
-title: "Bảng màu marker"
-description: "Đổi màu marker, có sẵn 8 màu."
+title: "Đổi màu marker trên trang web"
+description: "Đổi màu marker, có sẵn 8 màu. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Bảng màu marker

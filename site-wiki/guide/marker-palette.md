@@ -1,6 +1,6 @@
 ---
-title: "Marker Color Palette"
-description: "Change the marker color, 8 colors are ready."
+title: "Change the marker color on a web page"
+description: "Change the marker color, 8 colors are ready. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Marker Color Palette

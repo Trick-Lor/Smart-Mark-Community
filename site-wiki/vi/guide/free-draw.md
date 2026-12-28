@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Free Draw"
-description: "Kéo chuột để vẽ marker ở bất kỳ đâu."
+title: "Vẽ khung lên trang web"
+description: "Kéo chuột để vẽ marker ở bất kỳ đâu. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Free Draw

@@ -1,6 +1,6 @@
 ---
-title: "Nhãn, ghi chú và số bước"
-description: "Thêm nhãn, ghi chú và số bước 1, 2, 3 vào marker."
+title: "Thêm ghi chú, số bước lên trang web"
+description: "Thêm nhãn, ghi chú và số bước 1, 2, 3 vào marker. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Nhãn, ghi chú và số bước

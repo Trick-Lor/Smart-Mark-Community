@@ -1,6 +1,6 @@
 ---
-title: "Merge Mode"
-description: "Click 2 elements, one marker covers both."
+title: "Mark an area of a web page"
+description: "Click 2 elements, one marker covers both. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Merge Mode

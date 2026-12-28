@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Redact"
-description: "Kéo chuột để làm mờ hoặc che thông tin riêng tư."
+title: "Làm mờ thông tin trên trang web"
+description: "Kéo chuột để làm mờ hoặc che thông tin riêng tư. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Redact

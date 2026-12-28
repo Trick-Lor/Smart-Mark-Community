@@ -1,6 +1,6 @@
 ---
-title: "Bám theo, giữ lại và tự đánh dấu"
-description: "Cho marker bám theo phần tử, giữ lại cho lần sau, hoặc tự đánh dấu lại khi mở trang."
+title: "Tự đánh dấu lại mỗi khi mở trang web"
+description: "Cho marker bám theo phần tử, giữ lại cho lần sau, hoặc tự đánh dấu lại khi mở trang. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Bám theo, giữ lại và tự đánh dấu

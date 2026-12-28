@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Hide Layer"
-description: "Banner che mất trang? Bấm 1 cái là ẩn."
+title: "Ẩn banner, popup che trang web"
+description: "Banner che mất trang? Bấm 1 cái là ẩn. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Hide Layer

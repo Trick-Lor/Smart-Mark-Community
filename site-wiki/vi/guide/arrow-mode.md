@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Arrow"
-description: "Kéo chuột để vẽ mũi tên."
+title: "Vẽ mũi tên lên trang web"
+description: "Kéo chuột để vẽ mũi tên. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Arrow

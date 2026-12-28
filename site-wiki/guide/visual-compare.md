@@ -1,6 +1,6 @@
 ---
-title: "Visual Compare"
-description: "Save a picture of a region, compare later to see what changed."
+title: "See what changed on a web page"
+description: "Save a picture of a region, compare later to see what changed. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Visual Compare

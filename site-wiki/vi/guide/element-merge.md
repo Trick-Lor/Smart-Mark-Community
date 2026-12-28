@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Merge"
-description: "Bấm 2 phần tử, marker bao trọn cả 2."
+title: "Đánh dấu một vùng trên trang web"
+description: "Bấm 2 phần tử, marker bao trọn cả 2. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Merge

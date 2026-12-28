@@ -1,6 +1,6 @@
 ---
-title: "So sánh trực quan"
-description: "Save ảnh của một vùng, lần sau so lại xem có gì đổi."
+title: "Xem trang web có gì đổi"
+description: "Save ảnh của một vùng, lần sau so lại xem có gì đổi. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # So sánh trực quan

@@ -1,6 +1,6 @@
 ---
-title: "Phím tắt tùy chỉnh"
-description: "Đổi hoặc tắt từng phím tắt trong Options."
+title: "Đổi phím tắt"
+description: "Đổi hoặc tắt từng phím tắt trong Options. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Phím tắt tùy chỉnh

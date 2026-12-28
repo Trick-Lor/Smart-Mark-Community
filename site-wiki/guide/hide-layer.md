@@ -1,6 +1,6 @@
 ---
-title: "Hide Layer Mode"
-description: "A banner in the way? One click hides it."
+title: "Hide banners and popups on a web page"
+description: "A banner in the way? One click hides it. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Hide Layer Mode

@@ -1,6 +1,6 @@
 ---
-title: "Screenshot with Markers"
-description: "Capture the page with your markers as a PNG."
+title: "Screenshot a web page with your markers"
+description: "Capture the page with your markers as a PNG. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Screenshot with Markers

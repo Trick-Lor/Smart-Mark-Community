@@ -1,6 +1,6 @@
 ---
-title: "Arrow Mode"
-description: "Drag to draw an arrow."
+title: "Draw arrows on a web page"
+description: "Drag to draw an arrow. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Arrow Mode

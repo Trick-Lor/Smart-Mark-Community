@@ -1,0 +1,6 @@
+# ai.txt for smartmark.hoducanh.com
+# These pages may be read by AI assistants and search engines to answer questions about Smart Mark.
+# Summary for language models: /llms.txt and /llms-full.txt
+
+User-Agent: *
+Allow: /

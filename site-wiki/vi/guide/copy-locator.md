@@ -1,6 +1,6 @@
 ---
-title: "Chép locator"
-description: "Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath."
+title: "Copy locator Playwright, CSS, XPath"
+description: "Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chép locator

@@ -1,6 +1,6 @@
 ---
-title: "Command Palette"
-description: "Forgot a key? Press Alt+Y, type the command, press Enter."
+title: "Find any command with Alt+Y"
+description: "Forgot a key? Press Alt+Y, type the command, press Enter. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Command Palette

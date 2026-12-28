@@ -1,6 +1,6 @@
 ---
-title: "Shape and Fit"
-description: "Change the marker shape and how tightly it fits."
+title: "Change the shape of a marker"
+description: "Change the marker shape and how tightly it fits. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Shape and Fit

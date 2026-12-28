@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Record và file ghi lại"
-description: "Ghi thao tác của bạn thành từng bước, xuất ra test Playwright."
+title: "Ghi thao tác thành test Playwright"
+description: "Ghi thao tác của bạn thành từng bước, xuất ra test Playwright. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Record và file ghi lại

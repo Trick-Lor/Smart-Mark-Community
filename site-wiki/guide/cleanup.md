@@ -1,6 +1,6 @@
 ---
-title: "Remove Markers"
-description: "Click a marker to remove it, or remove all at once."
+title: "Remove markers from a web page"
+description: "Click a marker to remove it, or remove all at once. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Remove Markers

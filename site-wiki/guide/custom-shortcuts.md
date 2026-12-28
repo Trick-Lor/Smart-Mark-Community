@@ -1,6 +1,6 @@
 ---
-title: "Custom Shortcuts"
-description: "Change or switch off any shortcut in Options."
+title: "Change the keyboard shortcuts"
+description: "Change or switch off any shortcut in Options. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Custom Shortcuts

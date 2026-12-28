@@ -1,7 +1,7 @@
 ---
-title: "Smart Mark - Mark and highlight any web page with keyboard shortcuts."
+title: "Smart Mark - Mark and highlight any web page with keyboard shortcuts"
 titleTemplate: false
-description: "Press Alt+Z, point at anything, click. Done."
+description: "Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts. Press Alt+Z, point at anything, click. Done."
 outline: [2, 3]
 pageClass: sm-home
 ---

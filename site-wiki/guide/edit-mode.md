@@ -1,6 +1,6 @@
 ---
-title: "Edit Mode: Move and Resize"
-description: "Drag a marker to move or resize it."
+title: "Move and resize markers on a web page"
+description: "Drag a marker to move or resize it. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Edit Mode: Move and Resize

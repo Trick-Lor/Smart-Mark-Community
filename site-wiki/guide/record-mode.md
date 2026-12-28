@@ -1,6 +1,6 @@
 ---
-title: "Record Mode and Recordings"
-description: "Record what you do as steps, export them as a Playwright test."
+title: "Record what you do as a Playwright test"
+description: "Record what you do as steps, export them as a Playwright test. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Record Mode and Recordings

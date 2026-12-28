@@ -10,7 +10,37 @@
 /** Site-level strings (hero text = tagline, hero tagline = description). */
 export const SITE_VI = {
     tagline: "Mark và highlight trang web bằng phím tắt.",
-    description: "Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong."
+    description: "Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong.",
+    searchIntro: "Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+};
+
+/** Page titles for search engines and the browser tab, by feature id. */
+export const SEARCH_TITLES_VI = {
+    "element-marking": "Đánh dấu phần tử trên trang web"
+    , "free-draw": "Vẽ khung lên trang web"
+    , "element-merge": "Đánh dấu một vùng trên trang web"
+    , "image-marking": "Tự tìm và đánh dấu các khối trên trang web"
+    , "hide-layer": "Ẩn banner, popup che trang web"
+    , "mark-text": "Highlight chữ trên trang web"
+    , "arrow-mode": "Vẽ mũi tên lên trang web"
+    , "redact-mode": "Làm mờ thông tin trên trang web"
+    , "edit-mode": "Di chuyển, đổi cỡ marker trên trang web"
+    , "labels-notes-steps": "Thêm ghi chú, số bước lên trang web"
+    , "marker-palette": "Đổi màu marker trên trang web"
+    , "shape-and-fit": "Đổi hình dạng marker"
+    , "screenshot-export": "Chụp màn hình trang web kèm marker"
+    , "crop-clipboard": "Chụp một vùng trang web rồi copy"
+    , "guide-export": "Tạo hướng dẫn từng bước từ trang web"
+    , "copy-locator": "Copy locator Playwright, CSS, XPath"
+    , "record-mode": "Ghi thao tác thành test Playwright"
+    , "visual-compare": "Xem trang web có gì đổi"
+    , "history": "Hoàn tác, làm lại marker"
+    , "cleanup": "Xóa marker trên trang web"
+    , "save-and-load": "Save marker, lần sau load ra dùng tiếp"
+    , "keep-and-auto-mark": "Tự đánh dấu lại mỗi khi mở trang web"
+    , "command-palette": "Tìm mọi lệnh bằng Alt+Y"
+    , "custom-shortcuts": "Đổi phím tắt"
+    , "site-control": "Tắt trên trang web bạn chọn"
 };
 
 /** Fixed page labels used by the generators. */
@@ -81,7 +111,8 @@ export const LABELS_VI = {
     linkIssues     : "Báo lỗi hoặc góp ý",
     linkPrivacy    : "Chính sách quyền riêng tư (tiếng Anh)",
     linkVideo      : "Video giới thiệu trên YouTube",
-    themeLabel     : "Chủ đề"
+    themeLabel     : "Chủ đề",
+    siteMap        : "Sơ đồ trang"
 };
 
 /** One { q, a } per FAQ entry, same order as FAQ in feature-demos.config.mjs. */

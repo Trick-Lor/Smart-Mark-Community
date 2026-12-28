@@ -1,6 +1,6 @@
 ---
-title: "Hình dạng và cách ôm"
-description: "Đổi hình dạng marker, chỉnh marker ôm sát hay rộng hơn."
+title: "Đổi hình dạng marker"
+description: "Đổi hình dạng marker, chỉnh marker ôm sát hay rộng hơn. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Hình dạng và cách ôm

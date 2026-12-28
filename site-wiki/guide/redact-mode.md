@@ -1,6 +1,6 @@
 ---
-title: "Redact Mode"
-description: "Drag to blur or cover private details."
+title: "Blur private details on a web page"
+description: "Drag to blur or cover private details. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Redact Mode

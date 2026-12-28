@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Edit: di chuyển và đổi cỡ"
-description: "Kéo marker để di chuyển hoặc đổi cỡ."
+title: "Di chuyển, đổi cỡ marker trên trang web"
+description: "Kéo marker để di chuyển hoặc đổi cỡ. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Edit: di chuyển và đổi cỡ

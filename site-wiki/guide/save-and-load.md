@@ -1,6 +1,6 @@
 ---
-title: "Save and Load Layouts"
-description: "Save your markers, load them again later. 10 slots."
+title: "Save markers and load them later"
+description: "Save your markers, load them again later. 10 slots. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Save and Load Layouts

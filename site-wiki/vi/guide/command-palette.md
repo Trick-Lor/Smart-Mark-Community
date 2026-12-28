@@ -1,6 +1,6 @@
 ---
-title: "Bảng lệnh"
-description: "Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter."
+title: "Tìm mọi lệnh bằng Alt+Y"
+description: "Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Bảng lệnh

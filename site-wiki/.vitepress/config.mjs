@@ -5,10 +5,15 @@
 import { readFileSync } from "node:fs";
 import { defineConfig } from "vitepress";
 import { THEME_BOOT } from "./theme/themes.mjs";
+import { isForwardPage, structuredData, writeSeoFiles } from "./seo.mjs";
 
 const readJson = (name) => JSON.parse(readFileSync(new URL(`./${name}`, import.meta.url), "utf8"));
 const sidebar  = readJson("sidebar.json");
 const meta     = readJson("site-meta.json");
+const OG_IMAGE_SIZE = { width: "1280", height: "720" };
+
+// Last change of each page from git, kept for the feed.
+const updated = new Map();
 
 // Home is the long guide page; About holds privacy, links and the FAQ.
 // Guide stays active on the home page and on every per-feature guide page.
@@ -35,8 +40,11 @@ const pageHead = ({ pageData, title, description }) => {
   const enUrl = `${meta.url}${urlPathOf(enRelative)}`;
   const viUrl = `${meta.url}${urlPathOf(`${VI_PREFIX}${enRelative}`)}`;
   const pageUrl = isVi ? viUrl : enUrl;
+  if (isForwardPage(pageData.relativePath)) return [["link", { rel: "canonical", href: `${meta.url}${isVi ? "/vi/" : "/"}` }]];
   return [
     ["link", { rel: "canonical", href: pageUrl }],
+    ["link", { rel: "alternate", type: "text/markdown", href: `${meta.url}/${pageData.relativePath}` }],
+    ["script", { type: "application/ld+json" }, structuredData(meta, { relativePath: pageData.relativePath, pageUrl, title: pageData.title, description })],
     ["link", { rel: "alternate", hreflang: "en", href: enUrl }],
     ["link", { rel: "alternate", hreflang: "vi", href: viUrl }],
     ["link", { rel: "alternate", hreflang: DEFAULT_LOCALE, href: enUrl }],
@@ -58,16 +66,23 @@ export default defineConfig({
   // Agent-facing folder doc and the owner's local notes; never pages. community.mjs also drops
   // CLAUDE.md on copy.
   srcExclude: ["CLAUDE.md", "README.md"],
-  sitemap: { hostname: meta.url },
+  sitemap: {
+    hostname: meta.url,
+    transformItems: (items) => items.filter((item) => !/(^|\/)guide\/$/.test(item.url))
+  },
+  transformPageData: (pageData) => { if (pageData.lastUpdated) updated.set(pageData.relativePath, pageData.lastUpdated); },
   transformHead: pageHead,
+  buildEnd: (siteConfig) => writeSeoFiles(meta, updated, siteConfig),
   head: [
     ["script", {}, THEME_BOOT],
     ["link", { rel: "icon", type: "image/png", href: "/icon-128.png" }],
     ["meta", { property: "og:type", content: "website" }],
     ["meta", { property: "og:site_name", content: meta.name }],
     ["meta", { property: "og:image", content: meta.ogImage }],
-    ["meta", { name: "twitter:card", content: "summary_large_image" }],
-    ["script", { type: "application/ld+json" }, JSON.stringify(meta.jsonLd)]
+    ["meta", { property: "og:image:width", content: OG_IMAGE_SIZE.width }],
+    ["meta", { property: "og:image:height", content: OG_IMAGE_SIZE.height }],
+    ["link", { rel: "alternate", type: "application/rss+xml", title: meta.name, href: `${meta.url}/feed.xml` }],
+    ["meta", { name: "twitter:card", content: "summary_large_image" }]
   ],
   locales: {
     root: {

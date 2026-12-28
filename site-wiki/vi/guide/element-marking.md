@@ -1,6 +1,6 @@
 ---
-title: "Chế độ Element"
-description: "Trỏ vào thứ bạn muốn, bấm chuột là có marker."
+title: "Đánh dấu phần tử trên trang web"
+description: "Trỏ vào thứ bạn muốn, bấm chuột là có marker. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Element

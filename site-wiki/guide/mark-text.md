@@ -1,6 +1,6 @@
 ---
-title: "Mark Selected Text"
-description: "Select text, right-click, and that text is marked."
+title: "Highlight text on a web page"
+description: "Select text, right-click, and that text is marked. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Mark Selected Text

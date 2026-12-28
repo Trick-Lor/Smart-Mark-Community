@@ -1,6 +1,6 @@
 ---
-title: "Chụp màn hình kèm marker"
-description: "Chụp trang kèm marker, tải về thành ảnh PNG."
+title: "Chụp màn hình trang web kèm marker"
+description: "Chụp trang kèm marker, tải về thành ảnh PNG. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chụp màn hình kèm marker

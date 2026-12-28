@@ -1,6 +1,6 @@
 ---
-title: "Xóa marker"
-description: "Bấm vào marker để xóa, hoặc xóa hết một lần."
+title: "Xóa marker trên trang web"
+description: "Bấm vào marker để xóa, hoặc xóa hết một lần. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Xóa marker

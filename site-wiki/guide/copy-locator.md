@@ -1,6 +1,6 @@
 ---
-title: "Copy Locator"
-description: "Point at an element, copy its Playwright, CSS or XPath locator."
+title: "Copy Playwright, CSS and XPath locators"
+description: "Point at an element, copy its Playwright, CSS or XPath locator. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Copy Locator
