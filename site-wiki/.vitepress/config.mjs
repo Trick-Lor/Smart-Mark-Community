@@ -12,6 +12,15 @@ const sidebar  = readJson("sidebar.json");
 const meta     = readJson("site-meta.json");
 const OG_IMAGE_SIZE = { width: "1280", height: "720" };
 
+// Cloudflare Web Analytics counts visits without cookies. The token is public by design. Only the
+// build on GitHub carries it, so a local preview is never counted.
+const VISIT_COUNTER = {
+  type: "module",
+  src: "https://static.cloudflareinsights.com/beacon.min.js",
+  "data-cf-beacon": JSON.stringify({ token: "7f74ff5f51314761bfb0045c9204127b" })
+};
+const visitCounter = process.env.GITHUB_ACTIONS ? [["script", VISIT_COUNTER]] : [];
+
 // Last change of each page from git, kept for the feed.
 const updated = new Map();
 
@@ -82,7 +91,8 @@ export default defineConfig({
     ["meta", { property: "og:image:width", content: OG_IMAGE_SIZE.width }],
     ["meta", { property: "og:image:height", content: OG_IMAGE_SIZE.height }],
     ["link", { rel: "alternate", type: "application/rss+xml", title: meta.name, href: `${meta.url}/feed.xml` }],
-    ["meta", { name: "twitter:card", content: "summary_large_image" }]
+    ["meta", { name: "twitter:card", content: "summary_large_image" }],
+    ...visitCounter
   ],
   locales: {
     root: {
