@@ -1,5 +1,5 @@
 ---
-title: "Smart Mark - Đánh dấu và làm nổi bật mọi trang web bằng phím tắt."
+title: "Smart Mark - Mark và highlight trang web bằng phím tắt."
 titleTemplate: false
 description: "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
 outline: [2, 3]
@@ -8,7 +8,7 @@ pageClass: sm-home
 
 # Smart Mark
 
-<p class="sm-lead">Đánh dấu và làm nổi bật mọi trang web bằng phím tắt.</p>
+<p class="sm-lead">Mark và highlight trang web bằng phím tắt.</p>
 
 Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi.
 

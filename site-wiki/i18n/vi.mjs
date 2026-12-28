@@ -9,7 +9,7 @@
 
 /** Site-level strings (hero text = tagline, hero tagline = description). */
 export const SITE_VI = {
-    tagline: "Đánh dấu và làm nổi bật mọi trang web bằng phím tắt.",
+    tagline: "Mark và highlight trang web bằng phím tắt.",
     description: "Khoanh phần tử, vẽ khung, chọn khối trên những trang chỉ toàn hình, thêm nhãn và số bước, rồi xuất ảnh chụp hoặc hướng dẫn từng bước - tất cả bằng bàn phím. Không máy chủ, không theo dõi."
 };
 
