@@ -25,8 +25,12 @@
           "link": "/guide/hide-layer"
         },
         {
-          "text": "Selected Text",
+          "text": "Text: box",
           "link": "/guide/mark-text"
+        },
+        {
+          "text": "Text: highlight",
+          "link": "/guide/highlight-text"
         },
         {
           "text": "Arrow Mode",
@@ -47,16 +51,36 @@
       "collapsed": false,
       "items": [
         {
-          "text": "Labels and Steps",
-          "link": "/guide/labels-notes-steps"
+          "text": "Step numbers",
+          "link": "/guide/step-numbers"
         },
         {
-          "text": "Colors",
+          "text": "Labels",
+          "link": "/guide/labels"
+        },
+        {
+          "text": "Notes",
+          "link": "/guide/notes"
+        },
+        {
+          "text": "Marker color",
           "link": "/guide/marker-palette"
         },
         {
-          "text": "Shape and Fit",
-          "link": "/guide/shape-and-fit"
+          "text": "Shape",
+          "link": "/guide/marker-shape"
+        },
+        {
+          "text": "Fit type",
+          "link": "/guide/marker-fit"
+        },
+        {
+          "text": "Marker offset",
+          "link": "/guide/marker-margin"
+        },
+        {
+          "text": "Corner radius",
+          "link": "/guide/corner-radius"
         }
       ]
     },
@@ -69,11 +93,19 @@
           "link": "/guide/screenshot-export"
         },
         {
-          "text": "Crop and Clipboard",
-          "link": "/guide/crop-clipboard"
+          "text": "Capture delay",
+          "link": "/guide/capture-delay"
         },
         {
-          "text": "Guide Export",
+          "text": "Copy screenshot",
+          "link": "/guide/copy-screenshot"
+        },
+        {
+          "text": "Crop Mode",
+          "link": "/guide/crop-mode"
+        },
+        {
+          "text": "Guide export",
           "link": "/guide/guide-export"
         },
         {
@@ -83,6 +115,18 @@
         {
           "text": "Record Mode",
           "link": "/guide/record-mode"
+        },
+        {
+          "text": "Export test files",
+          "link": "/guide/test-file"
+        },
+        {
+          "text": "Import a recording",
+          "link": "/guide/import-recording"
+        },
+        {
+          "text": "Save a baseline",
+          "link": "/guide/save-baseline"
         },
         {
           "text": "Visual Compare",
@@ -95,20 +139,40 @@
       "collapsed": true,
       "items": [
         {
-          "text": "Undo and Redo",
-          "link": "/guide/history"
+          "text": "Undo",
+          "link": "/guide/undo"
         },
         {
-          "text": "Remove Markers",
-          "link": "/guide/cleanup"
+          "text": "Redo",
+          "link": "/guide/redo"
         },
         {
-          "text": "Save and Load",
-          "link": "/guide/save-and-load"
+          "text": "Remove a marker",
+          "link": "/guide/remove-marker"
         },
         {
-          "text": "Keep and Auto-mark",
-          "link": "/guide/keep-and-auto-mark"
+          "text": "Remove every marker",
+          "link": "/guide/remove-all"
+        },
+        {
+          "text": "Save",
+          "link": "/guide/save-layout"
+        },
+        {
+          "text": "Load",
+          "link": "/guide/load-layout"
+        },
+        {
+          "text": "Follow the element",
+          "link": "/guide/follow-element"
+        },
+        {
+          "text": "Keep markers per page",
+          "link": "/guide/keep-markers"
+        },
+        {
+          "text": "Auto-mark",
+          "link": "/guide/auto-mark"
         }
       ]
     },
@@ -117,7 +181,7 @@
       "collapsed": true,
       "items": [
         {
-          "text": "Command Palette",
+          "text": "Search commands",
           "link": "/guide/command-palette"
         },
         {
@@ -161,8 +225,12 @@
           "link": "/vi/guide/hide-layer"
         },
         {
-          "text": "Chữ đã bôi đen",
+          "text": "Chữ: khung bao",
           "link": "/vi/guide/mark-text"
+        },
+        {
+          "text": "Chữ: tô từng dòng",
+          "link": "/vi/guide/highlight-text"
         },
         {
           "text": "Chế độ Arrow",
@@ -183,16 +251,36 @@
       "collapsed": false,
       "items": [
         {
-          "text": "Nhãn và số bước",
-          "link": "/vi/guide/labels-notes-steps"
+          "text": "Số bước",
+          "link": "/vi/guide/step-numbers"
+        },
+        {
+          "text": "Nhãn",
+          "link": "/vi/guide/labels"
+        },
+        {
+          "text": "Ghi chú",
+          "link": "/vi/guide/notes"
         },
         {
           "text": "Màu marker",
           "link": "/vi/guide/marker-palette"
         },
         {
-          "text": "Hình dạng và cách ôm",
-          "link": "/vi/guide/shape-and-fit"
+          "text": "Hình dạng",
+          "link": "/vi/guide/marker-shape"
+        },
+        {
+          "text": "Kiểu ôm",
+          "link": "/vi/guide/marker-fit"
+        },
+        {
+          "text": "Lề marker",
+          "link": "/vi/guide/marker-margin"
+        },
+        {
+          "text": "Bo góc",
+          "link": "/vi/guide/corner-radius"
         }
       ]
     },
@@ -205,8 +293,16 @@
           "link": "/vi/guide/screenshot-export"
         },
         {
-          "text": "Crop và clipboard",
-          "link": "/vi/guide/crop-clipboard"
+          "text": "Độ trễ khi chụp",
+          "link": "/vi/guide/capture-delay"
+        },
+        {
+          "text": "Chép ảnh chụp",
+          "link": "/vi/guide/copy-screenshot"
+        },
+        {
+          "text": "Chế độ Crop",
+          "link": "/vi/guide/crop-mode"
         },
         {
           "text": "Xuất hướng dẫn",
@@ -221,6 +317,18 @@
           "link": "/vi/guide/record-mode"
         },
         {
+          "text": "Xuất file test",
+          "link": "/vi/guide/test-file"
+        },
+        {
+          "text": "Nhập bản ghi",
+          "link": "/vi/guide/import-recording"
+        },
+        {
+          "text": "Lưu ảnh chuẩn",
+          "link": "/vi/guide/save-baseline"
+        },
+        {
           "text": "So sánh trực quan",
           "link": "/vi/guide/visual-compare"
         }
@@ -231,20 +339,40 @@
       "collapsed": true,
       "items": [
         {
-          "text": "Hoàn tác và làm lại",
-          "link": "/vi/guide/history"
+          "text": "Hoàn tác",
+          "link": "/vi/guide/undo"
         },
         {
-          "text": "Xóa marker",
-          "link": "/vi/guide/cleanup"
+          "text": "Làm lại",
+          "link": "/vi/guide/redo"
         },
         {
-          "text": "Lưu và nạp bố cục",
-          "link": "/vi/guide/save-and-load"
+          "text": "Xóa 1 marker",
+          "link": "/vi/guide/remove-marker"
         },
         {
-          "text": "Giữ lại và tự đánh dấu",
-          "link": "/vi/guide/keep-and-auto-mark"
+          "text": "Xóa mọi marker",
+          "link": "/vi/guide/remove-all"
+        },
+        {
+          "text": "Lưu bố cục",
+          "link": "/vi/guide/save-layout"
+        },
+        {
+          "text": "Nạp bố cục",
+          "link": "/vi/guide/load-layout"
+        },
+        {
+          "text": "Bám theo phần tử",
+          "link": "/vi/guide/follow-element"
+        },
+        {
+          "text": "Giữ marker theo trang",
+          "link": "/vi/guide/keep-markers"
+        },
+        {
+          "text": "Tự đánh dấu",
+          "link": "/vi/guide/auto-mark"
         }
       ]
     },
@@ -253,7 +381,7 @@
       "collapsed": true,
       "items": [
         {
-          "text": "Bảng lệnh",
+          "text": "Tìm lệnh",
           "link": "/vi/guide/command-palette"
         },
         {
@@ -261,7 +389,7 @@
           "link": "/vi/guide/custom-shortcuts"
         },
         {
-          "text": "Tắt theo site",
+          "text": "Quyền theo trang",
           "link": "/vi/guide/site-control"
         }
       ]

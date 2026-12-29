@@ -1,30 +1,31 @@
 ---
-title: "Tắt trên trang web bạn chọn"
-description: "Tắt Smart Mark trên trang web bạn chọn. Đang gõ chữ thì phím tắt tự nghỉ. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+title: "Tắt Smart Mark trên trang web bạn chọn"
+description: "Trang web nào có phím trùng thì tắt Smart Mark ở riêng trang đó. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
-# Khi gõ chữ và tắt theo site
+# Quyền theo trang
 
-Tắt Smart Mark trên trang web bạn chọn. Đang gõ chữ thì phím tắt tự nghỉ.
+Trang web nào có phím trùng thì tắt Smart Mark ở riêng trang đó.
 
-::: info
-Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/site-control-before.vi.jpg" alt="Khi gõ chữ và tắt theo site - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/site-control-after.vi.jpg" alt="Khi gõ chữ và tắt theo site - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/site-control.vi.mp4" poster="/media/site-control-before.vi.jpg" width="1280" height="720" aria-label="Quyền theo trang" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/site-control.vi.mp4" poster="/media/site-control-before.vi.jpg" width="1280" height="720" aria-label="Khi gõ chữ và tắt theo site" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Ctrl + Alt + ,` để mở Options, mở mục `Quyền theo trang`.
+2. Gõ tên miền của trang, ví dụ `excalidraw.com`, bấm `Thêm`.
+3. Quay lại trang web đó. Các phím chạy như khi chưa cài Smart Mark.
+
+**Kết quả:** Smart Mark tắt ở trang đó, trang khác vẫn dùng bình thường.
+
+**Dùng để:** tắt trên bảng vẽ Excalidraw, nơi `Alt + Z` là phím ẩn các nút.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -33,9 +34,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

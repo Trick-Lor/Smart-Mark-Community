@@ -1,51 +1,13 @@
 ---
-title: "Undo and redo markers"
-description: "Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+title: "Undo and Redo"
+search: false
+head:
+  - - meta
+    - name: robots
+      content: noindex, follow
 ---
 
 # Undo and Redo
 
-Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo.
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/history-before.en.jpg" alt="Undo and Redo - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/history-after.en.jpg" alt="Undo and Redo - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
-</div>
-
-<video class="sm-demo" src="/media/history.en.mp4" poster="/media/history-before.en.jpg" width="1280" height="720" aria-label="Undo and Redo" muted loop playsinline controls preload="none"></video>
-
-## Quick use
-
-| Keys | What it does |
-| --- | --- |
-| `Ctrl + Z` | undo the last marker action |
-| `Ctrl + Y` | redo the last undone action |
-
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
-
-## Step by step and tips
-
-::: details Show the full guide
-
-### Before you start
-
-- Place or remove a few markers first.
-
-### Step by step
-
-1. Press `Ctrl + Z` to undo the last marker action.
-2. Press `Ctrl + Y` to redo it.
-3. Undo and redo cover creating and deleting markers, loading a slot, and hiding a layer.
-
-### Tips
-
-- With nothing to undo, `Ctrl + Z` goes to the page as usual (for example to undo your typing).
-- `Undo depth` (10-500 steps) is under Options > `Marking Behavior`.
-
-:::
+- [Undo](/guide/undo): Marked the wrong thing? `Ctrl + Z` takes the box away.
+- [Redo](/guide/redo): Went back too far? Get the last box back.

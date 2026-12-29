@@ -1,30 +1,31 @@
 ---
-title: "Highlight chữ trên trang web"
-description: "Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+title: "Khoanh chữ trên trang web"
+description: "Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
-# Đánh dấu chữ đã bôi đen
+# Đánh dấu chữ: khung bao
 
-Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó.
+Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó.
 
-::: info
-Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/mark-text-before.vi.jpg" alt="Đánh dấu chữ đã bôi đen - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/mark-text-after.vi.jpg" alt="Đánh dấu chữ đã bôi đen - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/mark-text.vi.mp4" poster="/media/mark-text-before.vi.jpg" width="1280" height="720" aria-label="Đánh dấu chữ: khung bao" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/mark-text.vi.mp4" poster="/media/mark-text-before.vi.jpg" width="1280" height="720" aria-label="Đánh dấu chữ đã bôi đen" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Giữ chuột, kéo qua đoạn chữ để bôi đen.
+2. Bấm chuột phải lên chữ, mở `Smart Mark`.
+3. Chọn `Đánh dấu chữ: khung bao`. Khung đỏ hiện ra.
+
+**Kết quả:** Khung đỏ quanh đúng đoạn chữ bạn chọn.
+
+**Dùng để:** chỉ người khác đọc đúng câu cần đọc.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -33,9 +34,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

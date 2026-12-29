@@ -1,30 +1,31 @@
 ---
 title: "Find any command with Alt+Y"
-description: "Forgot a key? Press Alt+Y, type the command, press Enter. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Forgot a key? Type the name of the command, and Smart Mark does it. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
-# Command Palette
+# Search commands
 
-Forgot a key? Press Alt+Y, type the command, press Enter.
+Forgot a key? Type the name of the command, and Smart Mark does it.
 
-::: info
-Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/command-palette-before.en.jpg" alt="Command Palette - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/command-palette-after.en.jpg" alt="Command Palette - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/command-palette.en.mp4" poster="/media/command-palette-before.en.jpg" width="1280" height="720" aria-label="Search commands" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/command-palette.en.mp4" poster="/media/command-palette-before.en.jpg" width="1280" height="720" aria-label="Command Palette" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Alt + Y`. The command search opens.
+2. Type the name of a command, a part is enough. For example type "Free Draw".
+3. Press `Enter` to run it. With Free Draw, now drag to draw a box, then press `Esc`.
+
+**You get:** The command runs at once, with no key to remember.
+
+**Use it to:** draw a box when you forgot `Alt + X`.
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
@@ -34,9 +35,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
-
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

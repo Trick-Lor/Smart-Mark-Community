@@ -11,6 +11,9 @@ const HOME_ANSWER = ["h1", ".sm-lead", ".sm-lead + p"];
 /** The /guide/ index pages only forward to the home page, so no list names them. */
 export const isForwardPage = (relativePath) => GUIDE_INDEX.test(relativePath);
 
+/** An address from before the pages were divided: it only lists the pages made from it. */
+export const isOldPage = (meta, path) => meta.oldPages.some((id) => new RegExp(`(^|/)guide/${id}(\\.md)?$`).test(path));
+
 const localeOf = (relativePath) => (relativePath.startsWith(VI_PREFIX) ? "vi" : "en");
 
 const homePath = (locale) => (locale === "vi" ? "/vi/" : "/");
@@ -157,7 +160,7 @@ export const writeSeoFiles = (meta, updated, { pages, srcDir, outDir }) => {
     writeFileSync(file, text);
   };
   const twins = new Map();
-  for (const page of pages.filter((name) => !isForwardPage(name))) {
+  for (const page of pages.filter((name) => !isForwardPage(name) && !isOldPage(meta, name))) {
     twins.set(page, plainMarkdown(readFileSync(join(srcDir, page), "utf8"), meta.url));
     write(page, `${twins.get(page)}\n`);
   }

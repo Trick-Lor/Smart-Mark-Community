@@ -1,49 +1,47 @@
 ---
 title: "Move and resize markers on a web page"
-description: "Drag a marker to move or resize it. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "A red box is a bit off? Drag it into place, no need to draw it again. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
-# Edit Mode: Move and Resize
+# Edit Mode
 
-Drag a marker to move or resize it.
+A red box is a bit off? Drag it into place, no need to draw it again.
 
-::: warning Keys off by default
-1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` above the list switches on every key at once.
-
-![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/edit-mode.en.png)
-
-Or skip the keys: open the command palette (`Alt + Y`), type the tool's name, press `Enter`.
-
-Needs Smart Mark 1.1.0 or later.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/edit-mode-before.en.jpg" alt="Edit Mode: Move and Resize - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/edit-mode-after.en.jpg" alt="Edit Mode: Move and Resize - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/edit-mode.en.mp4" poster="/media/edit-mode-before.en.jpg" width="1280" height="720" aria-label="Edit Mode" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/edit-mode.en.mp4" poster="/media/edit-mode-before.en.jpg" width="1280" height="720" aria-label="Edit Mode: Move and Resize" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Alt + Y`. The command search opens. Type "edit mode", press `Enter`.
+2. Hold the mouse on the red box, drag it into place. Drag a small square on its side to resize it.
+3. Press `Esc` to stop.
+
+**You get:** The red box sits just right.
+
+**Use it to:** fix a box drawn in a hurry beside a button.
+
+::: warning * There is a faster key: `Alt + J`, off after the install.
+Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Edit mode on / off".
+:::
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + J` | turn Edit mode on or off |
+| `Alt + J` * | turn Edit mode on or off |
 | `Ctrl + Z` | undo the last move or resize |
 | `Esc` | leave Edit mode |
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
+![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/edit-mode.en.png)
 
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

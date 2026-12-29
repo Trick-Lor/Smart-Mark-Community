@@ -1,47 +1,45 @@
 ---
 title: "Screenshot a web page with your markers"
-description: "Capture the page with your markers as a PNG. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Put a red box around what matters on a web page, then save the page as a picture to send. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Screenshot with Markers
 
-Capture the page with your markers as a PNG.
+Put a red box around what matters on a web page, then save the page as a picture to send.
 
-::: warning Keys off by default
-1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` above the list switches on every key at once.
-
-![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/screenshot-export.en.png)
-
-Or skip the keys: open the command palette (`Alt + Y`), type the tool's name, press `Enter`.
-
-Needs Smart Mark 1.1.0 or later.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/screenshot-export-before.en.jpg" alt="Screenshot with Markers - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/screenshot-export-after.en.jpg" alt="Screenshot with Markers - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/screenshot-export.en.mp4" poster="/media/screenshot-export-before.en.jpg" width="1280" height="720" aria-label="Screenshot with Markers" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/screenshot-export.en.mp4" poster="/media/screenshot-export-before.en.jpg" width="1280" height="720" aria-label="Screenshot with Markers" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Alt + Z`, click what you want to show. A red box shows. Press `Esc`, the box stays.
+2. Press `Alt + Y`. The command search opens. Type "export screenshot", press `Enter`.
+3. Press `Ctrl + J` to see the downloaded file. Click the picture to open it.
+
+**You get:** 1 PNG picture of the whole page, with the red box in it.
+
+**Use it to:** send a picture of a bug, and the person who fixes it sees it at once.
+
+::: warning * There is a faster key: `Ctrl + Shift + Alt + S`, off after the install.
+Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Export screenshot with markers".
+:::
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
+| `Ctrl + Shift + Alt + S` * | download a PNG of the page with its markers |
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
+![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/screenshot-export.en.png)
 
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

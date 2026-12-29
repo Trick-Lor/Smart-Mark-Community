@@ -1,30 +1,31 @@
 ---
 title: "Hide banners and popups on a web page"
-description: "A banner in the way? One click hides it. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Something covers the page? One click hides it. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Hide Layer Mode
 
-A banner in the way? One click hides it.
+Something covers the page? One click hides it.
 
-::: info
-Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/hide-layer-before.en.jpg" alt="Hide Layer Mode - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/hide-layer-after.en.jpg" alt="Hide Layer Mode - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/hide-layer.en.mp4" poster="/media/hide-layer-before.en.jpg" width="1280" height="720" aria-label="Hide Layer Mode" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/hide-layer.en.mp4" poster="/media/hide-layer-before.en.jpg" width="1280" height="720" aria-label="Hide Layer Mode" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Alt + A`.
+2. Point at what is in the way. A red box shows around it. Click to hide it. If another layer is left, click again.
+3. Press `Esc` to stop. To show it again, press `Ctrl + Shift + Alt + A`.
+
+**You get:** It is gone, and you see what was under it.
+
+**Use it to:** hide a notice before you take a screenshot.
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
@@ -35,9 +36,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
-
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

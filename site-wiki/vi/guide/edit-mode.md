@@ -1,49 +1,49 @@
 ---
 title: "Di chuyển, đổi cỡ marker trên trang web"
-description: "Kéo marker để di chuyển hoặc đổi cỡ. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Khung đỏ bị lệch thì kéo lại cho đúng, không phải vẽ lại. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
-# Chế độ Edit: di chuyển và đổi cỡ
+# Chế độ Edit
 
-Kéo marker để di chuyển hoặc đổi cỡ.
+Khung đỏ bị lệch thì kéo lại cho đúng, không phải vẽ lại.
 
-::: warning Phím tắt sẵn
-1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở trên danh sách bật mọi phím cùng lúc.
-
-![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/edit-mode.vi.png)
-
-Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
-
-Cần Smart Mark 1.1.0 trở lên.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/edit-mode-before.vi.jpg" alt="Chế độ Edit: di chuyển và đổi cỡ - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/edit-mode-after.vi.jpg" alt="Chế độ Edit: di chuyển và đổi cỡ - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/edit-mode.vi.mp4" poster="/media/edit-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Edit" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/edit-mode.vi.mp4" poster="/media/edit-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Edit: di chuyển và đổi cỡ" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "chế độ edit", bấm `Enter`.
+2. Giữ chuột vào khung đỏ, kéo tới đúng chỗ. Kéo ô vuông nhỏ ở cạnh để đổi cỡ.
+3. Bấm `Esc` để dừng.
+
+**Kết quả:** Khung đỏ nằm vừa đúng chỗ.
+
+**Dùng để:** chỉnh lại khung vẽ vội bên cạnh một nút bấm.
+
+::: warning * Có phím nhanh hơn: `Alt + J`, đang tắt sẵn.
+Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Bật / tắt chế độ Edit".
+:::
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + J` | bật / tắt chế độ Edit |
+| `Alt + J` * | bật / tắt chế độ Edit |
 | `Ctrl + Z` | hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi |
 | `Esc` | thoát chế độ Edit |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
+![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/edit-mode.vi.png)
 
-::: details Mở hướng dẫn đầy đủ
+Smart Mark đang để tiếng Anh thì gõ: "edit mode".
+
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

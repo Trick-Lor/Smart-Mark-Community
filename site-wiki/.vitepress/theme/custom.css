@@ -216,31 +216,6 @@ html[data-sm-theme="vscode"] {
 }
 
 /* Before / after pictures of a guide page: side by side, stacked on a narrow screen */
-.vp-doc .sm-before-after {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 12px;
-  margin: 16px 0;
-}
-.vp-doc .sm-before-after figure {
-  margin: 0;
-}
-.vp-doc .sm-before-after img {
-  width: 100%;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-}
-.vp-doc .sm-before-after figcaption {
-  margin-top: 4px;
-  font-weight: 600;
-  text-align: center;
-}
-@media (max-width: 640px) {
-  .vp-doc .sm-before-after {
-    grid-template-columns: 1fr;
-  }
-}
-
 /* Display type: headings, site title and sidebar group titles follow the theme */
 .vp-doc h1,
 .vp-doc h2,
@@ -288,6 +263,7 @@ html[data-sm-theme="neon"] .vp-doc h2 {
 /* Media and tables carry the theme's corners and shadow */
 .vp-doc video.sm-demo {
   display: block;
+  cursor: pointer;
   width: 100%;
   max-width: 720px;
   height: auto;
@@ -295,6 +271,27 @@ html[data-sm-theme="neon"] .vp-doc h2 {
   border: 1px solid var(--vp-c-border);
   border-radius: var(--sm-radius);
   box-shadow: var(--sm-card-shadow);
+}
+/* What a guide page shows on top: the clip, and the button that plays the guide video in the same frame. */
+.vp-doc .sm-media {
+  margin: 16px 0;
+}
+.vp-doc .sm-media > video.sm-demo,
+.vp-doc .sm-media > iframe {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+.vp-doc .sm-media > iframe {
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--sm-radius);
+  box-shadow: var(--sm-card-shadow);
+}
+.vp-doc .sm-media .sm-watch {
+  display: inline-block;
+  margin-top: 12px;
 }
 .vp-doc .sm-video {
   position: relative;

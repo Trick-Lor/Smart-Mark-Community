@@ -10,40 +10,56 @@ description: "Sơ đồ trang. Smart Mark là extension Chrome miễn phí để
 
 ## Đánh dấu
 
-- [Chế độ Element](/vi/guide/element-marking): Trỏ vào thứ bạn muốn, bấm chuột là có marker.
-- [Chế độ Free Draw](/vi/guide/free-draw): Kéo chuột để vẽ marker ở bất kỳ đâu.
-- [Chế độ Merge](/vi/guide/element-merge): Bấm 2 phần tử, marker bao trọn cả 2.
-- [Chế độ Image](/vi/guide/image-marking): Smart Mark tự tìm các khối trên trang, bạn bấm để chọn.
-- [Chế độ Hide Layer](/vi/guide/hide-layer): Banner che mất trang? Bấm 1 cái là ẩn.
-- [Đánh dấu chữ đã bôi đen](/vi/guide/mark-text): Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó.
-- [Chế độ Arrow](/vi/guide/arrow-mode): Kéo chuột để vẽ mũi tên.
-- [Chế độ Redact](/vi/guide/redact-mode): Kéo chuột để làm mờ hoặc che thông tin riêng tư.
-- [Chế độ Edit: di chuyển và đổi cỡ](/vi/guide/edit-mode): Kéo marker để di chuyển hoặc đổi cỡ.
+- [Chế độ Element](/vi/guide/element-marking): Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện quanh nó.
+- [Chế độ Free Draw](/vi/guide/free-draw): Kéo chuột để vẽ khung đỏ ở bất kỳ đâu, kể cả bên trong một tấm ảnh.
+- [Chế độ Merge](/vi/guide/element-merge): Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm.
+- [Chế độ Image](/vi/guide/image-marking): Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn.
+- [Chế độ Hide Layer](/vi/guide/hide-layer): Thứ gì che mất trang web thì bấm 1 cái là ẩn.
+- [Đánh dấu chữ: khung bao](/vi/guide/mark-text): Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó.
+- [Đánh dấu chữ: tô từng dòng](/vi/guide/highlight-text): Bôi đen một đoạn chữ, từng dòng được tô vàng như dùng bút highlight.
+- [Chế độ Arrow](/vi/guide/arrow-mode): Kéo chuột để vẽ mũi tên chỉ vào đúng chỗ trên trang web.
+- [Chế độ Redact](/vi/guide/redact-mode): Kéo chuột lên thông tin riêng tư, chỗ đó bị làm mờ.
+- [Chế độ Edit](/vi/guide/edit-mode): Khung đỏ bị lệch thì kéo lại cho đúng, không phải vẽ lại.
 
 ## Giải thích
 
-- [Nhãn, ghi chú và số bước](/vi/guide/labels-notes-steps): Thêm nhãn, ghi chú và số bước 1, 2, 3 vào marker.
-- [Bảng màu marker](/vi/guide/marker-palette): Đổi màu marker, có sẵn 8 màu.
-- [Hình dạng và cách ôm](/vi/guide/shape-and-fit): Đổi hình dạng marker, chỉnh marker ôm sát hay rộng hơn.
+- [Số bước](/vi/guide/step-numbers): Khoanh đến đâu, khung đỏ tự có số 1, 2, 3 đến đó.
+- [Nhãn](/vi/guide/labels): Viết vài chữ ngay trên khung đỏ, để nói chỗ đó là gì.
+- [Ghi chú](/vi/guide/notes): Gắn lời giải thích dài vào khung đỏ, bấm vào là mở ra đọc.
+- [Màu marker](/vi/guide/marker-palette): Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý.
+- [Hình dạng](/vi/guide/marker-shape): Đổi khung chữ nhật thành hình oval hoặc hình thoi.
+- [Kiểu ôm](/vi/guide/marker-fit): Chọn khung oval ôm sát hay chừa rộng quanh thứ bạn khoanh.
+- [Lề marker](/vi/guide/marker-margin): Marker là khung bạn khoanh. Nới khung rộng ra một chút, để không dính sát vào chữ.
+- [Bo góc](/vi/guide/corner-radius): Bo tròn góc khung, cho hợp với nút hoặc ô có góc tròn.
 
 ## Chụp và xuất
 
-- [Chụp màn hình kèm marker](/vi/guide/screenshot-export): Chụp trang kèm marker, tải về thành ảnh PNG.
-- [Crop, clipboard và độ trễ khi chụp](/vi/guide/crop-clipboard): Chụp một vùng, copy ảnh, hoặc hẹn giờ chụp.
-- [Xuất hướng dẫn từng bước](/vi/guide/guide-export): Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh.
-- [Chép locator](/vi/guide/copy-locator): Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath.
-- [Chế độ Record và file ghi lại](/vi/guide/record-mode): Ghi thao tác của bạn thành từng bước, xuất ra test Playwright.
-- [So sánh trực quan](/vi/guide/visual-compare): Save ảnh của một vùng, lần sau so lại xem có gì đổi.
+- [Chụp màn hình kèm marker](/vi/guide/screenshot-export): Khoanh đỏ chỗ cần chỉ trên trang web, rồi lưu trang thành ảnh để gửi người khác.
+- [Độ trễ khi chụp](/vi/guide/capture-delay): Chờ vài giây rồi mới chụp, để bạn kịp mở menu.
+- [Chép ảnh chụp kèm marker](/vi/guide/copy-screenshot): Chụp trang có khung đỏ, rồi dán thẳng vào chat, tài liệu hay bảng vẽ.
+- [Chế độ Crop](/vi/guide/crop-mode): Kéo một khung, chỉ phần trong khung được chụp.
+- [Xuất hướng dẫn từng bước](/vi/guide/guide-export): Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình.
+- [Chép locator](/vi/guide/copy-locator): Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động.
+- [Chế độ Record](/vi/guide/record-mode): Smart Mark ghi lại từng lần bạn bấm trên trang, đánh số 1, 2, 3.
+- [Xuất các bước đã ghi thành file test](/vi/guide/test-file): Biến các bước vừa ghi thành file cho Playwright, công cụ tự bấm trên trang web thay bạn.
+- [Nhập tệp bản ghi](/vi/guide/import-recording): Đồng nghiệp ghi lại các bước trên một trang web rồi gửi file cho bạn. Mở file đó, trang hiện số ở từng chỗ cần bấm.
+- [Lưu ảnh chuẩn cho vùng của một marker](/vi/guide/save-baseline): Marker là khung bạn khoanh. Ảnh chuẩn là ảnh chụp chỗ đó khi nó còn đúng, để sau này xem có gì đổi.
+- [So sánh trực quan](/vi/guide/visual-compare): So trang bây giờ với ảnh đã lưu, chỗ nào đổi thì được tô hồng.
 
 ## Quản lý marker
 
-- [Hoàn tác và làm lại](/vi/guide/history): Lỡ tay? Bấm Ctrl+Z để hoàn tác, Ctrl+Y để làm lại.
-- [Xóa marker](/vi/guide/cleanup): Bấm vào marker để xóa, hoặc xóa hết một lần.
-- [Lưu và nạp bố cục](/vi/guide/save-and-load): Save marker lại, lần sau load ra dùng tiếp. Có 10 ô.
-- [Bám theo, giữ lại và tự đánh dấu](/vi/guide/keep-and-auto-mark): Cho marker bám theo phần tử, giữ lại cho lần sau, hoặc tự đánh dấu lại khi mở trang.
+- [Hoàn tác](/vi/guide/undo): Khoanh nhầm thì bấm `Ctrl + Z` là khung mất.
+- [Làm lại](/vi/guide/redo): Lỡ hoàn tác quá tay thì lấy lại khung vừa mất.
+- [Xóa marker](/vi/guide/remove-marker): Marker là khung bạn khoanh. Bấm vào khung nào thì chỉ khung đó mất.
+- [Xóa mọi marker trên trang](/vi/guide/remove-all): Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết.
+- [Lưu bố cục](/vi/guide/save-layout): Lưu các khung đỏ đang có trên trang, lần sau mở ra dùng tiếp.
+- [Nạp bố cục](/vi/guide/load-layout): Lấy lại các khung đỏ đã lưu, không phải khoanh lại.
+- [Bám theo phần tử](/vi/guide/follow-element): Trang thay đổi thì khung đỏ chạy theo, không bị lệch.
+- [Giữ marker theo trang](/vi/guide/keep-markers): Marker là khung bạn khoanh. Tải lại trang, khung vẫn còn.
+- [Quy tắc tự đánh dấu](/vi/guide/auto-mark): Khoanh 1 lần, lần sau mở trang là khung tự hiện.
 
 ## Tùy biến
 
-- [Bảng lệnh](/vi/guide/command-palette): Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter.
-- [Phím tắt tùy chỉnh](/vi/guide/custom-shortcuts): Đổi hoặc tắt từng phím tắt trong Options.
-- [Khi gõ chữ và tắt theo site](/vi/guide/site-control): Tắt Smart Mark trên trang web bạn chọn. Đang gõ chữ thì phím tắt tự nghỉ.
+- [Tìm lệnh](/vi/guide/command-palette): Quên phím thì gõ tên lệnh, Smart Mark làm ngay.
+- [Phím tắt](/vi/guide/custom-shortcuts): Đổi phím cho dễ bấm, hoặc bật phím đang tắt.
+- [Quyền theo trang](/vi/guide/site-control): Trang web nào có phím trùng thì tắt Smart Mark ở riêng trang đó.

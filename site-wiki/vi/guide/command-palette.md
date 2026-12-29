@@ -1,30 +1,31 @@
 ---
 title: "Tìm mọi lệnh bằng Alt+Y"
-description: "Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Quên phím thì gõ tên lệnh, Smart Mark làm ngay. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
-# Bảng lệnh
+# Tìm lệnh
 
-Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter.
+Quên phím thì gõ tên lệnh, Smart Mark làm ngay.
 
-::: info
-Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/command-palette-before.vi.jpg" alt="Bảng lệnh - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/command-palette-after.vi.jpg" alt="Bảng lệnh - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/command-palette.vi.mp4" poster="/media/command-palette-before.vi.jpg" width="1280" height="720" aria-label="Tìm lệnh" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/command-palette.vi.mp4" poster="/media/command-palette-before.vi.jpg" width="1280" height="720" aria-label="Bảng lệnh" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + Y`. Ô tìm lệnh hiện ra.
+2. Gõ tên lệnh, chỉ cần một phần. Ví dụ gõ "Free Draw".
+3. Bấm `Enter` để chạy. Với Free Draw thì giờ kéo chuột để vẽ khung, xong bấm `Esc`.
+
+**Kết quả:** Lệnh chạy ngay, không cần nhớ phím.
+
+**Dùng để:** vẽ khung khi quên phím `Alt + X`.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -34,9 +35,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

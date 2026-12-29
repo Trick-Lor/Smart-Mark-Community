@@ -1,26 +1,31 @@
 ---
 title: "Vẽ khung lên trang web"
-description: "Kéo chuột để vẽ marker ở bất kỳ đâu. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Kéo chuột để vẽ khung đỏ ở bất kỳ đâu, kể cả bên trong một tấm ảnh. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Free Draw
 
-Kéo chuột để vẽ marker ở bất kỳ đâu.
+Kéo chuột để vẽ khung đỏ ở bất kỳ đâu, kể cả bên trong một tấm ảnh.
 
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/free-draw-before.vi.jpg" alt="Chế độ Free Draw - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/free-draw-after.vi.jpg" alt="Chế độ Free Draw - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/free-draw.vi.mp4" poster="/media/free-draw-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Free Draw" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/free-draw.vi.mp4" poster="/media/free-draw-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Free Draw" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + X`.
+2. Giữ chuột ở một góc, kéo sang góc đối diện, rồi thả. Khung đỏ hiện ra.
+3. Bấm `Esc` để dừng. Khung vẫn còn.
+
+**Kết quả:** Khung đỏ nằm đúng chỗ bạn vẽ.
+
+**Dùng để:** khoanh mấy lát chanh trong ảnh tô phở.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -31,10 +36,6 @@ Kéo chuột để vẽ marker ở bất kỳ đâu.
 | `Esc` | thoát chế độ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
-
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 

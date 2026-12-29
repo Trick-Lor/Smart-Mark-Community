@@ -1,26 +1,31 @@
 ---
 title: "Mark an area of a web page"
-description: "Click 2 elements, one marker covers both. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Click 2 things, and 1 red box goes around the whole group. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Merge Mode
 
-Click 2 elements, one marker covers both.
+Click 2 things, and 1 red box goes around the whole group.
 
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/element-merge-before.en.jpg" alt="Merge Mode - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/element-merge-after.en.jpg" alt="Merge Mode - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/element-merge.en.mp4" poster="/media/element-merge-before.en.jpg" width="1280" height="720" aria-label="Merge Mode" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/element-merge.en.mp4" poster="/media/element-merge-before.en.jpg" width="1280" height="720" aria-label="Merge Mode" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Alt + Q`.
+2. Click the first thing, then the last one. 1 red box covers everything between them.
+3. The mode switches itself off. For another group, press `Alt + Q` again.
+
+**You get:** 1 red box around the group.
+
+**Use it to:** mark 2 cards next to each other in a long list.
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
@@ -30,10 +35,6 @@ Click 2 elements, one marker covers both.
 | `Esc` | exit the mode |
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
-
-## Step by step and tips
-
-::: details Show the full guide
 
 ### Before you start
 
@@ -47,7 +48,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 3. Move to a second element. An orange outline shows the span that will be marked.
 4. Click the second element. The marker now covers the area from element one's top-left to element two's bottom-right.
 5. Changed your mind after the first click? Press `Alt + Q` again, or `Esc`, to cancel it.
-6. Press `Esc` to exit when you are done.
+6. Once the marker is placed, Merge mode switches itself off. Press `Alt + Q` again for another one.
 
 ### Adjust (optional)
 

@@ -1,30 +1,31 @@
 ---
 title: "Tự tìm và đánh dấu các khối trên trang web"
-description: "Smart Mark tự tìm các khối trên trang, bạn bấm để chọn. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Image
 
-Smart Mark tự tìm các khối trên trang, bạn bấm để chọn.
+Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn.
 
-::: info
-Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/image-marking-before.vi.jpg" alt="Chế độ Image - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/image-marking-after.vi.jpg" alt="Chế độ Image - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/image-marking.vi.mp4" poster="/media/image-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Image" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/image-marking.vi.mp4" poster="/media/image-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Image" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + S`. Trang tự cuộn vài giây để quét, rồi khung hiện quanh các ô.
+2. Bấm vào ô bạn muốn, hoặc gõ phím mà Smart Mark ghi ở góc ô đó.
+3. Bấm `Esc` để dừng. Chỉ ô bạn chọn còn khung đỏ.
+
+**Kết quả:** Khung đỏ ôm đúng ô, không cần kéo chuột.
+
+**Dùng để:** khoanh 1 phím trong ảnh bàn phím điện thoại.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -33,9 +34,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

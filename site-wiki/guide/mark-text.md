@@ -1,30 +1,31 @@
 ---
-title: "Highlight text on a web page"
-description: "Select text, right-click, and that text is marked. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+title: "Put a box around text on a web page"
+description: "Select some text, and a red box goes around it. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
-# Mark Selected Text
+# Mark text: box
 
-Select text, right-click, and that text is marked.
+Select some text, and a red box goes around it.
 
-::: info
-Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/mark-text-before.en.jpg" alt="Mark Selected Text - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/mark-text-after.en.jpg" alt="Mark Selected Text - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/mark-text.en.mp4" poster="/media/mark-text-before.en.jpg" width="1280" height="720" aria-label="Mark text: box" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/mark-text.en.mp4" poster="/media/mark-text-before.en.jpg" width="1280" height="720" aria-label="Mark Selected Text" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Hold the mouse and drag over the text to select it.
+2. Right-click the text, open `Smart Mark`.
+3. Choose `Mark text: box`. A red box shows.
+
+**You get:** A red box around just that text.
+
+**Use it to:** show someone which sentence to read.
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
@@ -33,9 +34,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
-
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

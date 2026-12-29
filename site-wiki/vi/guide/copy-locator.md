@@ -1,47 +1,45 @@
 ---
 title: "Copy locator Playwright, CSS, XPath"
-description: "Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chép locator
 
-Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath.
+Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động.
 
-::: warning Phím tắt sẵn
-1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở trên danh sách bật mọi phím cùng lúc.
-
-![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/copy-locator.vi.png)
-
-Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
-
-Cần Smart Mark 1.1.0 trở lên.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/copy-locator-before.vi.jpg" alt="Chép locator - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/copy-locator-after.vi.jpg" alt="Chép locator - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/copy-locator.vi.mp4" poster="/media/copy-locator-before.vi.jpg" width="1280" height="720" aria-label="Chép locator" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/copy-locator.vi.mp4" poster="/media/copy-locator-before.vi.jpg" width="1280" height="720" aria-label="Chép locator" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Trỏ chuột vào chỗ bạn muốn.
+2. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "locator", bấm `Enter`.
+3. Mở bài test, bấm `Ctrl + V`. Dòng code hiện ra.
+
+**Kết quả:** 1 dòng code, ví dụ `await expect(page.getByTestId('todo-title')).toBeVisible();`
+
+**Dùng để:** cho máy tự kiểm tra một dòng có hiện trên trang hay không.
+
+::: warning * Có phím nhanh hơn: `Ctrl + Shift + Alt + L`, đang tắt sẵn.
+Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Chép locator của marker hoặc phần tử dưới con trỏ".
+:::
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + L` | chép locator của marker hoặc phần tử dưới con trỏ |
+| `Ctrl + Shift + Alt + L` * | chép locator của marker hoặc phần tử dưới con trỏ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
+![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/copy-locator.vi.png)
 
-::: details Mở hướng dẫn đầy đủ
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

@@ -1,26 +1,31 @@
 ---
 title: "Đổi phím tắt"
-description: "Đổi hoặc tắt từng phím tắt trong Options. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Đổi phím cho dễ bấm, hoặc bật phím đang tắt. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
-# Phím tắt tùy chỉnh
+# Phím tắt
 
-Đổi hoặc tắt từng phím tắt trong Options.
+Đổi phím cho dễ bấm, hoặc bật phím đang tắt.
 
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/custom-shortcuts-before.vi.jpg" alt="Phím tắt tùy chỉnh - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/custom-shortcuts-after.vi.jpg" alt="Phím tắt tùy chỉnh - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/custom-shortcuts.vi.mp4" poster="/media/custom-shortcuts-before.vi.jpg" width="1280" height="720" aria-label="Phím tắt" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/custom-shortcuts.vi.mp4" poster="/media/custom-shortcuts-before.vi.jpg" width="1280" height="720" aria-label="Phím tắt tùy chỉnh" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Ctrl + Alt + ,` để mở Options, mở mục `Phím tắt`.
+2. Bấm `Sửa` ở dòng bạn muốn, rồi bấm phím mới.
+3. Bấm `Lưu`. Dòng nào đang tắt thì tick ô ở đầu dòng để bật.
+
+**Kết quả:** Phím mới dùng được ngay.
+
+**Dùng để:** đổi phím của chế độ Merge từ `Alt + Q` thành `Alt + K` cho dễ bấm.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -28,10 +33,6 @@ description: "Đổi hoặc tắt từng phím tắt trong Options. Smart Mark l
 | `Ctrl + Alt + ,` | mở trang Options |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
-
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 

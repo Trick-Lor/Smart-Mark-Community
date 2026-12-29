@@ -1,26 +1,31 @@
 ---
 title: "Đánh dấu phần tử trên trang web"
-description: "Trỏ vào thứ bạn muốn, bấm chuột là có marker. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện quanh nó. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Element
 
-Trỏ vào thứ bạn muốn, bấm chuột là có marker.
+Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện quanh nó.
 
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/element-marking-before.vi.jpg" alt="Chế độ Element - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/element-marking-after.vi.jpg" alt="Chế độ Element - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/element-marking.vi.mp4" poster="/media/element-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Element" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/element-marking.vi.mp4" poster="/media/element-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Element" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + Z`.
+2. Trỏ vào thứ bạn muốn, bấm chuột. Khung đỏ hiện ra.
+3. Bấm `Esc` để dừng. Khung vẫn còn.
+
+**Kết quả:** Khung đỏ nằm quanh thứ bạn chọn.
+
+**Dùng để:** chỉ cho người khác phải bấm nút nào.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -31,10 +36,6 @@ Trỏ vào thứ bạn muốn, bấm chuột là có marker.
 | `Esc` | thoát chế độ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
-
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 

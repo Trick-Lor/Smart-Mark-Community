@@ -5,7 +5,7 @@
 import { readFileSync } from "node:fs";
 import { defineConfig } from "vitepress";
 import { THEME_BOOT } from "./theme/themes.mjs";
-import { isForwardPage, structuredData, writeSeoFiles } from "./seo.mjs";
+import { isForwardPage, isOldPage, structuredData, writeSeoFiles } from "./seo.mjs";
 
 const readJson = (name) => JSON.parse(readFileSync(new URL(`./${name}`, import.meta.url), "utf8"));
 const sidebar  = readJson("sidebar.json");
@@ -50,6 +50,7 @@ const pageHead = ({ pageData, title, description }) => {
   const viUrl = `${meta.url}${urlPathOf(`${VI_PREFIX}${enRelative}`)}`;
   const pageUrl = isVi ? viUrl : enUrl;
   if (isForwardPage(pageData.relativePath)) return [["link", { rel: "canonical", href: `${meta.url}${isVi ? "/vi/" : "/"}` }]];
+  if (isOldPage(meta, pageData.relativePath)) return [["link", { rel: "canonical", href: pageUrl }]];
   return [
     ["link", { rel: "canonical", href: pageUrl }],
     ["link", { rel: "alternate", type: "text/markdown", href: `${meta.url}/${pageData.relativePath}` }],
@@ -77,7 +78,7 @@ export default defineConfig({
   srcExclude: ["CLAUDE.md", "README.md"],
   sitemap: {
     hostname: meta.url,
-    transformItems: (items) => items.filter((item) => !/(^|\/)guide\/$/.test(item.url))
+    transformItems: (items) => items.filter((item) => !/(^|\/)guide\/$/.test(item.url) && !isOldPage(meta, item.url))
   },
   transformPageData: (pageData) => { if (pageData.lastUpdated) updated.set(pageData.relativePath, pageData.lastUpdated); },
   transformHead: pageHead,

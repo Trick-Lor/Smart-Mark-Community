@@ -1,47 +1,45 @@
 ---
 title: "Copy Playwright, CSS and XPath locators"
-description: "Point at an element, copy its Playwright, CSS or XPath locator. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "A locator is the line of code that finds one place on a page. Copy it here, paste it into an automatic test. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Copy Locator
 
-Point at an element, copy its Playwright, CSS or XPath locator.
+A locator is the line of code that finds one place on a page. Copy it here, paste it into an automatic test.
 
-::: warning Keys off by default
-1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` above the list switches on every key at once.
-
-![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/copy-locator.en.png)
-
-Or skip the keys: open the command palette (`Alt + Y`), type the tool's name, press `Enter`.
-
-Needs Smart Mark 1.1.0 or later.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/copy-locator-before.en.jpg" alt="Copy Locator - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/copy-locator-after.en.jpg" alt="Copy Locator - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/copy-locator.en.mp4" poster="/media/copy-locator-before.en.jpg" width="1280" height="720" aria-label="Copy Locator" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/copy-locator.en.mp4" poster="/media/copy-locator-before.en.jpg" width="1280" height="720" aria-label="Copy Locator" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Point at the place you want.
+2. Press `Alt + Y`. The command search opens. Type "locator", press `Enter`.
+3. Open your test, press `Ctrl + V`. The line of code shows.
+
+**You get:** 1 line of code, for example `await expect(page.getByTestId('todo-title')).toBeVisible();`
+
+**Use it to:** let the computer check that a line shows on the page.
+
+::: warning * There is a faster key: `Ctrl + Shift + Alt + L`, off after the install.
+Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Copy a locator for the marker or element under the pointer".
+:::
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + L` | copy a locator for the marker or element under the pointer |
+| `Ctrl + Shift + Alt + L` * | copy a locator for the marker or element under the pointer |
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
+![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/copy-locator.en.png)
 
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

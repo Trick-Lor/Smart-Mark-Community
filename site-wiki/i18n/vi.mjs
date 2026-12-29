@@ -14,76 +14,32 @@ export const SITE_VI = {
     searchIntro: "Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 };
 
-/** Page titles for search engines and the browser tab, by feature id. */
-export const SEARCH_TITLES_VI = {
-    "element-marking": "Đánh dấu phần tử trên trang web"
-    , "free-draw": "Vẽ khung lên trang web"
-    , "element-merge": "Đánh dấu một vùng trên trang web"
-    , "image-marking": "Tự tìm và đánh dấu các khối trên trang web"
-    , "hide-layer": "Ẩn banner, popup che trang web"
-    , "mark-text": "Highlight chữ trên trang web"
-    , "arrow-mode": "Vẽ mũi tên lên trang web"
-    , "redact-mode": "Làm mờ thông tin trên trang web"
-    , "edit-mode": "Di chuyển, đổi cỡ marker trên trang web"
-    , "labels-notes-steps": "Thêm ghi chú, số bước lên trang web"
-    , "marker-palette": "Đổi màu marker trên trang web"
-    , "shape-and-fit": "Đổi hình dạng marker"
-    , "screenshot-export": "Chụp màn hình trang web kèm marker"
-    , "crop-clipboard": "Chụp một vùng trang web rồi copy"
-    , "guide-export": "Tạo hướng dẫn từng bước từ trang web"
-    , "copy-locator": "Copy locator Playwright, CSS, XPath"
-    , "record-mode": "Ghi thao tác thành test Playwright"
-    , "visual-compare": "Xem trang web có gì đổi"
-    , "history": "Hoàn tác, làm lại marker"
-    , "cleanup": "Xóa marker trên trang web"
-    , "save-and-load": "Save marker, lần sau load ra dùng tiếp"
-    , "keep-and-auto-mark": "Tự đánh dấu lại mỗi khi mở trang web"
-    , "command-palette": "Tìm mọi lệnh bằng Alt+Y"
-    , "custom-shortcuts": "Đổi phím tắt"
-    , "site-control": "Tắt trên trang web bạn chọn"
-};
-
 /** Fixed page labels used by the generators. */
 export const LABELS_VI = {
     beforeYouStart : "Trước khi bắt đầu",
     shortcuts      : "Dùng nhanh",
     keys           : "Phím",
     action         : "Làm gì",
-    beforeShot     : "Trước",
-    afterShot      : "Sau",
-    details        : "Từng bước và mẹo",
-    detailsOpen    : "Mở hướng dẫn đầy đủ",
-    videoSoon      : "Video sẽ có sớm.",
+    detailsOpen    : "Phím tắt và hướng dẫn đầy đủ",
+    guideVideo     : "Video hướng dẫn",
     sinceNote      : "Có từ Smart Mark {version}. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.",
     rebindNote     : "Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).",
-    keysOffTitle   : "Phím tắt sẵn",
-    keysOffSteps   : [
-        "Mở Options (`Ctrl + Alt + ,`) > {{ui:UI_SECTION_SHORTCUTS}}.",
-        "Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. {{ui:LABEL_SHORTCUTS_ALL_ON}} ở trên danh sách bật mọi phím cùng lúc.",
-        "Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`."
-    ],
+    howTo          : "Cách dùng",
+    result         : "Kết quả",
+    use            : "Dùng để",
+    typeInEnglish  : "Smart Mark đang để tiếng Anh thì gõ:",
+    fasterKey      : "* Có phím nhanh hơn: `{key}`, đang tắt sẵn.",
+    fasterKeyHow   : "Bật lên: `Ctrl + Alt + ,` > {{label:UI_SECTION_SHORTCUTS}} > tick ô \"{command}\".",
+    install        : "[Thêm Smart Mark vào Chrome]({url}), miễn phí.",
     keysOffSince   : "Cần Smart Mark {version} trở lên.",
     keysOffAlt     : "Các dòng cần tick trong Options, mục Phím tắt",
-    keysOffShort   : "Phím tắt sẵn: bật trong Options > {{ui:UI_SECTION_SHORTCUTS}}.",
+    keysOffShort   : "* Phím mặc định tắt, bật trong Options > {{ui:UI_SECTION_SHORTCUTS}}.",
     groups         : {
         mark     : "Đánh dấu",
         explain  : "Giải thích",
         capture  : "Chụp và xuất",
         manage   : "Quản lý marker",
         customize: "Tùy biến"
-    },
-    nav            : {
-        "mark-text"         : "Chữ đã bôi đen",
-        "edit-mode"         : "Chế độ Edit",
-        "labels-notes-steps": "Nhãn và số bước",
-        "marker-palette"    : "Màu marker",
-        "screenshot-export" : "Chụp màn hình",
-        "crop-clipboard"    : "Crop và clipboard",
-        "guide-export"      : "Xuất hướng dẫn",
-        "keep-and-auto-mark": "Giữ lại và tự đánh dấu",
-        "record-mode"       : "Chế độ Record",
-        "custom-shortcuts"  : "Phím tắt",
-        "site-control"      : "Tắt theo site"
     },
     addToChrome    : "Thêm vào Chrome",
     feedback: "Góp ý",
@@ -237,7 +193,7 @@ export const FEATURES_VI = {
                     "3. Rê sang phần tử thứ hai. Viền cam cho thấy khoảng sẽ được đánh dấu.",
                     "4. Bấm phần tử thứ hai. Marker giờ phủ vùng từ góc trên trái của phần tử một tới góc dưới phải của phần tử hai.",
                     "5. Đổi ý sau lần bấm đầu? Nhấn `Alt + Q` lần nữa, hoặc `Esc`, để hủy.",
-                    "6. Nhấn `Esc` để thoát khi xong."
+                    "6. Có marker rồi thì chế độ Merge tự tắt. Nhấn `Alt + Q` lần nữa để làm marker khác."
                 ]
             },
             {
@@ -470,7 +426,7 @@ export const FEATURES_VI = {
                 lines: [
                     "1. Rê chuột lên một marker rồi nhấn `Alt + M`. Một ô văn bản mở ra dưới góc trên bên phải của marker.",
                     "2. Gõ tối đa 500 ký tự. `Enter` xuống dòng; `Ctrl + Enter` hoặc click ra ngoài để giữ ghi chú; `Esc` bỏ phần đang sửa. Giữ lại một ghi chú rỗng thì ghi chú bị xóa.",
-                    "3. Marker có ghi chú hiện một huy hiệu tròn nhỏ ở góc trên bên phải. Rê chuột lên huy hiệu để đọc ghi chú, click để sửa.",
+                    "3. Marker có ghi chú hiện một ô nhỏ có chữ `i` ở góc trên bên phải. Rê chuột lên ô đó để đọc ghi chú, click để sửa.",
                     "4. Ghi chú không được vẽ vào ảnh chụp màn hình; nó đi vào bản xuất hướng dẫn (xem Xuất hướng dẫn từng bước)."
                 ]
             },
@@ -496,7 +452,7 @@ export const FEATURES_VI = {
                 lines: [
                     "- Nhãn, ghi chú và số thuộc về marker: chúng được lưu trong ô và profile, và hoàn tác, làm lại, xóa tác động lên chúng cùng marker. Sửa một nhãn là một bước hoàn tác.",
                     "- Nhãn và số được vẽ vào ảnh chụp màn hình; ghi chú thì không.",
-                    "- Đổi màu marker bằng `Alt + P` (xem Bảng màu marker): nhãn và huy hiệu bước mới sẽ lấy màu đó."
+                    "- Đổi màu marker bằng `Alt + P` (xem Màu marker): nhãn và huy hiệu bước mới sẽ lấy màu đó."
                 ]
             }
         ],
@@ -623,7 +579,7 @@ export const FEATURES_VI = {
                 heading: "Mẹo",
                 lines: [
                     "- Bảng màu đặt cùng thiết lập {{ui:UI_MARKER_COLOR_LABEL}} với bộ chọn màu, nên Options, popup và profile của bạn luôn khớp nhau.",
-                    "- Mỗi chế độ đánh dấu vẫn có thể có màu riêng: xem Màu marker."
+                    "- Mỗi chế độ đánh dấu vẫn có thể có màu riêng: Options > {{ui:UI_SECTION_COLORS}}."
                 ]
             }
         ],
@@ -718,7 +674,7 @@ export const FEATURES_VI = {
     "keep-and-auto-mark": {
         title  : "Bám theo, giữ lại và tự đánh dấu",
         summary: "Cho marker bám theo phần tử, giữ lại cho lần sau, hoặc tự đánh dấu lại khi mở trang.",
-        before : ["Đã cài Smart Mark.", "Marker tạo bằng chế độ Element (`Alt + Z`); ba tính năng dưới đây dùng tốt nhất với loại marker đó."],
+        before : ["Đã cài Smart Mark.", "Marker tạo bằng chế độ Element (`Alt + Z`)."],
         sections: [
             {
                 heading: "Bám theo phần tử",
@@ -1376,3 +1332,256 @@ export const FEATURES_VI = {
         shortcutDescs: ["mở trang Options, nơi có mục {{ui:UI_SECTION_DIAGNOSTICS}}"]
     }
 };
+
+/** A step that runs a command from the command search. */
+const search = (words) => `Bấm \`Alt + Y\`. Ô tìm lệnh hiện ra. Gõ "${words}", bấm \`Enter\`.`;
+
+/** Vietnamese of QUICK_GUIDES (.agents/scripts/feature-demos.config.mjs); same fields. */
+export const QUICK_VI = Object.freeze({
+    "element-marking": {
+        title: "Chế độ Element", search: "Đánh dấu phần tử trên trang web"
+        , lead: "Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện quanh nó."
+        , steps: ["Bấm `Alt + Z`.", "Trỏ vào thứ bạn muốn, bấm chuột. Khung đỏ hiện ra.", "Bấm `Esc` để dừng. Khung vẫn còn."]
+        , result: "Khung đỏ nằm quanh thứ bạn chọn.", use: "chỉ cho người khác phải bấm nút nào."
+    }
+    , "free-draw": {
+        title: "Chế độ Free Draw", search: "Vẽ khung lên trang web"
+        , lead: "Kéo chuột để vẽ khung đỏ ở bất kỳ đâu, kể cả bên trong một tấm ảnh."
+        , steps: ["Bấm `Alt + X`.", "Giữ chuột ở một góc, kéo sang góc đối diện, rồi thả. Khung đỏ hiện ra.", "Bấm `Esc` để dừng. Khung vẫn còn."]
+        , result: "Khung đỏ nằm đúng chỗ bạn vẽ.", use: "khoanh mấy lát chanh trong ảnh tô phở."
+    }
+    , "element-merge": {
+        title: "Chế độ Merge", search: "Đánh dấu một vùng trên trang web"
+        , lead: "Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm."
+        , steps: ["Bấm `Alt + Q`.", "Bấm thứ đầu tiên, rồi bấm thứ cuối cùng. 1 khung đỏ bao hết từ đầu đến cuối.", "Chế độ tự tắt. Muốn khoanh nhóm khác thì bấm `Alt + Q` lần nữa."]
+        , result: "1 khung đỏ quanh cả nhóm.", use: "khoanh 2 ứng dụng cạnh nhau trong một danh sách nhiều ô."
+    }
+    , "image-marking": {
+        title: "Chế độ Image", search: "Tự tìm và đánh dấu các khối trên trang web"
+        , lead: "Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn."
+        , steps: ["Bấm `Alt + S`. Trang tự cuộn vài giây để quét, rồi khung hiện quanh các ô.", "Bấm vào ô bạn muốn, hoặc gõ phím mà Smart Mark ghi ở góc ô đó.", "Bấm `Esc` để dừng. Chỉ ô bạn chọn còn khung đỏ."]
+        , result: "Khung đỏ ôm đúng ô, không cần kéo chuột.", use: "khoanh 1 phím trong ảnh bàn phím điện thoại."
+    }
+    , "hide-layer": {
+        title: "Chế độ Hide Layer", search: "Ẩn banner, popup che trang web"
+        , lead: "Thứ gì che mất trang web thì bấm 1 cái là ẩn."
+        , steps: ["Bấm `Alt + A`.", "Trỏ vào thứ đang che. Khung đỏ hiện quanh nó. Bấm chuột là ẩn. Còn lớp nào che thì bấm tiếp.", "Bấm `Esc` để dừng. Muốn hiện lại thì bấm `Ctrl + Shift + Alt + A`."]
+        , result: "Thứ đó biến mất, bạn thấy phần nằm dưới.", use: "ẩn thông báo che giữa trang trước khi chụp màn hình."
+    }
+    , "mark-text": {
+        title: "Đánh dấu chữ: khung bao", nav: "Chữ: khung bao", search: "Khoanh chữ trên trang web"
+        , lead: "Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó."
+        , steps: ["Giữ chuột, kéo qua đoạn chữ để bôi đen.", "Bấm chuột phải lên chữ, mở `Smart Mark`.", "Chọn `Đánh dấu chữ: khung bao`. Khung đỏ hiện ra."]
+        , result: "Khung đỏ quanh đúng đoạn chữ bạn chọn.", use: "chỉ người khác đọc đúng câu cần đọc."
+    }
+    , "highlight-text": {
+        title: "Đánh dấu chữ: tô từng dòng", nav: "Chữ: tô từng dòng", search: "Highlight chữ trên trang web"
+        , lead: "Bôi đen một đoạn chữ, từng dòng được tô vàng như dùng bút highlight."
+        , steps: ["Giữ chuột, kéo qua đoạn chữ để bôi đen.", "Bấm chuột phải lên chữ, mở `Smart Mark`.", "Chọn `Đánh dấu chữ: tô từng dòng`. Chữ được tô vàng."]
+        , result: "Mỗi dòng có một dải màu vàng.", use: "tô câu quan trọng trong một bài dài."
+    }
+    , "arrow-mode": {
+        title: "Chế độ Arrow", search: "Vẽ mũi tên lên trang web"
+        , lead: "Kéo chuột để vẽ mũi tên chỉ vào đúng chỗ trên trang web."
+        , steps: [search("arrow"), "Giữ chuột ở chỗ bắt đầu, kéo tới chỗ cần chỉ, rồi thả. Mũi tên hiện ra.", "Bấm `Esc` để dừng. Mũi tên vẫn còn."]
+        , result: "Mũi tên nằm trên trang, chỉ đúng chỗ.", use: "chỉ một nơi trên ảnh Trái Đất."
+    }
+    , "redact-mode": {
+        title: "Chế độ Redact", search: "Làm mờ thông tin trên trang web"
+        , lead: "Kéo chuột lên thông tin riêng tư, chỗ đó bị làm mờ."
+        , steps: [search("redact"), "Giữ chuột, kéo phủ lên chỗ cần che, rồi thả. Chỗ đó mờ đi.", "Bấm `Esc` để dừng. Chỗ che vẫn còn."]
+        , result: "Chỗ đó mờ ngay trên trang, ảnh chụp ra cũng mờ.", use: "che cột email trước khi gửi ảnh cho người khác."
+    }
+    , "edit-mode": {
+        title: "Chế độ Edit", search: "Di chuyển, đổi cỡ marker trên trang web"
+        , lead: "Khung đỏ bị lệch thì kéo lại cho đúng, không phải vẽ lại."
+        , steps: [search("chế độ edit"), "Giữ chuột vào khung đỏ, kéo tới đúng chỗ. Kéo ô vuông nhỏ ở cạnh để đổi cỡ.", "Bấm `Esc` để dừng."]
+        , result: "Khung đỏ nằm vừa đúng chỗ.", use: "chỉnh lại khung vẽ vội bên cạnh một nút bấm."
+    }
+    , "step-numbers": {
+        title: "Số bước", search: "Đánh số từng bước trên trang web"
+        , lead: "Khoanh đến đâu, khung đỏ tự có số 1, 2, 3 đến đó."
+        , steps: [search("số bước"), "Bấm `Alt + Z`, rồi bấm lần lượt từng thứ. Số 1, 2, 3 hiện theo thứ tự.", "Bấm `Esc` để dừng. Số vẫn còn. Muốn tắt đánh số thì làm lại bước 1."]
+        , result: "Mỗi khung đỏ có một số.", use: "chỉ người khác bấm theo từng bước để mua một cuốn sách."
+    }
+    , labels: {
+        title: "Nhãn", search: "Viết chữ lên trang web"
+        , lead: "Viết vài chữ ngay trên khung đỏ, để nói chỗ đó là gì."
+        , steps: ["Bấm `Alt + Z`, bấm vào chỗ cần chỉ, bấm `Esc`. Để chuột trên khung đỏ.", search("viết nhãn"), "Gõ chữ của bạn, bấm `Enter`. Chữ hiện trên khung."]
+        , result: "Khung đỏ có chữ của bạn.", use: "ghi \"Chọn sách\" lên cuốn sách cần chọn."
+    }
+    , notes: {
+        title: "Ghi chú", search: "Thêm ghi chú lên trang web"
+        , lead: "Gắn lời giải thích dài vào khung đỏ, bấm vào là mở ra đọc."
+        , steps: ["Bấm `Alt + Z`, bấm vào chỗ cần chỉ, bấm `Esc`. Để chuột trên khung đỏ.", search("ghi chú"), "Gõ lời giải thích, bấm `Ctrl + Enter`. Chữ `i` nhỏ hiện ở góc khung."]
+        , result: "Bấm vào chữ `i` nhỏ là ghi chú mở ra.", use: "giải thích thêm mà trang vẫn gọn."
+    }
+    , "marker-palette": {
+        title: "Màu marker", search: "Đổi màu marker trên trang web"
+        , lead: "Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý."
+        , steps: ["Bấm `Alt + Z`, bấm vào thứ đầu tiên, bấm `Esc`. Khung màu đỏ.", `${search("màu marker")} Khung vẽ sau sẽ có màu cam. Làm lại bước này là có màu khác nữa.`, "Bấm `Alt + Z`, bấm vào thứ tiếp theo, bấm `Esc`. Khung có màu mới."]
+        , result: "Khung mới có màu mới, khung cũ giữ màu cũ.", use: "đỏ cho việc gấp, cam cho việc hôm nay."
+    }
+    , "marker-shape": {
+        title: "Hình dạng", search: "Đổi hình dạng marker"
+        , lead: "Đổi khung chữ nhật thành hình oval hoặc hình thoi."
+        , steps: ["Bấm `Alt + Z`, trỏ vào thứ bạn muốn.", "Bấm `Alt + O`. Khung thành hình oval. Bấm lần nữa là hình thoi.", "Bấm chuột để đặt khung, rồi bấm `Esc`."]
+        , result: "Khung có hình bạn chọn, và giữ hình đó cho lần sau.", use: "khoanh một vật tròn cho vừa."
+    }
+    , "marker-fit": {
+        title: "Kiểu ôm", search: "Chỉnh marker ôm sát hay rộng"
+        , lead: "Chọn khung oval ôm sát hay chừa rộng quanh thứ bạn khoanh."
+        , steps: ["Bấm `Alt + Z`, trỏ vào thứ bạn muốn. Bấm `Alt + O` tới khi khung thành hình oval.", "Bấm `Alt + W`, mỗi lần một kiểu: sát, vừa, rộng.", "Bấm chuột để đặt khung, rồi bấm `Esc`."]
+        , result: "Khung ôm đúng mức bạn muốn, và giữ vậy cho lần sau.", use: "khoanh biển báo tròn mà không che mất viền."
+    }
+    , "marker-margin": {
+        title: "Lề marker", search: "Nới rộng marker"
+        , lead: "Marker là khung bạn khoanh. Nới khung rộng ra một chút, để không dính sát vào chữ."
+        , steps: ["Bấm `Alt + Z`, trỏ vào thứ bạn muốn.", "Bấm `Alt + =` để nới khung, `Alt + -` để thu lại.", "Bấm chuột để đặt khung, rồi bấm `Esc`."]
+        , result: "Khung có khoảng trống quanh chữ, và giữ vậy cho lần sau.", use: "khoanh một chữ ngắn cho dễ nhìn."
+    }
+    , "corner-radius": {
+        title: "Bo góc", search: "Bo tròn góc marker"
+        , lead: "Bo tròn góc khung, cho hợp với nút hoặc ô có góc tròn."
+        , steps: ["Bấm `Alt + Z`, trỏ vào thứ bạn muốn.", "Bấm `Alt + ]` vài lần cho góc tròn dần, `Alt + [` để vuông lại.", "Bấm chuột để đặt khung, rồi bấm `Esc`."]
+        , result: "Góc khung tròn theo ý bạn, và giữ vậy cho lần sau.", use: "khoanh ô đăng nhập có góc tròn."
+    }
+    , "screenshot-export": {
+        title: "Chụp màn hình kèm marker", nav: "Chụp màn hình", search: "Chụp màn hình trang web kèm marker"
+        , lead: "Khoanh đỏ chỗ cần chỉ trên trang web, rồi lưu trang thành ảnh để gửi người khác."
+        , steps: ["Bấm `Alt + Z`, bấm vào chỗ cần chỉ. Khung đỏ hiện ra. Bấm `Esc`, khung vẫn còn.", search("xuất ảnh"), "Bấm `Ctrl + J` để xem file vừa tải. Bấm vào ảnh để mở."]
+        , result: "1 ảnh PNG của cả trang, có sẵn khung đỏ.", use: "gửi ảnh chỗ lỗi cho người sửa, nhìn là biết ngay."
+    }
+    , "capture-delay": {
+        title: "Độ trễ khi chụp", search: "Hẹn giờ chụp màn hình trang web"
+        , lead: "Chờ vài giây rồi mới chụp, để bạn kịp mở menu."
+        , steps: ["Bấm `Ctrl + Alt + ,` để mở Options. Mở mục {{label:UI_SECTION_CAPTURE_EXPORT}}, chọn {{label:UI_CAPTURE_DELAY_LABEL}} là {{label:UI_CAPTURE_DELAY_5}}.", `Về lại trang. ${search("xuất ảnh")}`, "Mở menu trong lúc đếm ngược. Hết giờ là chụp. Bấm `Ctrl + J`, rồi bấm vào ảnh để mở."]
+        , result: "Ảnh có cả menu đang mở.", use: "chụp một menu tự đóng khi bạn bấm chỗ khác."
+    }
+    , "copy-screenshot": {
+        title: "Chép ảnh chụp kèm marker", nav: "Chép ảnh chụp", search: "Copy ảnh chụp trang web"
+        , lead: "Chụp trang có khung đỏ, rồi dán thẳng vào chat, tài liệu hay bảng vẽ."
+        , steps: ["Bấm `Alt + Z`, bấm vào chỗ cần chỉ, bấm `Esc`.", search("chép ảnh"), "Sang chỗ cần dán, bấm `Ctrl + V`. Ảnh hiện ra."]
+        , result: "Ảnh nằm ngay chỗ bạn dán, không phải tìm file.", use: "gửi nhanh ảnh chỗ sai vào nhóm chat."
+    }
+    , "crop-mode": {
+        title: "Chế độ Crop", search: "Chụp một vùng trang web"
+        , lead: "Kéo một khung, chỉ phần trong khung được chụp."
+        , steps: [search("crop"), "Giữ chuột, kéo quanh phần cần chụp, rồi thả. Ảnh tự tải về.", "Bấm `Ctrl + J` để xem file vừa tải. Bấm vào ảnh để mở."]
+        , result: "1 ảnh PNG chỉ có phần bạn chọn.", use: "lấy riêng tấm hình con chim trong một bài viết."
+    }
+    , "guide-export": {
+        title: "Xuất hướng dẫn từng bước", nav: "Xuất hướng dẫn", search: "Tạo hướng dẫn từng bước từ trang web"
+        , lead: "Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình."
+        , steps: [`${search("số bước")} Rồi bấm \`Alt + Z\`, bấm lần lượt từng thứ, bấm \`Esc\`.`, `${search("xuất hướng dẫn")} File ZIP tự tải về.`, "Bấm `Ctrl + J`, mở file ZIP, bấm giải nén. Mở `guide.md` bằng [VS Code](https://code.visualstudio.com/), một phần mềm miễn phí, rồi bấm `Ctrl + Shift + V` để thấy hình."]
+        , result: "1 bài hướng dẫn, bước nào cũng có hình.", use: "chỉ người khác cách đặt mua sách."
+    }
+    , "copy-locator": {
+        title: "Chép locator", search: "Copy locator Playwright, CSS, XPath"
+        , lead: "Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động."
+        , steps: ["Trỏ chuột vào chỗ bạn muốn.", search("locator"), "Mở bài test, bấm `Ctrl + V`. Dòng code hiện ra."]
+        , result: "1 dòng code, ví dụ `await expect(page.getByTestId('todo-title')).toBeVisible();`", use: "cho máy tự kiểm tra một dòng có hiện trên trang hay không."
+    }
+    , "record-mode": {
+        title: "Chế độ Record", search: "Ghi thao tác trên trang web"
+        , lead: "Smart Mark ghi lại từng lần bạn bấm trên trang, đánh số 1, 2, 3."
+        , steps: [search("chế độ record"), "Dùng trang như bình thường. Mỗi lần bấm hoặc gõ là một bước có số.", "Bấm `Esc` để dừng ghi. Các số vẫn còn."]
+        , result: "Các bước nằm trên trang theo thứ tự. Muốn lấy ra file thì xem {{page:test-file}}.", use: "ghi lại cách chỉnh chữ to và nền tối của một trang."
+    }
+    , "test-file": {
+        title: "Xuất các bước đã ghi thành file test", nav: "Xuất file test", search: "Ghi thao tác thành test Playwright"
+        , lead: "Biến các bước vừa ghi thành file cho Playwright, công cụ tự bấm trên trang web thay bạn."
+        , steps: ["Ghi các bước bằng {{page:record-mode}}. Bấm `Esc`, rồi bấm vào chỗ trống trên trang.", `${search("đã ghi")} File ZIP tự tải về.`, "Bấm `Ctrl + J`, giải nén, chép `recording.spec.ts` vào thư mục test. Chạy `npx playwright test recording.spec.ts --headed`."]
+        , result: "Máy tự mở trang và làm lại đúng các bước. Chữ bạn gõ được thay bằng `<value>`, điền lại trước khi chạy.", use: "kiểm tra lại một trang nhiều lần mà không phải tự bấm."
+    }
+    , "import-recording": {
+        title: "Nhập tệp bản ghi", nav: "Nhập bản ghi", search: "Xem lại các bước đã ghi trên trang web"
+        , lead: "Đồng nghiệp ghi lại các bước trên một trang web rồi gửi file cho bạn. Mở file đó, trang hiện số ở từng chỗ cần bấm."
+        , steps: ["Giải nén file ZIP bạn nhận được. Mở đúng trang web mà người gửi đã ghi.", `${search("nhập tệp")} Chọn file \`recording.json\`.`, "Bấm lần lượt theo số, từ 1 trở đi."]
+        , result: "Mỗi bước có một số, nằm ngay chỗ cần bấm.", use: "làm theo đồng nghiệp mà không phải hỏi lại từng bước."
+    }
+    , "save-baseline": {
+        title: "Lưu ảnh chuẩn cho vùng của một marker", nav: "Lưu ảnh chuẩn", search: "Lưu ảnh một vùng trang web để so sánh"
+        , lead: "Marker là khung bạn khoanh. Ảnh chuẩn là ảnh chụp chỗ đó khi nó còn đúng, để sau này xem có gì đổi."
+        , steps: ["Bấm `Alt + Z`, bấm vào chỗ cần theo dõi, bấm `Esc`. Để chuột trên khung đỏ.", search("lưu ảnh chuẩn"), "Khi trang đã đổi, so với ảnh này bằng {{page:visual-compare}}."]
+        , result: "1 ảnh để so, chỉ lưu trên máy này. Khi so thì để cùng mức zoom và cùng cỡ cửa sổ.", use: "lưu một chỗ trước khi sửa trang, sửa xong thì so lại."
+    }
+    , "visual-compare": {
+        title: "So sánh trực quan", search: "Xem trang web có gì đổi"
+        , lead: "So trang bây giờ với ảnh đã lưu, chỗ nào đổi thì được tô hồng."
+        , steps: ["Lưu ảnh trước bằng {{page:save-baseline}}.", "Khi trang đã đổi, trỏ chuột vào khung đỏ đó. Nếu đã tải lại trang thì khoanh lại trước: bấm `Alt + Z`, bấm vào đúng chỗ cũ, bấm `Esc`.", `${search("so sánh")} Chỗ đổi được tô hồng.`]
+        , result: "Thấy ngay chỗ nào đổi, kèm số phần trăm.", use: "sửa trang xong, xem có chỗ nào đổi ngoài ý muốn."
+    }
+    , undo: {
+        title: "Hoàn tác", search: "Hoàn tác marker"
+        , lead: "Khoanh nhầm thì bấm `Ctrl + Z` là khung mất."
+        , steps: ["Bạn vừa khoanh nhầm một chỗ.", "Bấm `Ctrl + Z`. Khung vừa làm mất đi.", "Bấm thêm để lùi tiếp từng bước."]
+        , result: "Trang về lại như trước lúc nhầm.", use: "sửa ngay khi khoanh nhầm lúc đang trình bày."
+    }
+    , redo: {
+        title: "Làm lại", search: "Làm lại marker vừa hoàn tác"
+        , lead: "Lỡ hoàn tác quá tay thì lấy lại khung vừa mất."
+        , steps: ["Bạn vừa bấm `Ctrl + Z` quá tay, mất cả khung cần giữ.", "Bấm `Ctrl + Y`. Khung vừa mất hiện lại.", "Bấm thêm để lấy lại từng khung."]
+        , result: "Khung đỏ về đúng chỗ cũ.", use: "lấy lại khung mà không phải khoanh lại."
+    }
+    , "remove-marker": {
+        title: "Xóa marker", nav: "Xóa 1 marker", search: "Xóa một marker trên trang web"
+        , lead: "Marker là khung bạn khoanh. Bấm vào khung nào thì chỉ khung đó mất."
+        , steps: ["Bấm `Ctrl + Shift + D`.", "Bấm vào khung muốn xóa. Khung đó mất, các khung khác vẫn còn.", "Bấm `Esc` để dừng."]
+        , result: "Chỉ còn những khung bạn cần.", use: "bỏ 1 khung thừa, giữ các khung còn lại."
+    }
+    , "remove-all": {
+        title: "Xóa mọi marker trên trang", nav: "Xóa mọi marker", search: "Xóa mọi marker trên trang web"
+        , lead: "Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết."
+        , steps: ["Trên trang đang có nhiều khung đỏ.", "Bấm `Ctrl + Shift + Alt + D`. Mọi khung mất, trang web vẫn như cũ.", "Lỡ tay thì bấm `Ctrl + Z` để lấy lại."]
+        , result: "Trang không còn khung nào.", use: "dọn trang để khoanh lại từ đầu."
+    }
+    , "save-layout": {
+        title: "Lưu bố cục", search: "Save marker trên trang web"
+        , lead: "Lưu các khung đỏ đang có trên trang, lần sau mở ra dùng tiếp."
+        , steps: ["Bấm `Alt + Z`, bấm vào từng chỗ cần khoanh, bấm `Esc`. Rồi bấm `Ctrl + Shift + Alt + 1` để lưu vào ô số 1.", "Muốn xem các ô đã lưu thì bấm `Ctrl + Alt + ,`, mở mục {{label:UI_SECTION_SLOTS}}.", "Bộ khung khác thì dùng số khác, từ `0` đến `9`. Lần sau lấy ra bằng {{page:load-layout}}."]
+        , result: "Đóng trang rồi các khung vẫn còn trong ô.", use: "chuẩn bị sẵn các khung trước buổi trình bày."
+    }
+    , "load-layout": {
+        title: "Nạp bố cục", search: "Load lại marker đã save"
+        , lead: "Lấy lại các khung đỏ đã lưu, không phải khoanh lại."
+        , steps: ["Mở lại trang web lúc trước.", "Bấm `Alt + 1` để lấy ô số 1. Các khung hiện lại.", "Ô khác thì bấm số khác, từ `0` đến `9`."]
+        , result: "Các khung như lúc bạn lưu. Khung đang có trên trang được thay bằng các khung này.", use: "trình bày cùng một trang nhiều lần."
+    }
+    , "follow-element": {
+        title: "Bám theo phần tử", search: "Marker bám theo phần tử trên trang web"
+        , lead: "Trang thay đổi thì khung đỏ chạy theo, không bị lệch."
+        , steps: ["Bấm `Ctrl + Alt + ,` để mở Options, mở mục {{label:UI_SECTION_BEHAVIOR}}.", "Tick ô {{label:UI_FOLLOW_ELEMENT_LABEL}}.", "Về lại trang. Bấm `Alt + Z`, bấm vào chỗ cần khoanh, bấm `Esc`. Chỗ đó chạy đi đâu, khung chạy theo đó."]
+        , result: "Khung luôn nằm đúng chỗ.", use: "khoanh dòng đếm ở cuối danh sách việc, thêm việc mới thì khung chạy theo."
+    }
+    , "keep-markers": {
+        title: "Giữ marker theo trang", search: "Giữ marker sau khi tải lại trang"
+        , lead: "Marker là khung bạn khoanh. Tải lại trang, khung vẫn còn."
+        , steps: ["Bấm `Ctrl + Alt + ,` để mở Options, mở mục {{label:UI_SECTION_SLOTS}}.", "Tick ô {{label:UI_PAGE_AUTOSAVE_LABEL}}.", "Về lại trang. Bấm `Alt + Z`, bấm vào chỗ cần khoanh, bấm `Esc`. Tải lại trang, khung vẫn còn."]
+        , result: "Mở lại đúng trang đó là thấy khung cũ. Chỉ lưu trên máy này.", use: "đọc dở một trang dài, mai mở ra đọc tiếp."
+    }
+    , "auto-mark": {
+        title: "Quy tắc tự đánh dấu", nav: "Tự đánh dấu", search: "Tự đánh dấu lại mỗi khi mở trang web"
+        , lead: "Khoanh 1 lần, lần sau mở trang là khung tự hiện."
+        , steps: ["Bấm `Alt + Z`, bấm vào thứ bạn xem mỗi ngày, bấm `Esc`.", search("quy tắc"), "Tải lại trang. Khung tự hiện ra."]
+        , result: "Lần nào mở trang cũng có sẵn khung.", use: "khoanh sẵn giá một cuốn sách bạn xem mỗi ngày."
+    }
+    , "site-control": {
+        title: "Quyền theo trang", search: "Tắt Smart Mark trên trang web bạn chọn"
+        , lead: "Trang web nào có phím trùng thì tắt Smart Mark ở riêng trang đó."
+        , steps: ["Bấm `Ctrl + Alt + ,` để mở Options, mở mục {{label:UI_SECTION_SITES}}.", "Gõ tên miền của trang, ví dụ `excalidraw.com`, bấm {{label:LABEL_SITES_ADD}}.", "Quay lại trang web đó. Các phím chạy như khi chưa cài Smart Mark."]
+        , result: "Smart Mark tắt ở trang đó, trang khác vẫn dùng bình thường.", use: "tắt trên bảng vẽ Excalidraw, nơi `Alt + Z` là phím ẩn các nút."
+    }
+    , "command-palette": {
+        title: "Tìm lệnh", search: "Tìm mọi lệnh bằng Alt+Y"
+        , lead: "Quên phím thì gõ tên lệnh, Smart Mark làm ngay."
+        , steps: ["Bấm `Alt + Y`. Ô tìm lệnh hiện ra.", "Gõ tên lệnh, chỉ cần một phần. Ví dụ gõ \"Free Draw\".", "Bấm `Enter` để chạy. Với Free Draw thì giờ kéo chuột để vẽ khung, xong bấm `Esc`."]
+        , result: "Lệnh chạy ngay, không cần nhớ phím.", use: "vẽ khung khi quên phím `Alt + X`."
+    }
+    , "custom-shortcuts": {
+        title: "Phím tắt", search: "Đổi phím tắt"
+        , lead: "Đổi phím cho dễ bấm, hoặc bật phím đang tắt."
+        , steps: ["Bấm `Ctrl + Alt + ,` để mở Options, mở mục {{label:UI_SECTION_SHORTCUTS}}.", "Bấm {{label:LABEL_SHORTCUT_EDIT}} ở dòng bạn muốn, rồi bấm phím mới.", "Bấm {{label:LABEL_CAPTURE_SAVE}}. Dòng nào đang tắt thì tick ô ở đầu dòng để bật."]
+        , result: "Phím mới dùng được ngay.", use: "đổi phím của chế độ Merge từ `Alt + Q` thành `Alt + K` cho dễ bấm."
+    }
+});

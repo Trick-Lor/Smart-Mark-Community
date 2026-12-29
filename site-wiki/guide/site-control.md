@@ -1,30 +1,31 @@
 ---
-title: "Turn it off on the sites you choose"
-description: "Turn Smart Mark off on the sites you choose. Shortcuts pause while you type. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+title: "Turn Smart Mark off on the sites you choose"
+description: "A web page needs the same keys? Turn Smart Mark off on that site only. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
-# Typing and Site Access
+# Site Access
 
-Turn Smart Mark off on the sites you choose. Shortcuts pause while you type.
+A web page needs the same keys? Turn Smart Mark off on that site only.
 
-::: info
-Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/site-control-before.en.jpg" alt="Typing and Site Access - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/site-control-after.en.jpg" alt="Typing and Site Access - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/site-control.en.mp4" poster="/media/site-control-before.en.jpg" width="1280" height="720" aria-label="Site Access" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/site-control.en.mp4" poster="/media/site-control-before.en.jpg" width="1280" height="720" aria-label="Typing and Site Access" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Ctrl + Alt + ,` to open Options, open `Site Access`.
+2. Type the name of the site, for example `excalidraw.com`, click `Add`.
+3. Go back to that site. The keys work as if Smart Mark were not installed.
+
+**You get:** Smart Mark is off on that site and works on all others.
+
+**Use it to:** switch it off on the drawing board Excalidraw, where `Alt + Z` hides the buttons.
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
@@ -33,9 +34,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
-
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

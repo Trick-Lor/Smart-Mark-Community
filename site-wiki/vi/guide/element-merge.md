@@ -1,26 +1,31 @@
 ---
 title: "Đánh dấu một vùng trên trang web"
-description: "Bấm 2 phần tử, marker bao trọn cả 2. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Merge
 
-Bấm 2 phần tử, marker bao trọn cả 2.
+Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm.
 
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/element-merge-before.vi.jpg" alt="Chế độ Merge - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/element-merge-after.vi.jpg" alt="Chế độ Merge - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/element-merge.vi.mp4" poster="/media/element-merge-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Merge" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/element-merge.vi.mp4" poster="/media/element-merge-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Merge" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + Q`.
+2. Bấm thứ đầu tiên, rồi bấm thứ cuối cùng. 1 khung đỏ bao hết từ đầu đến cuối.
+3. Chế độ tự tắt. Muốn khoanh nhóm khác thì bấm `Alt + Q` lần nữa.
+
+**Kết quả:** 1 khung đỏ quanh cả nhóm.
+
+**Dùng để:** khoanh 2 ứng dụng cạnh nhau trong một danh sách nhiều ô.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -30,10 +35,6 @@ Bấm 2 phần tử, marker bao trọn cả 2.
 | `Esc` | thoát chế độ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
-
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
 
 ### Trước khi bắt đầu
 
@@ -47,7 +48,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 3. Rê sang phần tử thứ hai. Viền cam cho thấy khoảng sẽ được đánh dấu.
 4. Bấm phần tử thứ hai. Marker giờ phủ vùng từ góc trên trái của phần tử một tới góc dưới phải của phần tử hai.
 5. Đổi ý sau lần bấm đầu? Nhấn `Alt + Q` lần nữa, hoặc `Esc`, để hủy.
-6. Nhấn `Esc` để thoát khi xong.
+6. Có marker rồi thì chế độ Merge tự tắt. Nhấn `Alt + Q` lần nữa để làm marker khác.
 
 ### Điều chỉnh (tùy chọn)
 

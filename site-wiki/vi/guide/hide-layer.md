@@ -1,30 +1,31 @@
 ---
 title: "Ẩn banner, popup che trang web"
-description: "Banner che mất trang? Bấm 1 cái là ẩn. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Thứ gì che mất trang web thì bấm 1 cái là ẩn. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Hide Layer
 
-Banner che mất trang? Bấm 1 cái là ẩn.
+Thứ gì che mất trang web thì bấm 1 cái là ẩn.
 
-::: info
-Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng này sẽ đến trong lần cập nhật kế tiếp trên Chrome Web Store.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/hide-layer-before.vi.jpg" alt="Chế độ Hide Layer - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/hide-layer-after.vi.jpg" alt="Chế độ Hide Layer - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/hide-layer.vi.mp4" poster="/media/hide-layer-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Hide Layer" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/hide-layer.vi.mp4" poster="/media/hide-layer-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Hide Layer" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + A`.
+2. Trỏ vào thứ đang che. Khung đỏ hiện quanh nó. Bấm chuột là ẩn. Còn lớp nào che thì bấm tiếp.
+3. Bấm `Esc` để dừng. Muốn hiện lại thì bấm `Ctrl + Shift + Alt + A`.
+
+**Kết quả:** Thứ đó biến mất, bạn thấy phần nằm dưới.
+
+**Dùng để:** ẩn thông báo che giữa trang trước khi chụp màn hình.
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
@@ -35,9 +36,7 @@ Có từ Smart Mark 1.1.0. Nếu bản bạn đang cài cũ hơn, tính năng n�
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
-
-::: details Mở hướng dẫn đầy đủ
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

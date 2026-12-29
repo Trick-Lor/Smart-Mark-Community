@@ -1,47 +1,47 @@
 ---
 title: "Chụp màn hình trang web kèm marker"
-description: "Chụp trang kèm marker, tải về thành ảnh PNG. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Khoanh đỏ chỗ cần chỉ trên trang web, rồi lưu trang thành ảnh để gửi người khác. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chụp màn hình kèm marker
 
-Chụp trang kèm marker, tải về thành ảnh PNG.
+Khoanh đỏ chỗ cần chỉ trên trang web, rồi lưu trang thành ảnh để gửi người khác.
 
-::: warning Phím tắt sẵn
-1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở trên danh sách bật mọi phím cùng lúc.
-
-![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/screenshot-export.vi.png)
-
-Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
-
-Cần Smart Mark 1.1.0 trở lên.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/screenshot-export-before.vi.jpg" alt="Chụp màn hình kèm marker - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/screenshot-export-after.vi.jpg" alt="Chụp màn hình kèm marker - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/screenshot-export.vi.mp4" poster="/media/screenshot-export-before.vi.jpg" width="1280" height="720" aria-label="Chụp màn hình kèm marker" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/screenshot-export.vi.mp4" poster="/media/screenshot-export-before.vi.jpg" width="1280" height="720" aria-label="Chụp màn hình kèm marker" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + Z`, bấm vào chỗ cần chỉ. Khung đỏ hiện ra. Bấm `Esc`, khung vẫn còn.
+2. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "xuất ảnh", bấm `Enter`.
+3. Bấm `Ctrl + J` để xem file vừa tải. Bấm vào ảnh để mở.
+
+**Kết quả:** 1 ảnh PNG của cả trang, có sẵn khung đỏ.
+
+**Dùng để:** gửi ảnh chỗ lỗi cho người sửa, nhìn là biết ngay.
+
+::: warning * Có phím nhanh hơn: `Ctrl + Shift + Alt + S`, đang tắt sẵn.
+Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Xuất ảnh chụp kèm marker".
+:::
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
+| `Ctrl + Shift + Alt + S` * | tải về ảnh PNG của trang kèm các marker |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
+![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/screenshot-export.vi.png)
 
-::: details Mở hướng dẫn đầy đủ
+Smart Mark đang để tiếng Anh thì gõ: "export screenshot".
+
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

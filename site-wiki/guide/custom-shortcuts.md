@@ -1,26 +1,31 @@
 ---
 title: "Change the keyboard shortcuts"
-description: "Change or switch off any shortcut in Options. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Change a key to one that is easier, or switch on a key that is off. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
-# Custom Shortcuts
+# Shortcuts
 
-Change or switch off any shortcut in Options.
+Change a key to one that is easier, or switch on a key that is off.
 
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/custom-shortcuts-before.en.jpg" alt="Custom Shortcuts - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/custom-shortcuts-after.en.jpg" alt="Custom Shortcuts - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/custom-shortcuts.en.mp4" poster="/media/custom-shortcuts-before.en.jpg" width="1280" height="720" aria-label="Shortcuts" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/custom-shortcuts.en.mp4" poster="/media/custom-shortcuts-before.en.jpg" width="1280" height="720" aria-label="Custom Shortcuts" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Ctrl + Alt + ,` to open Options, open `Keyboard Shortcuts`.
+2. Click `Edit` on the row you want, then press the new keys.
+3. Click `Save`. If a row is off, tick the box in front of it.
+
+**You get:** The new keys work at once.
+
+**Use it to:** change the key of Merge mode from `Alt + Q` to `Alt + K`, which is easier.
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
@@ -28,10 +33,6 @@ Change or switch off any shortcut in Options.
 | `Ctrl + Alt + ,` | open the Options page |
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
-
-## Step by step and tips
-
-::: details Show the full guide
 
 ### Before you start
 

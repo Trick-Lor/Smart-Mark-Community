@@ -1,49 +1,47 @@
 ---
 title: "Làm mờ thông tin trên trang web"
-description: "Kéo chuột để làm mờ hoặc che thông tin riêng tư. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Kéo chuột lên thông tin riêng tư, chỗ đó bị làm mờ. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chế độ Redact
 
-Kéo chuột để làm mờ hoặc che thông tin riêng tư.
+Kéo chuột lên thông tin riêng tư, chỗ đó bị làm mờ.
 
-::: warning Phím tắt sẵn
-1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở trên danh sách bật mọi phím cùng lúc.
-
-![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/redact-mode.vi.png)
-
-Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
-
-Cần Smart Mark 1.1.0 trở lên.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/redact-mode-before.vi.jpg" alt="Chế độ Redact - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/redact-mode-after.vi.jpg" alt="Chế độ Redact - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/redact-mode.vi.mp4" poster="/media/redact-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Redact" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/redact-mode.vi.mp4" poster="/media/redact-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Redact" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "redact", bấm `Enter`.
+2. Giữ chuột, kéo phủ lên chỗ cần che, rồi thả. Chỗ đó mờ đi.
+3. Bấm `Esc` để dừng. Chỗ che vẫn còn.
+
+**Kết quả:** Chỗ đó mờ ngay trên trang, ảnh chụp ra cũng mờ.
+
+**Dùng để:** che cột email trước khi gửi ảnh cho người khác.
+
+::: warning * Có phím nhanh hơn: `Alt + B`, đang tắt sẵn.
+Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Bật / tắt chế độ Redact".
+:::
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + B` | bật / tắt chế độ Redact (kéo để che) |
+| `Alt + B` * | bật / tắt chế độ Redact (kéo để che) |
 | `Ctrl + Shift + X` | bấm để xóa một vùng Redact |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
+![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/redact-mode.vi.png)
 
-::: details Mở hướng dẫn đầy đủ
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

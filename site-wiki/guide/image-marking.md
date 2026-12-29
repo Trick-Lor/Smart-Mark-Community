@@ -1,30 +1,31 @@
 ---
 title: "Find and mark the blocks on a web page"
-description: "Smart Mark finds the blocks on the page, you click one. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Smart Mark finds the boxes in a picture, you only pick one. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Image Mode
 
-Smart Mark finds the blocks on the page, you click one.
+Smart Mark finds the boxes in a picture, you only pick one.
 
-::: info
-Available from Smart Mark 1.1.0. If your installed version is older, this feature arrives with the next Chrome Web Store update.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/image-marking-before.en.jpg" alt="Image Mode - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/image-marking-after.en.jpg" alt="Image Mode - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/image-marking.en.mp4" poster="/media/image-marking-before.en.jpg" width="1280" height="720" aria-label="Image Mode" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/image-marking.en.mp4" poster="/media/image-marking-before.en.jpg" width="1280" height="720" aria-label="Image Mode" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Alt + S`. The page scrolls by itself for a few seconds, then frames show around the boxes.
+2. Click the box you want, or type the key Smart Mark shows on its corner.
+3. Press `Esc` to stop. Only the box you picked stays red.
+
+**You get:** A red box that fits, with no dragging.
+
+**Use it to:** mark 1 key in a picture of a phone keypad.
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
@@ -33,9 +34,7 @@ Available from Smart Mark 1.1.0. If your installed version is older, this featur
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
-
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

@@ -1,49 +1,47 @@
 ---
 title: "Blur private details on a web page"
-description: "Drag to blur or cover private details. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Drag over private details, and that part is blurred. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Redact Mode
 
-Drag to blur or cover private details.
+Drag over private details, and that part is blurred.
 
-::: warning Keys off by default
-1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` above the list switches on every key at once.
-
-![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/redact-mode.en.png)
-
-Or skip the keys: open the command palette (`Alt + Y`), type the tool's name, press `Enter`.
-
-Needs Smart Mark 1.1.0 or later.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/redact-mode-before.en.jpg" alt="Redact Mode - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/redact-mode-after.en.jpg" alt="Redact Mode - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/redact-mode.en.mp4" poster="/media/redact-mode-before.en.jpg" width="1280" height="720" aria-label="Redact Mode" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/redact-mode.en.mp4" poster="/media/redact-mode-before.en.jpg" width="1280" height="720" aria-label="Redact Mode" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Alt + Y`. The command search opens. Type "redact", press `Enter`.
+2. Hold the mouse, drag over what must be covered, let go. It turns blurry.
+3. Press `Esc` to stop. The cover stays.
+
+**You get:** That part is blurred on the page itself, so a picture of it is blurred too.
+
+**Use it to:** cover the email column before you send a picture.
+
+::: warning * There is a faster key: `Alt + B`, off after the install.
+Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Redact mode on / off".
+:::
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + B` | turn Redact mode on or off (drag to cover) |
+| `Alt + B` * | turn Redact mode on or off (drag to cover) |
 | `Ctrl + Shift + X` | click to remove a redaction |
 | `Esc` | drop the drag in progress and leave the mode |
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
+![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/redact-mode.en.png)
 
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 

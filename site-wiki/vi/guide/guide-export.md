@@ -1,48 +1,48 @@
 ---
 title: "Tạo hướng dẫn từng bước từ trang web"
-description: "Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Xuất hướng dẫn từng bước
 
-Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh.
+Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình.
 
-::: warning Phím tắt sẵn
-1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở trên danh sách bật mọi phím cùng lúc.
-
-![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/guide-export.vi.png)
-
-Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
-
-Cần Smart Mark 1.1.0 trở lên.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/guide-export-before.vi.jpg" alt="Xuất hướng dẫn từng bước - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/guide-export-after.vi.jpg" alt="Xuất hướng dẫn từng bước - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/guide-export.vi.mp4" poster="/media/guide-export-before.vi.jpg" width="1280" height="720" aria-label="Xuất hướng dẫn từng bước" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/guide-export.vi.mp4" poster="/media/guide-export-before.vi.jpg" width="1280" height="720" aria-label="Xuất hướng dẫn từng bước" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "số bước", bấm `Enter`. Rồi bấm `Alt + Z`, bấm lần lượt từng thứ, bấm `Esc`.
+2. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "xuất hướng dẫn", bấm `Enter`. File ZIP tự tải về.
+3. Bấm `Ctrl + J`, mở file ZIP, bấm giải nén. Mở `guide.md` bằng [VS Code](https://code.visualstudio.com/), một phần mềm miễn phí, rồi bấm `Ctrl + Shift + V` để thấy hình.
+
+**Kết quả:** 1 bài hướng dẫn, bước nào cũng có hình.
+
+**Dùng để:** chỉ người khác cách đặt mua sách.
+
+::: warning * Có phím nhanh hơn: `Ctrl + Shift + Alt + G`, đang tắt sẵn.
+Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Xuất hướng dẫn từng bước".
+:::
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + G` | tải hướng dẫn từng bước về thành file ZIP |
-| `Alt + N` | bật / tắt đánh số bước |
+| `Ctrl + Shift + Alt + G` * | tải hướng dẫn từng bước về thành file ZIP |
+| `Alt + N` * | bật / tắt đánh số bước |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
+![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/guide-export.vi.png)
 
-::: details Mở hướng dẫn đầy đủ
+Smart Mark đang để tiếng Anh thì gõ: "step numbers", "step-by-step guide".
+
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 

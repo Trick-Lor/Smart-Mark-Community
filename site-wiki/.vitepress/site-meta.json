@@ -40,6 +40,15 @@
       "length": "PT1M44S"
     }
   },
+  "oldPages": [
+    "shape-and-fit",
+    "save-and-load",
+    "history",
+    "cleanup",
+    "labels-notes-steps",
+    "crop-clipboard",
+    "keep-and-auto-mark"
+  ],
   "pages": {
     "en": [
       {
@@ -48,47 +57,52 @@
           {
             "path": "/guide/element-marking",
             "title": "Element Mode",
-            "summary": "Point at anything, click, and it is marked."
+            "summary": "Point at a thing on a web page, click, and a red box shows around it."
           },
           {
             "path": "/guide/free-draw",
             "title": "Free Draw Mode",
-            "summary": "Drag to draw a marker anywhere."
+            "summary": "Drag to draw a red box anywhere, inside a photo too."
           },
           {
             "path": "/guide/element-merge",
             "title": "Merge Mode",
-            "summary": "Click 2 elements, one marker covers both."
+            "summary": "Click 2 things, and 1 red box goes around the whole group."
           },
           {
             "path": "/guide/image-marking",
             "title": "Image Mode",
-            "summary": "Smart Mark finds the blocks on the page, you click one."
+            "summary": "Smart Mark finds the boxes in a picture, you only pick one."
           },
           {
             "path": "/guide/hide-layer",
             "title": "Hide Layer Mode",
-            "summary": "A banner in the way? One click hides it."
+            "summary": "Something covers the page? One click hides it."
           },
           {
             "path": "/guide/mark-text",
-            "title": "Mark Selected Text",
-            "summary": "Select text, right-click, and that text is marked."
+            "title": "Mark text: box",
+            "summary": "Select some text, and a red box goes around it."
+          },
+          {
+            "path": "/guide/highlight-text",
+            "title": "Mark text: highlight lines",
+            "summary": "Select some text, and each line turns yellow, as with a highlighter pen."
           },
           {
             "path": "/guide/arrow-mode",
             "title": "Arrow Mode",
-            "summary": "Drag to draw an arrow."
+            "summary": "Drag to draw an arrow that points at the right place on a page."
           },
           {
             "path": "/guide/redact-mode",
             "title": "Redact Mode",
-            "summary": "Drag to blur or cover private details."
+            "summary": "Drag over private details, and that part is blurred."
           },
           {
             "path": "/guide/edit-mode",
-            "title": "Edit Mode: Move and Resize",
-            "summary": "Drag a marker to move or resize it."
+            "title": "Edit Mode",
+            "summary": "A red box is a bit off? Drag it into place, no need to draw it again."
           }
         ]
       },
@@ -96,19 +110,44 @@
         "heading": "Explain",
         "items": [
           {
-            "path": "/guide/labels-notes-steps",
-            "title": "Labels, Notes and Steps",
-            "summary": "Add labels, notes and step numbers 1, 2, 3 to your markers."
+            "path": "/guide/step-numbers",
+            "title": "Step numbers",
+            "summary": "Each red box you make gets its number: 1, 2, 3."
+          },
+          {
+            "path": "/guide/labels",
+            "title": "Labels",
+            "summary": "Write a few words right on a red box, to say what it is."
+          },
+          {
+            "path": "/guide/notes",
+            "title": "Notes",
+            "summary": "Pin a longer explanation to a red box. A click opens it."
           },
           {
             "path": "/guide/marker-palette",
-            "title": "Marker Color Palette",
-            "summary": "Change the marker color, 8 colors are ready."
+            "title": "Marker color",
+            "summary": "A marker is the box you put around something. Change its color, so that each color means one thing."
           },
           {
-            "path": "/guide/shape-and-fit",
-            "title": "Shape and Fit",
-            "summary": "Change the marker shape and how tightly it fits."
+            "path": "/guide/marker-shape",
+            "title": "Shape",
+            "summary": "Turn the rectangle into an oval or a diamond."
+          },
+          {
+            "path": "/guide/marker-fit",
+            "title": "Fit type",
+            "summary": "Choose if an oval sits tight around a thing or leaves room."
+          },
+          {
+            "path": "/guide/marker-margin",
+            "title": "Marker offset",
+            "summary": "A marker is the box you put around something. Make it a bit larger, so that it does not touch the words."
+          },
+          {
+            "path": "/guide/corner-radius",
+            "title": "Corner radius",
+            "summary": "Round the corners of the box, to match a round button or field."
           }
         ]
       },
@@ -118,32 +157,57 @@
           {
             "path": "/guide/screenshot-export",
             "title": "Screenshot with Markers",
-            "summary": "Capture the page with your markers as a PNG."
+            "summary": "Put a red box around what matters on a web page, then save the page as a picture to send."
           },
           {
-            "path": "/guide/crop-clipboard",
-            "title": "Crop, Clipboard and Capture Delay",
-            "summary": "Capture one region, copy the picture, or capture with a delay."
+            "path": "/guide/capture-delay",
+            "title": "Capture delay",
+            "summary": "Wait a few seconds before the picture, so you have time to open a menu."
+          },
+          {
+            "path": "/guide/copy-screenshot",
+            "title": "Copy screenshot with markers",
+            "summary": "Take a picture of the page with its red box, and paste it right into a chat, a document or a drawing board."
+          },
+          {
+            "path": "/guide/crop-mode",
+            "title": "Crop Mode",
+            "summary": "Drag a box, and only what is inside it becomes a picture."
           },
           {
             "path": "/guide/guide-export",
             "title": "Step-by-step Guide Export",
-            "summary": "Turn a marked page into a step-by-step guide with pictures."
+            "summary": "Mark each step, and Smart Mark makes a guide with pictures."
           },
           {
             "path": "/guide/copy-locator",
             "title": "Copy Locator",
-            "summary": "Point at an element, copy its Playwright, CSS or XPath locator."
+            "summary": "A locator is the line of code that finds one place on a page. Copy it here, paste it into an automatic test."
           },
           {
             "path": "/guide/record-mode",
-            "title": "Record Mode and Recordings",
-            "summary": "Record what you do as steps, export them as a Playwright test."
+            "title": "Record Mode",
+            "summary": "Smart Mark records each click you make on a page and numbers it 1, 2, 3."
+          },
+          {
+            "path": "/guide/test-file",
+            "title": "Export the recorded steps as test files",
+            "summary": "Turn the steps you recorded into a file for Playwright, a tool that clicks through web pages for you."
+          },
+          {
+            "path": "/guide/import-recording",
+            "title": "Import a recording file",
+            "summary": "A coworker recorded the steps on a web page and sent you the file. Open it, and the page shows a number at each place to click."
+          },
+          {
+            "path": "/guide/save-baseline",
+            "title": "Save a baseline picture of a marker's region",
+            "summary": "A marker is the box you put around something. A baseline is a picture of that place taken while it is right, to see later what changed."
           },
           {
             "path": "/guide/visual-compare",
             "title": "Visual Compare",
-            "summary": "Save a picture of a region, compare later to see what changed."
+            "summary": "Compare the page with the picture you saved, and what changed turns pink."
           }
         ]
       },
@@ -151,24 +215,49 @@
         "heading": "Manage markers",
         "items": [
           {
-            "path": "/guide/history",
-            "title": "Undo and Redo",
-            "summary": "Made a mistake? Ctrl+Z to undo, Ctrl+Y to redo."
+            "path": "/guide/undo",
+            "title": "Undo",
+            "summary": "Marked the wrong thing? `Ctrl + Z` takes the box away."
           },
           {
-            "path": "/guide/cleanup",
+            "path": "/guide/redo",
+            "title": "Redo",
+            "summary": "Went back too far? Get the last box back."
+          },
+          {
+            "path": "/guide/remove-marker",
             "title": "Remove Markers",
-            "summary": "Click a marker to remove it, or remove all at once."
+            "summary": "A marker is the box you put around something. Click a box, and only that box goes away."
           },
           {
-            "path": "/guide/save-and-load",
-            "title": "Save and Load Layouts",
-            "summary": "Save your markers, load them again later. 10 slots."
+            "path": "/guide/remove-all",
+            "title": "Remove every marker on the page",
+            "summary": "A marker is the box you put around something. Press once, and every box on the page is gone."
           },
           {
-            "path": "/guide/keep-and-auto-mark",
-            "title": "Follow, Keep and Auto-mark",
-            "summary": "Let markers follow their element, keep them for next time, or mark again every time the page opens."
+            "path": "/guide/save-layout",
+            "title": "Save Layouts",
+            "summary": "Save the red boxes on a page, and use them again next time."
+          },
+          {
+            "path": "/guide/load-layout",
+            "title": "Load Layouts",
+            "summary": "Get the red boxes you saved back, without marking again."
+          },
+          {
+            "path": "/guide/follow-element",
+            "title": "Follow the element",
+            "summary": "The page changes, and the red box moves along with its place."
+          },
+          {
+            "path": "/guide/keep-markers",
+            "title": "Keep markers per page",
+            "summary": "A marker is the box you put around something. Reload the page, and the boxes are still there."
+          },
+          {
+            "path": "/guide/auto-mark",
+            "title": "Auto-mark rules",
+            "summary": "Mark once, and the box is there each time the page opens."
           }
         ]
       },
@@ -177,18 +266,18 @@
         "items": [
           {
             "path": "/guide/command-palette",
-            "title": "Command Palette",
-            "summary": "Forgot a key? Press Alt+Y, type the command, press Enter."
+            "title": "Search commands",
+            "summary": "Forgot a key? Type the name of the command, and Smart Mark does it."
           },
           {
             "path": "/guide/custom-shortcuts",
-            "title": "Custom Shortcuts",
-            "summary": "Change or switch off any shortcut in Options."
+            "title": "Shortcuts",
+            "summary": "Change a key to one that is easier, or switch on a key that is off."
           },
           {
             "path": "/guide/site-control",
-            "title": "Typing and Site Access",
-            "summary": "Turn Smart Mark off on the sites you choose. Shortcuts pause while you type."
+            "title": "Site Access",
+            "summary": "A web page needs the same keys? Turn Smart Mark off on that site only."
           }
         ]
       }
@@ -200,47 +289,52 @@
           {
             "path": "/vi/guide/element-marking",
             "title": "Chế độ Element",
-            "summary": "Trỏ vào thứ bạn muốn, bấm chuột là có marker."
+            "summary": "Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện quanh nó."
           },
           {
             "path": "/vi/guide/free-draw",
             "title": "Chế độ Free Draw",
-            "summary": "Kéo chuột để vẽ marker ở bất kỳ đâu."
+            "summary": "Kéo chuột để vẽ khung đỏ ở bất kỳ đâu, kể cả bên trong một tấm ảnh."
           },
           {
             "path": "/vi/guide/element-merge",
             "title": "Chế độ Merge",
-            "summary": "Bấm 2 phần tử, marker bao trọn cả 2."
+            "summary": "Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm."
           },
           {
             "path": "/vi/guide/image-marking",
             "title": "Chế độ Image",
-            "summary": "Smart Mark tự tìm các khối trên trang, bạn bấm để chọn."
+            "summary": "Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn."
           },
           {
             "path": "/vi/guide/hide-layer",
             "title": "Chế độ Hide Layer",
-            "summary": "Banner che mất trang? Bấm 1 cái là ẩn."
+            "summary": "Thứ gì che mất trang web thì bấm 1 cái là ẩn."
           },
           {
             "path": "/vi/guide/mark-text",
-            "title": "Đánh dấu chữ đã bôi đen",
-            "summary": "Bôi đen chữ, bấm chuột phải để đánh dấu chữ đó."
+            "title": "Đánh dấu chữ: khung bao",
+            "summary": "Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó."
+          },
+          {
+            "path": "/vi/guide/highlight-text",
+            "title": "Đánh dấu chữ: tô từng dòng",
+            "summary": "Bôi đen một đoạn chữ, từng dòng được tô vàng như dùng bút highlight."
           },
           {
             "path": "/vi/guide/arrow-mode",
             "title": "Chế độ Arrow",
-            "summary": "Kéo chuột để vẽ mũi tên."
+            "summary": "Kéo chuột để vẽ mũi tên chỉ vào đúng chỗ trên trang web."
           },
           {
             "path": "/vi/guide/redact-mode",
             "title": "Chế độ Redact",
-            "summary": "Kéo chuột để làm mờ hoặc che thông tin riêng tư."
+            "summary": "Kéo chuột lên thông tin riêng tư, chỗ đó bị làm mờ."
           },
           {
             "path": "/vi/guide/edit-mode",
-            "title": "Chế độ Edit: di chuyển và đổi cỡ",
-            "summary": "Kéo marker để di chuyển hoặc đổi cỡ."
+            "title": "Chế độ Edit",
+            "summary": "Khung đỏ bị lệch thì kéo lại cho đúng, không phải vẽ lại."
           }
         ]
       },
@@ -248,19 +342,44 @@
         "heading": "Giải thích",
         "items": [
           {
-            "path": "/vi/guide/labels-notes-steps",
-            "title": "Nhãn, ghi chú và số bước",
-            "summary": "Thêm nhãn, ghi chú và số bước 1, 2, 3 vào marker."
+            "path": "/vi/guide/step-numbers",
+            "title": "Số bước",
+            "summary": "Khoanh đến đâu, khung đỏ tự có số 1, 2, 3 đến đó."
+          },
+          {
+            "path": "/vi/guide/labels",
+            "title": "Nhãn",
+            "summary": "Viết vài chữ ngay trên khung đỏ, để nói chỗ đó là gì."
+          },
+          {
+            "path": "/vi/guide/notes",
+            "title": "Ghi chú",
+            "summary": "Gắn lời giải thích dài vào khung đỏ, bấm vào là mở ra đọc."
           },
           {
             "path": "/vi/guide/marker-palette",
-            "title": "Bảng màu marker",
-            "summary": "Đổi màu marker, có sẵn 8 màu."
+            "title": "Màu marker",
+            "summary": "Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý."
           },
           {
-            "path": "/vi/guide/shape-and-fit",
-            "title": "Hình dạng và cách ôm",
-            "summary": "Đổi hình dạng marker, chỉnh marker ôm sát hay rộng hơn."
+            "path": "/vi/guide/marker-shape",
+            "title": "Hình dạng",
+            "summary": "Đổi khung chữ nhật thành hình oval hoặc hình thoi."
+          },
+          {
+            "path": "/vi/guide/marker-fit",
+            "title": "Kiểu ôm",
+            "summary": "Chọn khung oval ôm sát hay chừa rộng quanh thứ bạn khoanh."
+          },
+          {
+            "path": "/vi/guide/marker-margin",
+            "title": "Lề marker",
+            "summary": "Marker là khung bạn khoanh. Nới khung rộng ra một chút, để không dính sát vào chữ."
+          },
+          {
+            "path": "/vi/guide/corner-radius",
+            "title": "Bo góc",
+            "summary": "Bo tròn góc khung, cho hợp với nút hoặc ô có góc tròn."
           }
         ]
       },
@@ -270,32 +389,57 @@
           {
             "path": "/vi/guide/screenshot-export",
             "title": "Chụp màn hình kèm marker",
-            "summary": "Chụp trang kèm marker, tải về thành ảnh PNG."
+            "summary": "Khoanh đỏ chỗ cần chỉ trên trang web, rồi lưu trang thành ảnh để gửi người khác."
           },
           {
-            "path": "/vi/guide/crop-clipboard",
-            "title": "Crop, clipboard và độ trễ khi chụp",
-            "summary": "Chụp một vùng, copy ảnh, hoặc hẹn giờ chụp."
+            "path": "/vi/guide/capture-delay",
+            "title": "Độ trễ khi chụp",
+            "summary": "Chờ vài giây rồi mới chụp, để bạn kịp mở menu."
+          },
+          {
+            "path": "/vi/guide/copy-screenshot",
+            "title": "Chép ảnh chụp kèm marker",
+            "summary": "Chụp trang có khung đỏ, rồi dán thẳng vào chat, tài liệu hay bảng vẽ."
+          },
+          {
+            "path": "/vi/guide/crop-mode",
+            "title": "Chế độ Crop",
+            "summary": "Kéo một khung, chỉ phần trong khung được chụp."
           },
           {
             "path": "/vi/guide/guide-export",
             "title": "Xuất hướng dẫn từng bước",
-            "summary": "Xuất trang đã đánh dấu thành hướng dẫn từng bước kèm ảnh."
+            "summary": "Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình."
           },
           {
             "path": "/vi/guide/copy-locator",
             "title": "Chép locator",
-            "summary": "Trỏ vào phần tử, copy locator Playwright, CSS hoặc XPath."
+            "summary": "Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động."
           },
           {
             "path": "/vi/guide/record-mode",
-            "title": "Chế độ Record và file ghi lại",
-            "summary": "Ghi thao tác của bạn thành từng bước, xuất ra test Playwright."
+            "title": "Chế độ Record",
+            "summary": "Smart Mark ghi lại từng lần bạn bấm trên trang, đánh số 1, 2, 3."
+          },
+          {
+            "path": "/vi/guide/test-file",
+            "title": "Xuất các bước đã ghi thành file test",
+            "summary": "Biến các bước vừa ghi thành file cho Playwright, công cụ tự bấm trên trang web thay bạn."
+          },
+          {
+            "path": "/vi/guide/import-recording",
+            "title": "Nhập tệp bản ghi",
+            "summary": "Đồng nghiệp ghi lại các bước trên một trang web rồi gửi file cho bạn. Mở file đó, trang hiện số ở từng chỗ cần bấm."
+          },
+          {
+            "path": "/vi/guide/save-baseline",
+            "title": "Lưu ảnh chuẩn cho vùng của một marker",
+            "summary": "Marker là khung bạn khoanh. Ảnh chuẩn là ảnh chụp chỗ đó khi nó còn đúng, để sau này xem có gì đổi."
           },
           {
             "path": "/vi/guide/visual-compare",
             "title": "So sánh trực quan",
-            "summary": "Save ảnh của một vùng, lần sau so lại xem có gì đổi."
+            "summary": "So trang bây giờ với ảnh đã lưu, chỗ nào đổi thì được tô hồng."
           }
         ]
       },
@@ -303,24 +447,49 @@
         "heading": "Quản lý marker",
         "items": [
           {
-            "path": "/vi/guide/history",
-            "title": "Hoàn tác và làm lại",
-            "summary": "Lỡ tay? Bấm Ctrl+Z để hoàn tác, Ctrl+Y để làm lại."
+            "path": "/vi/guide/undo",
+            "title": "Hoàn tác",
+            "summary": "Khoanh nhầm thì bấm `Ctrl + Z` là khung mất."
           },
           {
-            "path": "/vi/guide/cleanup",
+            "path": "/vi/guide/redo",
+            "title": "Làm lại",
+            "summary": "Lỡ hoàn tác quá tay thì lấy lại khung vừa mất."
+          },
+          {
+            "path": "/vi/guide/remove-marker",
             "title": "Xóa marker",
-            "summary": "Bấm vào marker để xóa, hoặc xóa hết một lần."
+            "summary": "Marker là khung bạn khoanh. Bấm vào khung nào thì chỉ khung đó mất."
           },
           {
-            "path": "/vi/guide/save-and-load",
-            "title": "Lưu và nạp bố cục",
-            "summary": "Save marker lại, lần sau load ra dùng tiếp. Có 10 ô."
+            "path": "/vi/guide/remove-all",
+            "title": "Xóa mọi marker trên trang",
+            "summary": "Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết."
           },
           {
-            "path": "/vi/guide/keep-and-auto-mark",
-            "title": "Bám theo, giữ lại và tự đánh dấu",
-            "summary": "Cho marker bám theo phần tử, giữ lại cho lần sau, hoặc tự đánh dấu lại khi mở trang."
+            "path": "/vi/guide/save-layout",
+            "title": "Lưu bố cục",
+            "summary": "Lưu các khung đỏ đang có trên trang, lần sau mở ra dùng tiếp."
+          },
+          {
+            "path": "/vi/guide/load-layout",
+            "title": "Nạp bố cục",
+            "summary": "Lấy lại các khung đỏ đã lưu, không phải khoanh lại."
+          },
+          {
+            "path": "/vi/guide/follow-element",
+            "title": "Bám theo phần tử",
+            "summary": "Trang thay đổi thì khung đỏ chạy theo, không bị lệch."
+          },
+          {
+            "path": "/vi/guide/keep-markers",
+            "title": "Giữ marker theo trang",
+            "summary": "Marker là khung bạn khoanh. Tải lại trang, khung vẫn còn."
+          },
+          {
+            "path": "/vi/guide/auto-mark",
+            "title": "Quy tắc tự đánh dấu",
+            "summary": "Khoanh 1 lần, lần sau mở trang là khung tự hiện."
           }
         ]
       },
@@ -329,18 +498,18 @@
         "items": [
           {
             "path": "/vi/guide/command-palette",
-            "title": "Bảng lệnh",
-            "summary": "Quên phím? Bấm Alt+Y, gõ tên lệnh, bấm Enter."
+            "title": "Tìm lệnh",
+            "summary": "Quên phím thì gõ tên lệnh, Smart Mark làm ngay."
           },
           {
             "path": "/vi/guide/custom-shortcuts",
-            "title": "Phím tắt tùy chỉnh",
-            "summary": "Đổi hoặc tắt từng phím tắt trong Options."
+            "title": "Phím tắt",
+            "summary": "Đổi phím cho dễ bấm, hoặc bật phím đang tắt."
           },
           {
             "path": "/vi/guide/site-control",
-            "title": "Khi gõ chữ và tắt theo site",
-            "summary": "Tắt Smart Mark trên trang web bạn chọn. Đang gõ chữ thì phím tắt tự nghỉ."
+            "title": "Quyền theo trang",
+            "summary": "Trang web nào có phím trùng thì tắt Smart Mark ở riêng trang đó."
           }
         ]
       }

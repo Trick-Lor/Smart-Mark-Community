@@ -1,47 +1,45 @@
 ---
 title: "Change the marker color on a web page"
-description: "Change the marker color, 8 colors are ready. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "A marker is the box you put around something. Change its color, so that each color means one thing. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
-# Marker Color Palette
+# Marker color
 
-Change the marker color, 8 colors are ready.
+A marker is the box you put around something. Change its color, so that each color means one thing.
 
-::: warning Keys off by default
-1. Open Options (`Ctrl + Alt + ,`) > `Keyboard Shortcuts`.
-2. Tick the box in front of each row ringed in the picture. It works at once, no reload. `Turn all on` above the list switches on every key at once.
-
-![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/marker-palette.en.png)
-
-Or skip the keys: open the command palette (`Alt + Y`), type the tool's name, press `Enter`.
-
-Needs Smart Mark 1.1.0 or later.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/marker-palette-before.en.jpg" alt="Marker Color Palette - Before" loading="lazy">
-    <figcaption>Before</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/marker-palette-after.en.jpg" alt="Marker Color Palette - After" loading="lazy">
-    <figcaption>After</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/marker-palette.en.mp4" poster="/media/marker-palette-before.en.jpg" width="1280" height="720" aria-label="Marker color" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/marker-palette.en.mp4" poster="/media/marker-palette-before.en.jpg" width="1280" height="720" aria-label="Marker Color Palette" muted loop playsinline controls preload="none"></video>
+## How to use
 
-## Quick use
+1. Press `Alt + Z`, click the first thing, press `Esc`. The box is red.
+2. Press `Alt + Y`. The command search opens. Type "marker color", press `Enter`. The next box will be orange. Do this step again for yet another color.
+3. Press `Alt + Z`, click the next thing, press `Esc`. The box has the new color.
+
+**You get:** New boxes have the new color, old ones keep theirs.
+
+**Use it to:** red for what is urgent, orange for what is due today.
+
+::: warning * There is a faster key: `Alt + P`, off after the install.
+Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Next marker color".
+:::
+
+[Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
+
+::: details Keys and full guide
+
+### Quick use
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + P` | next marker color preset |
+| `Alt + P` * | next marker color preset |
 
 The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
 
-## Step by step and tips
+![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/marker-palette.en.png)
 
-::: details Show the full guide
+Needs Smart Mark 1.1.0 or later.
 
 ### Before you start
 
@@ -62,6 +60,6 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### Tips
 
 - The palette sets the same `Marker color` setting as the color picker, so Options, the popup and your profiles stay in step.
-- Each marking mode can still have its own color: see Marker Colors.
+- Each marking mode can still have its own color: Options > `Colors & Style`.
 
 :::

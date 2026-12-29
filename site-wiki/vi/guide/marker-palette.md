@@ -1,47 +1,47 @@
 ---
 title: "Đổi màu marker trên trang web"
-description: "Đổi màu marker, có sẵn 8 màu. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
-# Bảng màu marker
+# Màu marker
 
-Đổi màu marker, có sẵn 8 màu.
+Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý.
 
-::: warning Phím tắt sẵn
-1. Mở Options (`Ctrl + Alt + ,`) > `Phím tắt` (Keyboard Shortcuts).
-2. Tick ô ở đầu từng dòng được khoanh đỏ trong hình. Có tác dụng ngay, không cần tải lại trang. `Bật tất cả` (Turn all on) ở trên danh sách bật mọi phím cùng lúc.
-
-![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/marker-palette.vi.png)
-
-Hoặc không cần phím: mở bảng lệnh (`Alt + Y`), gõ tên công cụ, nhấn `Enter`.
-
-Cần Smart Mark 1.1.0 trở lên.
-:::
-
-<div class="sm-before-after">
-  <figure>
-    <img src="/media/marker-palette-before.vi.jpg" alt="Bảng màu marker - Trước" loading="lazy">
-    <figcaption>Trước</figcaption>
-  </figure>
-  <figure>
-    <img src="/media/marker-palette-after.vi.jpg" alt="Bảng màu marker - Sau" loading="lazy">
-    <figcaption>Sau</figcaption>
-  </figure>
+<div class="sm-media">
+<video class="sm-demo" src="/media/marker-palette.vi.mp4" poster="/media/marker-palette-before.vi.jpg" width="1280" height="720" aria-label="Màu marker" muted loop playsinline controls preload="none"></video>
 </div>
 
-<video class="sm-demo" src="/media/marker-palette.vi.mp4" poster="/media/marker-palette-before.vi.jpg" width="1280" height="720" aria-label="Bảng màu marker" muted loop playsinline controls preload="none"></video>
+## Cách dùng
 
-## Dùng nhanh
+1. Bấm `Alt + Z`, bấm vào thứ đầu tiên, bấm `Esc`. Khung màu đỏ.
+2. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "màu marker", bấm `Enter`. Khung vẽ sau sẽ có màu cam. Làm lại bước này là có màu khác nữa.
+3. Bấm `Alt + Z`, bấm vào thứ tiếp theo, bấm `Esc`. Khung có màu mới.
+
+**Kết quả:** Khung mới có màu mới, khung cũ giữ màu cũ.
+
+**Dùng để:** đỏ cho việc gấp, cam cho việc hôm nay.
+
+::: warning * Có phím nhanh hơn: `Alt + P`, đang tắt sẵn.
+Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Màu marker kế tiếp".
+:::
+
+[Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
+
+::: details Phím tắt và hướng dẫn đầy đủ
+
+### Dùng nhanh
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + P` | đổi sang màu marker có sẵn kế tiếp |
+| `Alt + P` * | đổi sang màu marker có sẵn kế tiếp |
 
 Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
 
-## Từng bước và mẹo
+![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/marker-palette.vi.png)
 
-::: details Mở hướng dẫn đầy đủ
+Smart Mark đang để tiếng Anh thì gõ: "marker color".
+
+Cần Smart Mark 1.1.0 trở lên.
 
 ### Trước khi bắt đầu
 
@@ -62,6 +62,6 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Mẹo
 
 - Bảng màu đặt cùng thiết lập `Màu marker` (Marker color) với bộ chọn màu, nên Options, popup và profile của bạn luôn khớp nhau.
-- Mỗi chế độ đánh dấu vẫn có thể có màu riêng: xem Màu marker.
+- Mỗi chế độ đánh dấu vẫn có thể có màu riêng: Options > `Màu & Kiểu dáng` (Colors & Style).
 
 :::
