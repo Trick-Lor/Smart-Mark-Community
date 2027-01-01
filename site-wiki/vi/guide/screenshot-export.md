@@ -9,6 +9,7 @@ Khoanh đỏ chỗ cần chỉ trên trang web, rồi lưu trang thành ảnh đ
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/screenshot-export.vi.mp4" poster="/media/screenshot-export-before.vi.jpg" width="1280" height="720" aria-label="Chụp màn hình kèm marker" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=496s" data-video="q6xBF7BEt8I?start=496&amp;end=522">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -35,7 +36,7 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Xuất ảnh chụp kèm
 | --- | --- |
 | `Ctrl + Shift + Alt + S` * | tải về ảnh PNG của trang kèm các marker |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/screenshot-export.vi.png)
 
@@ -53,14 +54,14 @@ Cần Smart Mark 1.1.0 trở lên.
 1. Đánh dấu những gì bạn muốn chỉ ra.
 2. Nhấn `Ctrl + Shift + Alt + S`.
 3. Smart Mark chụp cả trang cùng các marker và tải về file `smart-mark-<site>-<date>.png`.
-4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không tạo được ảnh (xuất ảnh chụp thất bại).
+4. Một toast xác nhận đã tải, hoặc báo cho bạn khi không tạo được ảnh (Không chụp được).
 
 ### Mẹo
 
 - Trang dài hơn cửa sổ được vẽ lại để làm ảnh: video hay trang nhúng của site khác sẽ bị thiếu. Crop (`Alt + C`) thì chụp đúng những gì đang có trên màn hình.
-- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại.
+- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast Không chụp được.
 - Vùng Redact luôn được che trong ảnh, dù đang ở chế độ nào.
-- Toast và các khung nhãn của chế độ Image không xuất hiện trong ảnh.
+- Toast và các khung nhãn của chế độ Scan Image không xuất hiện trong ảnh.
 - Lớp bạn đã ẩn vẫn ẩn trong ảnh (xem Chế độ Hide Layer).
 - Ảnh được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên.
 

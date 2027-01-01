@@ -9,6 +9,7 @@ Something covers the page? One click hides it.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/hide-layer.en.mp4" poster="/media/hide-layer-before.en.jpg" width="1280" height="720" aria-label="Hide Layer Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=128s" data-video="qp7PZN3tBr0?start=128&amp;end=148">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -34,7 +35,7 @@ Something covers the page? One click hides it.
 | `Ctrl + Z` | undo the last step, a hide included |
 | `Esc` | leave Hide Layer mode |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 Needs Smart Mark 1.1.0 or later.
 
@@ -46,7 +47,7 @@ Needs Smart Mark 1.1.0 or later.
 ### Step by step
 
 1. Press `Alt + A` to turn on Hide Layer mode. The element under the mouse gets a red box with a big X.
-2. Click to hide it. A toast shows how many layers are hidden, and the number also shows on the toolbar icon.
+2. Click to hide it. A toast says Layers hidden: 1, and the toolbar icon shows how many layers are hidden.
 3. Mark what was underneath with any marking mode.
 4. Press `Alt + A` again or `Esc` to leave Hide Layer mode. Hidden layers stay hidden.
 5. `Ctrl + Z` undoes a hide like any marker step, and `Ctrl + Y` redoes it. `Ctrl + Shift + Alt + A` shows every hidden layer at once.
@@ -65,7 +66,7 @@ Needs Smart Mark 1.1.0 or later.
 ### Tips
 
 - The element stays in the page and keeps its space, so the layout and your markers do not move.
-- Hidden layers stay hidden in Image mode (`Alt + S`) and in the screenshot export.
+- Hidden layers stay hidden in Scan Image mode (`Alt + S`) and in the screenshot export.
 - Clearing markers does not show hidden layers again. Reloading the page shows everything again.
 
 :::

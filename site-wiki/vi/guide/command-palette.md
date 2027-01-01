@@ -9,6 +9,7 @@ Quên phím thì gõ tên lệnh, Smart Mark làm ngay.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/command-palette.vi.mp4" poster="/media/command-palette-before.vi.jpg" width="1280" height="720" aria-label="Tìm lệnh" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1256s" data-video="q6xBF7BEt8I?start=1256&amp;end=1279">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -33,7 +34,7 @@ Quên phím thì gõ tên lệnh, Smart Mark làm ngay.
 | `Enter` | chạy lệnh đang chọn |
 | `Esc` | đóng bảng lệnh mà không chạy |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 Cần Smart Mark 1.1.0 trở lên.
 

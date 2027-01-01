@@ -9,6 +9,7 @@ Mark each step, and Smart Mark makes a guide with pictures.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/guide-export.en.mp4" poster="/media/guide-export-before.en.jpg" width="1280" height="720" aria-label="Step-by-step Guide Export" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=645s" data-video="qp7PZN3tBr0?start=645&amp;end=677">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -36,7 +37,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Export a step-by-step
 | `Ctrl + Shift + Alt + G` * | download the step-by-step guide as a ZIP |
 | `Alt + N` * | step numbers on or off |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/guide-export.en.png)
 
@@ -63,9 +64,9 @@ Needs Smart Mark 1.1.0 or later.
 
 ### Tips
 
-- With nothing to say on the page (no numbers, labels or notes), a toast tells you and nothing is downloaded.
+- With nothing to say on the page (no numbers, labels or notes), a toast says Nothing to export and nothing is downloaded.
 - The ZIP is built inside your browser. Nothing is uploaded.
-- A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, is refused with the Screenshot export failed toast. Redactions are always covered in the pictures.
+- A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, is refused with the toast Screenshot failed. Redactions are always covered in the pictures.
 - Capture delay and Crop mode do not apply to the guide export.
 
 :::

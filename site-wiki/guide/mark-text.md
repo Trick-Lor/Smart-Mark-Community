@@ -9,6 +9,7 @@ Select some text, and a red box goes around it.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/mark-text.en.mp4" poster="/media/mark-text-before.en.jpg" width="1280" height="720" aria-label="Mark text: box" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=149s" data-video="qp7PZN3tBr0?start=149&amp;end=175">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -32,7 +33,7 @@ Select some text, and a red box goes around it.
 | `Ctrl + Z` | undo the last mark, a whole highlight included |
 | `Ctrl + Alt + ,` | open the Options page to bind the shortcut |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 Needs Smart Mark 1.1.0 or later.
 
@@ -59,6 +60,6 @@ Needs Smart Mark 1.1.0 or later.
 - A highlight is one marker however many lines it covers: one `Ctrl + Z` removes it, and a slot saves it whole.
 - The box style uses your current shape, fit, offset, and `Marker` color. The highlight uses `Text highlight` (Options > `Colors & Style`), yellow by default.
 - Text inside an input or a text area cannot be marked; select text on the page itself.
-- A selection of more than about 2 000 lines is not marked; a toast says Region too detailed to keep - mark a smaller part.
+- A selection of more than about 2 000 lines is not marked; a toast says Area too large.
 
 :::

@@ -9,6 +9,7 @@ Khoanh 1 lần, lần sau mở trang là khung tự hiện.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/auto-mark.vi.mp4" poster="/media/auto-mark-before.vi.jpg" width="1280" height="720" aria-label="Quy tắc tự đánh dấu" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1132s" data-video="q6xBF7BEt8I?start=1132&amp;end=1168">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -32,7 +33,7 @@ Khoanh 1 lần, lần sau mở trang là khung tự hiện.
 | `Alt + Z` | chế độ Element, nơi tạo các marker để bám theo phần tử, giữ theo trang hoặc thành quy tắc |
 | `Alt + Y` | mở bảng lệnh để chạy Quên marker đã lưu của trang này hoặc Lưu thành quy tắc tự đánh dấu (hai lệnh này không có phím mặc định) |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 Smart Mark đang để tiếng Anh thì gõ: "auto-mark rule".
 
@@ -47,8 +48,8 @@ Cần Smart Mark 1.1.0 trở lên.
 
 1. Đánh dấu các phần tử bạn muốn bằng chế độ Element.
 2. Chạy lệnh Lưu marker Element thành quy tắc tự đánh dấu. Lệnh không có phím mặc định: gán một phím trong Options > `Phím tắt` (Keyboard Shortcuts), hoặc chạy từ bảng lệnh (`Alt + Y`).
-3. Một toast cho biết bao nhiêu marker đã vào quy tắc và bao nhiêu bị bỏ ra ngoài. Hộp vẽ tay, mũi tên, vùng Redact, vùng tô chữ, marker Merge và Image không thuộc phần tử nào nên bị bỏ ra. Một quy tắc chứa tối đa 30 marker.
-4. Từ giờ, trang nào có địa chỉ khớp quy tắc sẽ có các marker đó trên các phần tử đó mà không cần nhấn phím, kèm một toast báo đã đặt. Phần tử xuất hiện muộn được đánh dấu khi nó xuất hiện (Smart Mark theo dõi khoảng 30 giây).
+3. Toast báo Đã lưu quy tắc, kèm số marker trong đó. Hộp vẽ tay, mũi tên, vùng Redact, vùng tô chữ, marker Merge và Scan Image không thuộc phần tử nào nên bị bỏ ra. Một quy tắc chứa tối đa 30 marker.
+4. Từ giờ, trang nào có địa chỉ khớp quy tắc sẽ có các marker đó trên các phần tử đó mà không cần nhấn phím, kèm toast Đã áp dụng quy tắc. Phần tử xuất hiện muộn được đánh dấu khi nó xuất hiện (Smart Mark theo dõi khoảng 30 giây).
 5. Việc đặt marker của quy tắc không tạo bước hoàn tác. Marker bạn xóa sẽ vắng mặt cho tới khi trang được tải lại.
 6. Quản lý quy tắc trong Options > `Quyền theo trang` (Site Access) > `Quy tắc tự đánh dấu` (Auto-mark rules): mỗi quy tắc một hàng với tên, mẫu địa chỉ và số marker, một công tắc (`Bật` (On)), `Sửa` (Edit) và `Xóa` (Delete), cùng nút `Xóa mọi quy tắc` (Delete all rules), nút này cũng xóa cả những mục quy tắc mà phiên bản này không đọc được (nếu không thì chúng được giữ nguyên).
 

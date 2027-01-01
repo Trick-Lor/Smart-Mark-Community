@@ -9,6 +9,7 @@ Get the red boxes you saved back, without marking again.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/load-layout.en.mp4" poster="/media/load-layout-before.en.jpg" width="1280" height="720" aria-label="Load Layouts" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1031s" data-video="qp7PZN3tBr0?start=1031&amp;end=1048">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -31,7 +32,7 @@ Get the red boxes you saved back, without marking again.
 | --- | --- |
 | `Alt + 0-9` | load markers from slot N (replaces current) |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 
@@ -46,7 +47,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 
 - Markers you did not save disappear when you reload the page or leave it. Save to a slot first.
 - Scrolling or a change on the page does not move or delete a marker; only Clear, undo, or a reload removes it.
-- A slot loads on any page. If it was saved on another page, a toast names that page.
+- A slot loads on any page. If it was saved on another page, the toast says so (Slot 3: other page).
 
 ### Tips
 

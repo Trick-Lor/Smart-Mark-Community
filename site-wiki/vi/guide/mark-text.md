@@ -9,6 +9,7 @@ Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/mark-text.vi.mp4" poster="/media/mark-text-before.vi.jpg" width="1280" height="720" aria-label="Đánh dấu chữ: khung bao" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=148s" data-video="q6xBF7BEt8I?start=148&amp;end=175">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -32,7 +33,7 @@ Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó.
 | `Ctrl + Z` | hoàn tác lần đánh dấu vừa rồi, kể cả cả một đoạn tô |
 | `Ctrl + Alt + ,` | mở trang Options để gán phím |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 Cần Smart Mark 1.1.0 trở lên.
 
@@ -59,6 +60,6 @@ Cần Smart Mark 1.1.0 trở lên.
 - Một lần tô là một marker dù dài bao nhiêu dòng: một lần `Ctrl + Z` là mất cả đoạn, và ô lưu lưu nguyên đoạn.
 - Kiểu khung bao dùng hình dạng, cách ôm, lề và `Marker` hiện tại. Kiểu tô dùng `Tô chữ` (Text highlight) (Options > `Màu & Kiểu dáng` (Colors & Style)), mặc định vàng.
 - Chữ trong ô nhập hay vùng văn bản không đánh dấu được; hãy bôi đen chữ trên chính trang.
-- Vùng bôi đen dài hơn khoảng 2 000 dòng thì không được đánh dấu; một toast báo vùng quá chi tiết để giữ, hãy đánh dấu phần nhỏ hơn.
+- Vùng bôi đen dài hơn khoảng 2 000 dòng thì không được đánh dấu; một toast báo Vùng quá lớn.
 
 :::

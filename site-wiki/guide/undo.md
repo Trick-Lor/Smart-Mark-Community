@@ -9,6 +9,7 @@ Marked the wrong thing? `Ctrl + Z` takes the box away.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/undo.en.mp4" poster="/media/undo-before.en.jpg" width="1280" height="720" aria-label="Undo" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=898s" data-video="qp7PZN3tBr0?start=898&amp;end=924">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -31,7 +32,7 @@ Marked the wrong thing? `Ctrl + Z` takes the box away.
 | --- | --- |
 | `Ctrl + Z` | undo the last marker action |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 

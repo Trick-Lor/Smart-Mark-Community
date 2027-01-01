@@ -1,25 +1,26 @@
 ---
-title: "Turn Smart Mark off on the sites you choose"
-description: "A web page needs the same keys? Turn Smart Mark off on that site only. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+title: "Shortcut conflict between Smart Mark and a website"
+description: "Some websites use the same keys as Smart Mark, and then the website gets them. Here you change that for each site, or turn Smart Mark off there. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Site Access
 
-A web page needs the same keys? Turn Smart Mark off on that site only.
+Some websites use the same keys as Smart Mark, and then the website gets them. Here you change that for each site, or turn Smart Mark off there.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/site-control.en.mp4" poster="/media/site-control-before.en.jpg" width="1280" height="720" aria-label="Site Access" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1181s" data-video="qp7PZN3tBr0?start=1181&amp;end=1267">&#9654; Guide video</a>
 </div>
 
 ## How to use
 
 1. Press `Ctrl + Alt + ,` to open Options, open `Site Access`.
-2. Type the name of the site, for example `excalidraw.com`, click `Add`.
-3. Go back to that site. The keys work as if Smart Mark were not installed.
+2. Type only the site name, like `excalidraw.com`, and click `Add`. It starts as `Off`: Smart Mark ignores all keys there. If you only want it off, you are done.
+3. Still want Smart Mark there? Change `Off` to `Smart Mark first`. Go back to the site, press `Alt + Z`, click what you want to mark, press `Esc`.
 
-**You get:** Smart Mark is off on that site and works on all others.
+**You get:** Only that site changes, all others stay the same.
 
-**Use it to:** switch it off on the drawing board Excalidraw, where `Alt + Z` hides the buttons.
+**Use it to:** mark a button on the drawing site Excalidraw, where `Alt + Z` hides the buttons.
 
 [Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
 
@@ -32,9 +33,9 @@ A web page needs the same keys? Turn Smart Mark off on that site only.
 | `Ctrl + ,` | open the popup (`Disable on this site` is in its footer) |
 | `Ctrl + Alt + ,` | open the Options page (`Site Access` section) |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
-Needs Smart Mark 1.1.0 or later.
+Needs Smart Mark 1.2.0 or later.
 
 ### Before you start
 
@@ -52,11 +53,13 @@ Needs Smart Mark 1.1.0 or later.
 - The same holds for the remove-mode keys (`Ctrl + Shift + D`, `Ctrl + Shift + Z`, `Ctrl + Shift + X`; they are still taken to leave their mode once it is on) and for `Shift + X`, which acts only while Free Draw is on. In the command palette the remove-mode actions are greyed out with the reason; `Shift + X` is not listed there.
 - Otherwise the page receives the key as usual and no toast appears.
 
-### Turn Smart Mark off on a site
+### Keys a website uses too, and turning a site off
 
-1. Open the popup and use `Disable on this site` in the footer, or
-2. open the Options page, expand `Site Access`, type a domain, and press `Add`. Remove a site from the same list.
-3. On a listed site and its subdomains every shortcut is off. Markers already on the page stay visible, and the change applies without a reload.
+- Options > `Site Access` > `Shared keys` holds for every site. `Website first` (default): a key the website uses is the website's, any other key runs Smart Mark. `Smart Mark first`: the website does not get the key. `Both`: the website first, then Smart Mark, so `Ctrl + Z` may undo in both.
+- A choice for one site: type its domain, press `Add`, then choose in its row: `Off` or one of the three above. It holds for the subdomains too.
+- `Off`: every shortcut is off on that site. `Disable on this site` in the footer of the popup does the same.
+- While a mode of Smart Mark is on, its keys are always Smart Mark's, except in Record mode.
+- Markers already on the page stay visible, and the change applies without a reload. Some websites use a key without telling the browser: there both run, so choose for that site.
 
 ### Switch off a single shortcut
 

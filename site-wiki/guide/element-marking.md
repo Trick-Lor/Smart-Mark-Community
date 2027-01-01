@@ -9,6 +9,7 @@ Point at a thing on a web page, click, and a red box shows around it.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/element-marking.en.mp4" poster="/media/element-marking-before.en.jpg" width="1280" height="720" aria-label="Element Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=3s" data-video="qp7PZN3tBr0?start=3&amp;end=35">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -35,7 +36,7 @@ Point at a thing on a web page, click, and a red box shows around it.
 | `Ctrl + Shift + Alt + Z` | remove all element markers |
 | `Esc` | exit the mode |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 
@@ -83,6 +84,6 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### Tips
 
 - The blue outline shows the real element box, so you know exactly what gets marked even when the marker is offset or shaped. It hides itself when the green preview already covers the same box (Rectangle with no offset).
-- A marker stays where you put it: scrolling or a page change does not move it. Reloading the page removes it unless you saved it to a slot.
+- A marker stays where you put it, unless `Follow the element` is on. Reloading the page removes it, unless you saved it to a slot or `Keep markers per page` is on.
 
 :::

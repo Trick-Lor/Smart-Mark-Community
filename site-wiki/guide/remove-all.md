@@ -1,14 +1,15 @@
 ---
-title: "Remove every marker from a web page"
+title: "Remove all markers from a web page"
 description: "A marker is the box you put around something. Press once, and every box on the page is gone. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
-# Remove every marker on the page
+# Remove All Markers
 
 A marker is the box you put around something. Press once, and every box on the page is gone.
 
 <div class="sm-media">
-<video class="sm-demo" src="/media/remove-all.en.mp4" poster="/media/remove-all-before.en.jpg" width="1280" height="720" aria-label="Remove every marker on the page" muted loop playsinline controls preload="none"></video>
+<video class="sm-demo" src="/media/remove-all.en.mp4" poster="/media/remove-all-before.en.jpg" width="1280" height="720" aria-label="Remove All Markers" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=970s" data-video="qp7PZN3tBr0?start=970&amp;end=993">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -31,7 +32,7 @@ A marker is the box you put around something. Press once, and every box on the p
 | --- | --- |
 | `Ctrl + Shift + Alt + D` | remove all markers on the page |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 

@@ -5,7 +5,12 @@
 import { readFileSync } from "node:fs";
 import { defineConfig } from "vitepress";
 import { THEME_BOOT } from "./theme/themes.mjs";
-import { isForwardPage, isOldPage, structuredData, writeSeoFiles } from "./seo.mjs";
+import {
+    isForwardPage
+  , isOldPage
+  , structuredData
+  , writeSeoFiles
+} from "./seo.mjs";
 
 const readJson = (name) => JSON.parse(readFileSync(new URL(`./${name}`, import.meta.url), "utf8"));
 const sidebar  = readJson("sidebar.json");
@@ -28,6 +33,7 @@ const updated = new Map();
 // Guide stays active on the home page and on every per-feature guide page.
 const navFor = (prefix, labels) => [
   { text: labels.guide, link: `${prefix}/`, activeMatch: `^${prefix}/(guide/.*)?$` },
+  { text: labels.changelog, link: `${prefix}${meta.changelogPath}` },
   { text: labels.about, link: `${prefix}${meta.aboutPath}` }
 ];
 

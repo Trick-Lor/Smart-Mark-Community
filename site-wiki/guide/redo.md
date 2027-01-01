@@ -9,6 +9,7 @@ Went back too far? Get the last box back.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/redo.en.mp4" poster="/media/redo-before.en.jpg" width="1280" height="720" aria-label="Redo" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=925s" data-video="qp7PZN3tBr0?start=925&amp;end=949">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -31,7 +32,7 @@ Went back too far? Get the last box back.
 | --- | --- |
 | `Ctrl + Y` | redo the last undone action |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 

@@ -1,25 +1,26 @@
 ---
 title: "Find and mark the blocks on a web page"
-description: "Smart Mark finds the boxes in a picture, you only pick one. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Smart Mark finds the boxes in a picture. You just pick one. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
-# Image Mode
+# Scan Image Mode
 
-Smart Mark finds the boxes in a picture, you only pick one.
+Smart Mark finds the boxes in a picture. You just pick one.
 
 <div class="sm-media">
-<video class="sm-demo" src="/media/image-marking.en.mp4" poster="/media/image-marking-before.en.jpg" width="1280" height="720" aria-label="Image Mode" muted loop playsinline controls preload="none"></video>
+<video class="sm-demo" src="/media/image-marking.en.mp4" poster="/media/image-marking-before.en.jpg" width="1280" height="720" aria-label="Scan Image Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=79s" data-video="qp7PZN3tBr0?start=79&amp;end=127">&#9654; Guide video</a>
 </div>
 
 ## How to use
 
-1. Press `Alt + S`. The page scrolls by itself for a few seconds, then frames show around the boxes.
+1. Press `Alt + S`. Smart Mark scans for a few seconds, a long page scrolls by itself, then frames show around the boxes.
 2. Click the box you want, or type the key Smart Mark shows on its corner.
 3. Press `Esc` to stop. Only the box you picked stays red.
 
 **You get:** A red box that fits, with no dragging.
 
-**Use it to:** mark 1 key in a picture of a phone keypad.
+**Use it to:** show someone which button to press in a picture of a remote control.
 
 [Add Smart Mark to Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), it is free.
 
@@ -32,7 +33,7 @@ Smart Mark finds the boxes in a picture, you only pick one.
 | `Alt + S` | scan the page and show the labeled blocks (press again to leave) |
 | `Esc` | leave the mode and remove the labeled boxes |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 Needs Smart Mark 1.1.0 or later.
 
@@ -43,8 +44,8 @@ Needs Smart Mark 1.1.0 or later.
 
 ### Step by step
 
-1. Press `Alt + S`. With the Screenshot capture method, a toast shows Capturing page 1/N while Smart Mark scrolls through a long page; then the page dims and a scan line sweeps the screen while it analyzes.
-2. Every detected block gets a labeled violet box, and a toast tells you how many blocks were found. No blocks found or Page analysis failed means there is nothing to pick; try other detection settings.
+1. Press `Alt + S`. With the Screenshot capture method, a toast shows Capturing 1/N while Smart Mark scrolls through a long page; then the page dims and a scan line sweeps the screen while it analyzes.
+2. Every detected block gets a labeled violet box, and a toast tells you how many blocks were found. No blocks found or Scan failed means there is nothing to pick; try other detection settings.
 3. Click a block, or press its label key, to drop a marker on it. Pick as many blocks as you need; click a marked block again to remove its marker.
 4. Press `Esc` to leave the mode. The labeled boxes disappear and your markers stay.
 
@@ -67,6 +68,6 @@ Needs Smart Mark 1.1.0 or later.
 - Markers made here are normal markers: undo, redo, save slots, and clear all work on them.
 - Layers you hid stay hidden in the scan, so hide a banner first if it covers what you want (see Hide Layer Mode).
 - The analysis runs inside your browser. The page image is never uploaded.
-- Leave Image mode for more than 60 seconds and the next `Alt + S` loads OpenCV again, so the first scan after a pause is slower.
+- Leave Scan Image mode for more than 60 seconds and the next `Alt + S` loads OpenCV again, so the first scan after a pause is slower.
 
 :::

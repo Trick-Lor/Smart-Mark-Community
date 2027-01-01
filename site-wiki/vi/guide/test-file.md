@@ -9,6 +9,7 @@ Biến các bước vừa ghi thành file cho Playwright, công cụ tự bấm 
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/test-file.vi.mp4" poster="/media/test-file-before.vi.jpg" width="1280" height="720" aria-label="Xuất các bước đã ghi thành file test" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=739s" data-video="q6xBF7BEt8I?start=739&amp;end=792">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -35,7 +36,7 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Xuất các bước đã
 | --- | --- |
 | `Ctrl + Shift + Alt + R` * | xuất bản ghi thành file ZIP (recording.json và recording.spec.ts) |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/record-mode.vi.png)
 
@@ -60,7 +61,7 @@ Cần Smart Mark 1.1.0 trở lên.
 
 - Ô mật khẩu, và các ô đánh dấu là số thẻ, mã dùng một lần, mật khẩu hiện tại hoặc mật khẩu mới, hay có tên, id, nhãn hoặc placeholder trông như bí mật, hoặc có chữ được vẽ thành chấm tròn, không bao giờ được ghi: bước chỉ có `<secret>`.
 - Chữ gõ ở các ô khác được ghi thành `<value>`, trừ khi bạn bật `Ghi giá trị đã gõ` (Record typed values) trong Options > `Chụp & Xuất` (Capture & Export) (mặc định là tắt). Lựa chọn trong danh sách và trạng thái checkbox được giữ nguyên.
-- Khi chưa bật `Ghi giá trị đã gõ` (Record typed values), chữ đã gõ cũng không xuất hiện trong phần mô tả phần tử và địa chỉ trang của các bước sau. Một bước mà mọi cách tìm phần tử của nó đều trích dẫn chữ đã gõ sẽ bị bỏ qua, và một toast báo bước không được ghi vì không có cách nào tìm lại phần tử đó.
+- Khi chưa bật `Ghi giá trị đã gõ` (Record typed values), chữ đã gõ cũng không xuất hiện trong phần mô tả phần tử và địa chỉ trang của các bước sau. Một bước mà mọi cách tìm phần tử của nó đều trích dẫn chữ đã gõ sẽ bị bỏ qua, và một toast báo Không ghi được bước.
 - Ô chọn file và ô ẩn không bao giờ được ghi. Địa chỉ chỉ giữ site và đường dẫn.
 - Các bước nằm trong bộ nhớ tạm, chỉ trong lần tải trang này. Chuyển sang trang khác hoàn toàn thì bản ghi kết thúc và mất, nên hãy xuất trước.
 

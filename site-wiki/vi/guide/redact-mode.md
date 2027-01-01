@@ -9,6 +9,7 @@ Kéo chuột lên thông tin riêng tư, chỗ đó bị làm mờ.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/redact-mode.vi.mp4" poster="/media/redact-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Redact" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=235s" data-video="q6xBF7BEt8I?start=235&amp;end=255">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -37,7 +38,7 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Bật / tắt chế đ�
 | `Ctrl + Shift + X` | bấm để xóa một vùng Redact |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/redact-mode.vi.png)
 
@@ -52,7 +53,7 @@ Cần Smart Mark 1.1.0 trở lên.
 
 1. Nhấn `Alt + B` để bật chế độ Redact. Một toast báo chế độ đã bật.
 2. Kéo một hộp lên thứ cần che rồi thả. Kéo ngắn hơn 6 px thì không vẽ gì; `Esc` giữa lúc kéo bỏ nét đang kéo và thoát chế độ.
-3. `Kiểu Redact` (Redact style) trong Options > `Nhãn & Chú thích` (Labels & Annotations): `Làm mờ` (Blur) (mặc định) hoặc `Hộp đặc` (Solid box). Vùng Redact giữ nguyên kiểu lúc nó được vẽ.
+3. `Kiểu Redact` (Redact style) trong Options > `Nhãn & Chú thích` (Labels & Annotations): `Làm mờ` (Blur) (mặc định) hoặc `Hộp đặc` (Solid box). `Độ mờ vùng che` (Blur strength) ở cùng chỗ chỉnh độ mờ trên trang, từ 5 đến 100 px, mặc định 10; chữ to cần mờ hơn. Vùng Redact giữ nguyên kiểu và độ mờ lúc nó được vẽ.
 4. Trong mọi ảnh Smart Mark tạo ra (tải ảnh chụp, chép vào clipboard, Crop, xuất hướng dẫn), vùng Redact luôn được che, dù đang ở chế độ nào: vùng làm mờ được biến thành các khối thô rồi làm mờ, còn hộp đặc được tô phủ lên; cả hai được áp dụng trước khi vẽ khung marker, nhãn và huy hiệu.
 
 ### Redact không làm được gì

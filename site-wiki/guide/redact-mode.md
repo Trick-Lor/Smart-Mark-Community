@@ -9,6 +9,7 @@ Drag over private details, and that part is blurred.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/redact-mode.en.mp4" poster="/media/redact-mode-before.en.jpg" width="1280" height="720" aria-label="Redact Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=234s" data-video="qp7PZN3tBr0?start=234&amp;end=254">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -37,7 +38,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Redact mode on / off"
 | `Ctrl + Shift + X` | click to remove a redaction |
 | `Esc` | drop the drag in progress and leave the mode |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/redact-mode.en.png)
 
@@ -52,7 +53,7 @@ Needs Smart Mark 1.1.0 or later.
 
 1. Press `Alt + B` to turn on Redact mode. A toast says Redact: ON.
 2. Drag a box over what you want to hide and release. A drag shorter than 6 px draws nothing; `Esc` during a drag drops it and leaves the mode.
-3. `Redact style` in Options > `Labels & Annotations`: `Blur` (default) or `Solid box`. A redaction keeps the style it was drawn with.
+3. `Redact style` in Options > `Labels & Annotations`: `Blur` (default) or `Solid box`. `Blur strength` in the same place sets the blur on the page, 5 to 100 px, 10 by default; large letters need more. A redaction keeps the style and strength it was drawn with.
 4. In every picture Smart Mark makes (screenshot download, clipboard copy, Crop, guide export) a redaction is always covered, whatever mode is on: a blur redaction is turned into coarse blocks and blurred, and a solid one is painted over; both are applied before marker frames, labels and badges are drawn.
 
 ### What a redaction does not do

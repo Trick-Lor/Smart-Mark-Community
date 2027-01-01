@@ -9,6 +9,7 @@ Click 2 things, and 1 red box goes around the whole group.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/element-merge.en.mp4" poster="/media/element-merge-before.en.jpg" width="1280" height="720" aria-label="Merge Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=56s" data-video="qp7PZN3tBr0?start=56&amp;end=78">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -34,7 +35,7 @@ Click 2 things, and 1 red box goes around the whole group.
 | `Ctrl + Shift + Alt + D` | remove all markers on the page |
 | `Esc` | exit the mode |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 

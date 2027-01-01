@@ -21,7 +21,7 @@ Bấm Alt+Z, trỏ vào thứ bạn muốn, bấm chuột. Xong.
 3. Rê chuột lên một phần tử và nhấn `Shift + Z`: marker đầu tiên đã xong. Nhấn `Esc` để thoát.
 
 <div class="sm-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/lzcBs6ZAfHA" title="Video giới thiệu Smart Mark" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/jPAZHR2WEYc" title="Video giới thiệu Smart Mark" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 ## Đánh dấu {#mark}
@@ -73,18 +73,18 @@ Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm.
 
 [Hướng dẫn đầy đủ: Chế độ Merge](/vi/guide/element-merge)
 
-### Chế độ Image {#image-marking}
+### Chế độ Scan Image {#image-marking}
 
 Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn.
 
-<video class="sm-demo" src="/media/image-marking.vi.mp4" poster="/media/image-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Image" muted loop playsinline controls preload="none"></video>
+<video class="sm-demo" src="/media/image-marking.vi.mp4" poster="/media/image-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Scan Image" muted loop playsinline controls preload="none"></video>
 
 | Phím | Làm gì |
 | --- | --- |
 | `Alt + S` | quét trang và hiện các khối có nhãn (nhấn lần nữa để thoát) |
 | `Esc` | thoát chế độ và bỏ các khung nhãn |
 
-[Hướng dẫn đầy đủ: Chế độ Image](/vi/guide/image-marking)
+[Hướng dẫn đầy đủ: Chế độ Scan Image](/vi/guide/image-marking)
 
 ### Chế độ Hide Layer {#hide-layer}
 
@@ -135,7 +135,7 @@ Kéo chuột để vẽ mũi tên chỉ vào đúng chỗ trên trang web.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + R` | bật / tắt chế độ Arrow (kéo để vẽ) |
+| `Alt + R` * | bật / tắt chế độ Arrow (kéo để vẽ) |
 | `Ctrl + Shift + X` | bấm để xóa một mũi tên |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
@@ -151,7 +151,7 @@ Kéo chuột lên thông tin riêng tư, chỗ đó bị làm mờ.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + B` | bật / tắt chế độ Redact (kéo để che) |
+| `Alt + B` * | bật / tắt chế độ Redact (kéo để che) |
 | `Ctrl + Shift + X` | bấm để xóa một vùng Redact |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
@@ -167,7 +167,7 @@ Khung đỏ bị lệch thì kéo lại cho đúng, không phải vẽ lại.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + J` | bật / tắt chế độ Edit |
+| `Alt + J` * | bật / tắt chế độ Edit |
 | `Ctrl + Z` | hoàn tác lần di chuyển hoặc đổi cỡ vừa rồi |
 | `Esc` | thoát chế độ Edit |
 
@@ -185,7 +185,7 @@ Khoanh đến đâu, khung đỏ tự có số 1, 2, 3 đến đó.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + N` | bật / tắt đánh số bước |
+| `Alt + N` * | bật / tắt đánh số bước |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
@@ -199,7 +199,7 @@ Viết vài chữ ngay trên khung đỏ, để nói chỗ đó là gì.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + L` | viết nhãn lên marker đang trỏ (hoặc marker mới nhất) |
+| `Alt + L` * | viết nhãn lên marker bạn click |
 | `Esc` | bỏ nhãn hoặc ghi chú đang sửa |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
@@ -208,13 +208,13 @@ _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shor
 
 ### Ghi chú {#notes}
 
-Gắn lời giải thích dài vào khung đỏ, bấm vào là mở ra đọc.
+Gắn lời giải thích dài vào khung đỏ, bấm ô nhỏ ở góc khung là mở ra đọc.
 
 <video class="sm-demo" src="/media/notes.vi.mp4" poster="/media/notes-before.vi.jpg" width="1280" height="720" aria-label="Ghi chú" muted loop playsinline controls preload="none"></video>
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + M` | viết ghi chú lên marker đang trỏ (hoặc marker mới nhất) |
+| `Alt + M` * | viết ghi chú lên marker bạn click |
 | `Esc` | bỏ nhãn hoặc ghi chú đang sửa |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
@@ -229,7 +229,7 @@ Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + P` | đổi sang màu marker có sẵn kế tiếp |
+| `Alt + P` * | đổi sang màu marker có sẵn kế tiếp |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
@@ -297,7 +297,7 @@ Khoanh đỏ chỗ cần chỉ trên trang web, rồi lưu trang thành ảnh đ
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + S` | tải về ảnh PNG của trang kèm các marker |
+| `Ctrl + Shift + Alt + S` * | tải về ảnh PNG của trang kèm các marker |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
@@ -311,7 +311,7 @@ Chờ vài giây rồi mới chụp, để bạn kịp mở menu.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + S` | tải ảnh về thành file PNG |
+| `Ctrl + Shift + Alt + S` * | tải ảnh về thành file PNG |
 | `Esc` | hủy lần đếm ngược |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
@@ -326,7 +326,7 @@ Chụp trang có khung đỏ, rồi dán thẳng vào chat, tài liệu hay bả
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + C` | chép ảnh trang kèm marker vào clipboard |
+| `Ctrl + Shift + Alt + C` * | chép ảnh trang kèm marker vào clipboard |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
@@ -340,7 +340,7 @@ Kéo một khung, chỉ phần trong khung được chụp.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + C` | bật / tắt chế độ Crop (kéo một hộp để chụp) |
+| `Alt + C` * | bật / tắt chế độ Crop (kéo một hộp để chụp) |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
@@ -354,8 +354,8 @@ Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + G` | tải hướng dẫn từng bước về thành file ZIP |
-| `Alt + N` | bật / tắt đánh số bước |
+| `Ctrl + Shift + Alt + G` * | tải hướng dẫn từng bước về thành file ZIP |
+| `Alt + N` * | bật / tắt đánh số bước |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
@@ -363,13 +363,13 @@ _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shor
 
 ### Chép locator {#copy-locator}
 
-Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động.
+Locator là dòng code chỉ đúng một chỗ trên trang. Bấm vào chỗ đó là chép được, để dán vào bài test tự động.
 
 <video class="sm-demo" src="/media/copy-locator.vi.mp4" poster="/media/copy-locator-before.vi.jpg" width="1280" height="720" aria-label="Chép locator" muted loop playsinline controls preload="none"></video>
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + L` | chép locator của marker hoặc phần tử dưới con trỏ |
+| `Ctrl + Shift + Alt + L` * | chép locator của marker hoặc phần tử bạn click |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
@@ -383,7 +383,7 @@ Smart Mark ghi lại từng lần bạn bấm trên trang, đánh số 1, 2, 3.
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + U` | bật / tắt chế độ Record |
+| `Alt + U` * | bật / tắt chế độ Record |
 | `Esc` | dừng ghi |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
@@ -398,7 +398,7 @@ Biến các bước vừa ghi thành file cho Playwright, công cụ tự bấm 
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + R` | xuất bản ghi thành file ZIP (recording.json và recording.spec.ts) |
+| `Ctrl + Shift + Alt + R` * | xuất bản ghi thành file ZIP (recording.json và recording.spec.ts) |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
@@ -412,35 +412,22 @@ _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shor
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + I` | nhập một file ghi lại; các bước của nó thành marker đánh số |
+| `Ctrl + Shift + Alt + I` * | nhập một file ghi lại; các bước của nó thành marker đánh số |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
 
 [Hướng dẫn đầy đủ: Nhập tệp bản ghi](/vi/guide/import-recording)
 
-### Lưu ảnh chuẩn cho vùng của một marker {#save-baseline}
-
-Marker là khung bạn khoanh. Ảnh chuẩn là ảnh chụp chỗ đó khi nó còn đúng, để sau này xem có gì đổi.
-
-<video class="sm-demo" src="/media/save-baseline.vi.mp4" poster="/media/save-baseline-before.vi.jpg" width="1280" height="720" aria-label="Lưu ảnh chuẩn cho vùng của một marker" muted loop playsinline controls preload="none"></video>
-
-| Phím | Làm gì |
-| --- | --- |
-| `Ctrl + Shift + Alt + B` | lưu ảnh chuẩn của vùng marker |
-
-_* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
-
-[Hướng dẫn đầy đủ: Lưu ảnh chuẩn cho vùng của một marker](/vi/guide/save-baseline)
-
 ### So sánh trực quan {#visual-compare}
 
-So trang bây giờ với ảnh đã lưu, chỗ nào đổi thì được tô hồng.
+Chụp lại một chỗ trên trang web, sau này so xem có gì đổi. Chỗ đổi hiện màu hồng.
 
 <video class="sm-demo" src="/media/visual-compare.vi.mp4" poster="/media/visual-compare-before.vi.jpg" width="1280" height="720" aria-label="So sánh trực quan" muted loop playsinline controls preload="none"></video>
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + V` | so vùng với ảnh chuẩn của nó |
+| `Ctrl + Shift + Alt + B` * | lưu ảnh chuẩn của vùng marker |
+| `Ctrl + Shift + Alt + V` * | so vùng với ảnh chuẩn của nó |
 | `Esc` | gỡ lớp tô màu của một lần so sánh |
 
 _* Phím mặc định tắt, bật trong Options > `Phím tắt` (Keyboard Shortcuts)._
@@ -486,17 +473,17 @@ Marker là khung bạn khoanh. Bấm vào khung nào thì chỉ khung đó mất
 
 [Hướng dẫn đầy đủ: Xóa marker](/vi/guide/remove-marker)
 
-### Xóa mọi marker trên trang {#remove-all}
+### Xóa tất cả marker {#remove-all}
 
 Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết.
 
-<video class="sm-demo" src="/media/remove-all.vi.mp4" poster="/media/remove-all-before.vi.jpg" width="1280" height="720" aria-label="Xóa mọi marker trên trang" muted loop playsinline controls preload="none"></video>
+<video class="sm-demo" src="/media/remove-all.vi.mp4" poster="/media/remove-all-before.vi.jpg" width="1280" height="720" aria-label="Xóa tất cả marker" muted loop playsinline controls preload="none"></video>
 
 | Phím | Làm gì |
 | --- | --- |
 | `Ctrl + Shift + Alt + D` | xóa mọi marker trên trang |
 
-[Hướng dẫn đầy đủ: Xóa mọi marker trên trang](/vi/guide/remove-all)
+[Hướng dẫn đầy đủ: Xóa tất cả marker](/vi/guide/remove-all)
 
 ### Lưu bố cục {#save-layout}
 
@@ -590,7 +577,7 @@ Quên phím thì gõ tên lệnh, Smart Mark làm ngay.
 
 ### Quyền theo trang {#site-control}
 
-Trang web nào có phím trùng thì tắt Smart Mark ở riêng trang đó.
+Có trang web dùng cùng phím tắt với Smart Mark, nên bấm phím thì trang web chạy, Smart Mark không chạy. Ở đây bạn chọn lại cho từng trang, hoặc tắt Smart Mark ở trang đó.
 
 <video class="sm-demo" src="/media/site-control.vi.mp4" poster="/media/site-control-before.vi.jpg" width="1280" height="720" aria-label="Quyền theo trang" muted loop playsinline controls preload="none"></video>
 

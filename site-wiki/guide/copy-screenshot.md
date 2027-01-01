@@ -9,6 +9,7 @@ Take a picture of the page with its red box, and paste it right into a chat, a d
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/copy-screenshot.en.mp4" poster="/media/copy-screenshot-before.en.jpg" width="1280" height="720" aria-label="Copy screenshot with markers" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=583s" data-video="qp7PZN3tBr0?start=583&amp;end=619">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -35,7 +36,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Copy screenshot with 
 | --- | --- |
 | `Ctrl + Shift + Alt + C` * | copy a picture of the page with its markers to the clipboard |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/crop-clipboard.en.png)
 
@@ -49,20 +50,20 @@ Needs Smart Mark 1.1.0 or later.
 ### Copy to the clipboard
 
 1. Mark what you want to point out.
-2. Press `Ctrl + Shift + Alt + C`. A toast says Screenshot copied. On a page longer than the window, Rendering the page... comes first.
+2. Press `Ctrl + Shift + Alt + C`. A toast says Screenshot copied. On a page longer than the window, Taking screenshot comes first.
 3. Paste the picture into a chat, a document or a bug report.
 4. `Ctrl + Shift + Alt + S` downloads the same picture as a file instead (see Screenshot with Markers).
 
 ### When the clipboard says no
 
 - A page or the browser can refuse the clipboard: a page that is not secure, a page policy that blocks it, a window that lost focus, or a picture that took too long to render after your key press.
-- Then Smart Mark saves the picture as a file and the toast says Could not copy here - saved as a file instead. Look in your downloads.
+- Then Smart Mark saves the picture as a file and the toast says Saved as file. Look in your downloads.
 
 ### Tips
 
 - A page longer than the window is drawn from a copy of it. A menu that opens only on mouse hover (CSS `:hover`) and a video or an embedded page of another site are not in it. Crop takes the screen as it is, videos and embedded pages included.
 - The picture is made inside your browser and nothing is uploaded.
-- A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, cannot be captured: the toast says Screenshot export failed.
+- A page whose rendered size is over 30 000 px on a side, or about 67 million pixels in all, cannot be captured: the toast says Screenshot failed.
 - A redaction is always covered in the picture, whatever mode is on.
 
 :::

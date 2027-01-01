@@ -9,6 +9,7 @@ Choose if an oval sits tight around a thing or leaves room.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-fit.en.mp4" poster="/media/marker-fit-before.en.jpg" width="1280" height="720" aria-label="Fit type" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=420s" data-video="qp7PZN3tBr0?start=420&amp;end=445">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -31,7 +32,7 @@ Choose if an oval sits tight around a thing or leaves room.
 | --- | --- |
 | `Alt + W` | cycle fit: `Inscribe`, `Median`, `Circumscribe` |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 

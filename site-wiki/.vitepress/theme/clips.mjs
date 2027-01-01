@@ -11,7 +11,9 @@ const watchVideo = (event) => {
   event.preventDefault();
   const button = event.currentTarget;
   const player = document.createElement("iframe");
-  player.src = `${PLAYER}${button.dataset.video}?autoplay=1`;
+  // A page without a video of its own plays its part of the long one: "id?start=34&end=54".
+  const [id, part] = button.dataset.video.split("?");
+  player.src = `${PLAYER}${id}?autoplay=1${part ? `&${part}` : ""}`;
   player.title = button.textContent;
   player.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
   player.allowFullscreen = true;

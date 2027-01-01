@@ -9,6 +9,7 @@ Lỡ hoàn tác quá tay thì lấy lại khung vừa mất.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/redo.vi.mp4" poster="/media/redo-before.vi.jpg" width="1280" height="720" aria-label="Làm lại" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=915s" data-video="q6xBF7BEt8I?start=915&amp;end=939">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -31,7 +32,7 @@ Lỡ hoàn tác quá tay thì lấy lại khung vừa mất.
 | --- | --- |
 | `Ctrl + Y` | làm lại thao tác vừa hoàn tác |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 

@@ -9,6 +9,7 @@ A marker is the box you put around something. Change its color, so that each col
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-palette.en.mp4" poster="/media/marker-palette-before.en.jpg" width="1280" height="720" aria-label="Marker color" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=371s" data-video="qp7PZN3tBr0?start=371&amp;end=397">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -35,7 +36,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Next marker color".
 | --- | --- |
 | `Alt + P` * | next marker color preset |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/marker-palette.en.png)
 

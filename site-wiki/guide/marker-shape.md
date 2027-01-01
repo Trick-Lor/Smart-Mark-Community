@@ -9,6 +9,7 @@ Turn the rectangle into an oval or a diamond.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-shape.en.mp4" poster="/media/marker-shape-before.en.jpg" width="1280" height="720" aria-label="Shape" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=398s" data-video="qp7PZN3tBr0?start=398&amp;end=419">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -31,7 +32,7 @@ Turn the rectangle into an oval or a diamond.
 | --- | --- |
 | `Alt + O` | cycle shape: `Rectangle`, `Oval`, `Diamond` |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 

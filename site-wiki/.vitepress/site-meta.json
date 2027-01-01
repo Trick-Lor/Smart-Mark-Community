@@ -5,16 +5,19 @@
   "storeUrl": "https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl",
   "firstGuide": "/guide/element-marking",
   "aboutPath": "/about",
+  "changelogPath": "/changelog",
   "labels": {
     "en": {
       "guide": "Guide",
       "about": "About",
+      "changelog": "Changelog",
       "themeLabel": "Theme",
       "demoTitle": "Smart Mark demo"
     },
     "vi": {
       "guide": "Hướng dẫn",
       "about": "Giới thiệu",
+      "changelog": "Changelog",
       "themeLabel": "Chủ đề",
       "demoTitle": "Video giới thiệu Smart Mark"
     }
@@ -30,14 +33,14 @@
   "ogImage": "https://smartmark.hoducanh.com/og-image.png",
   "video": {
     "en": {
-      "id": "GYL93BwKc4g",
-      "date": "2026-12-27T23:57:00+07:00",
-      "length": "PT1M44S"
+      "id": "xWevY-sP9xk",
+      "date": "2027-01-01T09:38:00+07:00",
+      "length": "PT2M41S"
     },
     "vi": {
-      "id": "lzcBs6ZAfHA",
-      "date": "2026-12-27T23:57:00+07:00",
-      "length": "PT1M44S"
+      "id": "jPAZHR2WEYc",
+      "date": "2027-01-01T09:38:00+07:00",
+      "length": "PT2M41S"
     }
   },
   "oldPages": [
@@ -47,7 +50,8 @@
     "cleanup",
     "labels-notes-steps",
     "crop-clipboard",
-    "keep-and-auto-mark"
+    "keep-and-auto-mark",
+    "save-baseline"
   ],
   "pages": {
     "en": [
@@ -71,8 +75,8 @@
           },
           {
             "path": "/guide/image-marking",
-            "title": "Image Mode",
-            "summary": "Smart Mark finds the boxes in a picture, you only pick one."
+            "title": "Scan Image Mode",
+            "summary": "Smart Mark finds the boxes in a picture. You just pick one."
           },
           {
             "path": "/guide/hide-layer",
@@ -117,12 +121,12 @@
           {
             "path": "/guide/labels",
             "title": "Labels",
-            "summary": "Write a few words right on a red box, to say what it is."
+            "summary": "Write a few words on a red box, to say what it is."
           },
           {
             "path": "/guide/notes",
             "title": "Notes",
-            "summary": "Pin a longer explanation to a red box. A click opens it."
+            "summary": "Pin a longer explanation to a red box. Click the small box at its corner to read it."
           },
           {
             "path": "/guide/marker-palette",
@@ -182,7 +186,7 @@
           {
             "path": "/guide/copy-locator",
             "title": "Copy Locator",
-            "summary": "A locator is the line of code that finds one place on a page. Copy it here, paste it into an automatic test."
+            "summary": "For people who write tests: a locator is the line of code that finds one thing on a page. Click the thing to copy its line."
           },
           {
             "path": "/guide/record-mode",
@@ -200,14 +204,9 @@
             "summary": "A coworker recorded the steps on a web page and sent you the file. Open it, and the page shows a number at each place to click."
           },
           {
-            "path": "/guide/save-baseline",
-            "title": "Save a baseline picture of a marker's region",
-            "summary": "A marker is the box you put around something. A baseline is a picture of that place taken while it is right, to see later what changed."
-          },
-          {
             "path": "/guide/visual-compare",
             "title": "Visual Compare",
-            "summary": "Compare the page with the picture you saved, and what changed turns pink."
+            "summary": "Save a picture of one place on a web page, and check later what changed. Changes turn pink."
           }
         ]
       },
@@ -231,7 +230,7 @@
           },
           {
             "path": "/guide/remove-all",
-            "title": "Remove every marker on the page",
+            "title": "Remove All Markers",
             "summary": "A marker is the box you put around something. Press once, and every box on the page is gone."
           },
           {
@@ -277,7 +276,7 @@
           {
             "path": "/guide/site-control",
             "title": "Site Access",
-            "summary": "A web page needs the same keys? Turn Smart Mark off on that site only."
+            "summary": "Some websites use the same keys as Smart Mark, and then the website gets them. Here you change that for each site, or turn Smart Mark off there."
           }
         ]
       }
@@ -303,7 +302,7 @@
           },
           {
             "path": "/vi/guide/image-marking",
-            "title": "Chế độ Image",
+            "title": "Chế độ Scan Image",
             "summary": "Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn."
           },
           {
@@ -354,7 +353,7 @@
           {
             "path": "/vi/guide/notes",
             "title": "Ghi chú",
-            "summary": "Gắn lời giải thích dài vào khung đỏ, bấm vào là mở ra đọc."
+            "summary": "Gắn lời giải thích dài vào khung đỏ, bấm ô nhỏ ở góc khung là mở ra đọc."
           },
           {
             "path": "/vi/guide/marker-palette",
@@ -414,7 +413,7 @@
           {
             "path": "/vi/guide/copy-locator",
             "title": "Chép locator",
-            "summary": "Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động."
+            "summary": "Locator là dòng code chỉ đúng một chỗ trên trang. Bấm vào chỗ đó là chép được, để dán vào bài test tự động."
           },
           {
             "path": "/vi/guide/record-mode",
@@ -432,14 +431,9 @@
             "summary": "Đồng nghiệp ghi lại các bước trên một trang web rồi gửi file cho bạn. Mở file đó, trang hiện số ở từng chỗ cần bấm."
           },
           {
-            "path": "/vi/guide/save-baseline",
-            "title": "Lưu ảnh chuẩn cho vùng của một marker",
-            "summary": "Marker là khung bạn khoanh. Ảnh chuẩn là ảnh chụp chỗ đó khi nó còn đúng, để sau này xem có gì đổi."
-          },
-          {
             "path": "/vi/guide/visual-compare",
             "title": "So sánh trực quan",
-            "summary": "So trang bây giờ với ảnh đã lưu, chỗ nào đổi thì được tô hồng."
+            "summary": "Chụp lại một chỗ trên trang web, sau này so xem có gì đổi. Chỗ đổi hiện màu hồng."
           }
         ]
       },
@@ -463,7 +457,7 @@
           },
           {
             "path": "/vi/guide/remove-all",
-            "title": "Xóa mọi marker trên trang",
+            "title": "Xóa tất cả marker",
             "summary": "Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết."
           },
           {
@@ -509,7 +503,7 @@
           {
             "path": "/vi/guide/site-control",
             "title": "Quyền theo trang",
-            "summary": "Trang web nào có phím trùng thì tắt Smart Mark ở riêng trang đó."
+            "summary": "Có trang web dùng cùng phím tắt với Smart Mark, nên bấm phím thì trang web chạy, Smart Mark không chạy. Ở đây bạn chọn lại cho từng trang, hoặc tắt Smart Mark ở trang đó."
           }
         ]
       }

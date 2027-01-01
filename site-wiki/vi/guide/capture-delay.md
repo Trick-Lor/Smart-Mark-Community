@@ -9,6 +9,7 @@ Chờ vài giây rồi mới chụp, để bạn kịp mở menu.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/capture-delay.vi.mp4" poster="/media/capture-delay-before.vi.jpg" width="1280" height="720" aria-label="Độ trễ khi chụp" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=523s" data-video="q6xBF7BEt8I?start=523&amp;end=575">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -36,7 +37,7 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Xuất ảnh chụp kèm
 | `Ctrl + Shift + Alt + S` * | tải ảnh về thành file PNG |
 | `Esc` | hủy lần đếm ngược |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/crop-clipboard.vi.png)
 

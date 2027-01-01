@@ -9,6 +9,7 @@ Save the red boxes on a page, and use them again next time.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/save-layout.en.mp4" poster="/media/save-layout-before.en.jpg" width="1280" height="720" aria-label="Save Layouts" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=994s" data-video="qp7PZN3tBr0?start=994&amp;end=1030">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -31,7 +32,7 @@ Save the red boxes on a page, and use them again next time.
 | --- | --- |
 | `Ctrl + Shift + Alt + 0-9` | save current markers to slot N |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 
@@ -41,17 +42,17 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 
 1. Press `Ctrl + Shift + Alt + 0-9` to save the current markers to slot 0 through 9.
 2. The popup highlights which slots are occupied.
-3. With no markers on the page, saving does nothing: a toast says No markers on this page, and the slot keeps what it held.
+3. With no markers on the page, saving does nothing: a toast says No markers yet, and the slot keeps what it held.
 
 ### Manage slots
 
-- Options > `Marker Slots`: the x on a slot tile deletes that slot; `Delete all slots` wipes every slot after you confirm.
-- `Confirm overwrite`: saving into a slot that already holds markers then needs a second press within 3 seconds; the first press only shows a toast.
+- Options > `Marker Slots`: the x on a slot tile deletes that slot, `Delete all slots` wipes every slot. Both ask first, because a slot does not come back.
+- `Confirm overwrite` (off by default): saving into a slot that already holds markers needs a second press within 3 seconds; the first press only asks. Off: the slot is overwritten at once.
 - `Slots shown` (1-10) sets how many tiles the popup and Options show. Hidden slots keep their shortcuts and their data.
 
 ### Tips
 
 - Numpad number keys also work for the slot shortcuts.
-- Slots live in Chrome's own storage. With Chrome sync on, Chrome copies them to your other signed-in browsers; Smart Mark itself sends them nowhere.
+- Slots stay on this device, in Chrome's own storage. Smart Mark sends them nowhere.
 
 :::

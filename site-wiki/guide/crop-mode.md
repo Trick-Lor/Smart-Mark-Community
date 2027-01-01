@@ -9,6 +9,7 @@ Drag a box, and only what is inside it becomes a picture.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/crop-mode.en.mp4" poster="/media/crop-mode-before.en.jpg" width="1280" height="720" aria-label="Crop Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=620s" data-video="qp7PZN3tBr0?start=620&amp;end=644">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -35,7 +36,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Crop mode on / off".
 | --- | --- |
 | `Alt + C` * | turn Crop mode on or off (drag a box to capture it) |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/crop-clipboard.en.png)
 

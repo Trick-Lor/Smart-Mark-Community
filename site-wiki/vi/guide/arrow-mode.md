@@ -9,6 +9,7 @@ Kéo chuột để vẽ mũi tên chỉ vào đúng chỗ trên trang web.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/arrow-mode.vi.mp4" poster="/media/arrow-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Arrow" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=215s" data-video="q6xBF7BEt8I?start=215&amp;end=234">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -37,7 +38,7 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Bật / tắt chế đ�
 | `Ctrl + Shift + X` | bấm để xóa một mũi tên |
 | `Esc` | bỏ nét đang kéo và thoát chế độ |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/arrow-mode.vi.png)
 

@@ -9,6 +9,7 @@ Lưu các khung đỏ đang có trên trang, lần sau mở ra dùng tiếp.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/save-layout.vi.mp4" poster="/media/save-layout-before.vi.jpg" width="1280" height="720" aria-label="Lưu bố cục" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=984s" data-video="q6xBF7BEt8I?start=984&amp;end=1020">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -31,7 +32,7 @@ Lưu các khung đỏ đang có trên trang, lần sau mở ra dùng tiếp.
 | --- | --- |
 | `Ctrl + Shift + Alt + 0-9` | lưu marker hiện tại vào ô N |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 
@@ -46,12 +47,12 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Quản lý ô lưu
 
 - Options > `Ô lưu marker` (Marker Slots): dấu x trên một ô xóa ô đó; `Xóa mọi ô` (Delete all slots) xóa mọi ô sau khi bạn xác nhận.
-- `Xác nhận ghi đè` (Confirm overwrite): khi bật, lưu vào ô đã có marker phải nhấn lần hai trong vòng 3 giây; lần nhấn đầu chỉ hiện toast.
+- `Xác nhận ghi đè` (Confirm overwrite) (tắt sẵn): khi bật, lưu vào ô đã có marker phải nhấn lần hai trong vòng 3 giây; lần nhấn đầu chỉ hỏi lại. Tắt đi thì ghi đè ngay.
 - `Số ô hiện` (Slots shown) (1-10) đặt số ô hiện trong popup và Options. Ô bị ẩn vẫn giữ phím tắt và dữ liệu.
 
 ### Mẹo
 
 - Phím số trên bàn phím số (numpad) cũng dùng được cho phím tắt ô lưu.
-- Ô lưu nằm trong bộ nhớ riêng của Chrome. Nếu bật đồng bộ Chrome, chính Chrome chép chúng sang các trình duyệt bạn đã đăng nhập; Smart Mark tự nó không gửi đi đâu.
+- Ô lưu ở lại máy này, trong bộ nhớ riêng của Chrome. Smart Mark không gửi đi đâu.
 
 :::

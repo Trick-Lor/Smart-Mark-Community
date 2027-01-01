@@ -9,6 +9,7 @@ A coworker recorded the steps on a web page and sent you the file. Open it, and 
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/import-recording.en.mp4" poster="/media/import-recording-before.en.jpg" width="1280" height="720" aria-label="Import a recording file" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=802s" data-video="qp7PZN3tBr0?start=802&amp;end=834">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -35,7 +36,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Import a recording fi
 | --- | --- |
 | `Ctrl + Shift + Alt + I` * | import a recording file; its steps become numbered markers |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/record-mode.en.png)
 
@@ -48,9 +49,9 @@ Needs Smart Mark 1.1.0 or later.
 
 ### Import a recording
 
-1. Press `Ctrl + Shift + Alt + I`. A file picker opens for a local `.json` file: a Chrome DevTools Recorder export, a @puppeteer/replay user flow, or the `recording.json` from Smart Mark's own ZIP. If the browser does not allow the picker, a toast asks you to press the key again.
+1. Press `Ctrl + Shift + Alt + I`. A file picker opens for a local `.json` file: a DevTools Recorder export, a @puppeteer/replay user flow, or the `recording.json` from Smart Mark's own ZIP. If the browser does not allow the picker, a toast asks you to press the key again.
 2. Each step that points at an element, and finds exactly one match on this page, gets a numbered marker and a label with the action (Click, Type, Select, Check, Press Enter). The typed text in the file is never shown.
-3. Steps that could not be placed are listed in a panel at the top right with their place in the file, the action and the reason. `Esc` or the close button closes it. A toast gives the counts.
+3. Steps that could not be placed are listed in a panel at the top right with their place in the file, the action and the reason. `Esc` or the close button closes it.
 4. One `Ctrl + Z` removes every marker of the import; `Ctrl + Y` brings them back.
 
 ### Import limits

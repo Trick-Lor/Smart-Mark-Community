@@ -1,21 +1,22 @@
 ---
 title: "Write on a web page"
-description: "Write a few words right on a red box, to say what it is. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
+description: "Write a few words on a red box, to say what it is. Smart Mark is a free Chrome extension to mark and highlight any web page with keyboard shortcuts."
 ---
 
 # Labels
 
-Write a few words right on a red box, to say what it is.
+Write a few words on a red box, to say what it is.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/labels.en.mp4" poster="/media/labels-before.en.jpg" width="1280" height="720" aria-label="Labels" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=302s" data-video="qp7PZN3tBr0?start=302&amp;end=335">&#9654; Guide video</a>
 </div>
 
 ## How to use
 
-1. Press `Alt + Z`, click what you want to show, press `Esc`. Keep the pointer on the red box.
+1. Press `Alt + Z`, click what you want to show, a red box shows. Press `Esc`.
 2. Press `Alt + Y`. The command search opens. Type "a label", press `Enter`.
-3. Type your words, press `Enter`. They show on the box.
+3. Click the red box, type your words, press `Enter`. They show on the box. Press `Esc` to stop.
 
 **You get:** A red box with your words.
 
@@ -33,14 +34,14 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Write a label on a ma
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + L` * | write a label on the marker under the pointer (or the newest marker) |
+| `Alt + L` * | write a label on the marker you click |
 | `Esc` | drop the label or note you are editing |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/labels-notes-steps.en.png)
 
-Needs Smart Mark 1.1.0 or later.
+Needs Smart Mark 1.2.0 or later.
 
 ### Before you start
 
@@ -49,9 +50,9 @@ Needs Smart Mark 1.1.0 or later.
 
 ### Write a label
 
-1. Point at a marker and press `Alt + L`. If the pointer is on no marker, the newest marker is used. A one-line box opens where the label will sit.
-2. Type up to 80 characters.
-3. Press `Enter` or click elsewhere on the page, also while a marking mode is on, to keep the text. `Esc` drops the edit. Keeping an empty text removes the label.
+1. Press `Alt + L`, then point at a marker. It lights up. Click it, and a box opens where the label will sit.
+2. Type up to 80 characters. `Shift + Enter` or `Alt + Enter` starts a new line.
+3. Press `Enter`, `Ctrl + Enter` or click elsewhere to keep the text. `Esc` drops the edit. Keeping an empty text removes the label. Click another marker to go on, `Esc` to stop.
 4. While the box has focus no Smart Mark shortcut fires and the page gets none of your keys.
 5. With no marker on the page, `Alt + L` goes to the page as usual.
 

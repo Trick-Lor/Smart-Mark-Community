@@ -1,28 +1,29 @@
 ---
 title: "Copy locator Playwright, CSS, XPath"
-description: "Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
+description: "Locator là dòng code chỉ đúng một chỗ trên trang. Bấm vào chỗ đó là chép được, để dán vào bài test tự động. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
 # Chép locator
 
-Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động.
+Locator là dòng code chỉ đúng một chỗ trên trang. Bấm vào chỗ đó là chép được, để dán vào bài test tự động.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/copy-locator.vi.mp4" poster="/media/copy-locator-before.vi.jpg" width="1280" height="720" aria-label="Chép locator" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=671s" data-video="q6xBF7BEt8I?start=671&amp;end=714">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
 
-1. Trỏ chuột vào chỗ bạn muốn.
-2. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "locator", bấm `Enter`.
-3. Mở bài test, bấm `Ctrl + V`. Dòng code hiện ra.
+1. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "locator", bấm `Enter`.
+2. Trỏ vào chỗ bạn muốn, chỗ đó sáng lên. Bấm chuột, dòng code được chép.
+3. Mở file test trong phần mềm viết code, bấm vào dòng trống, bấm `Ctrl + V`. Dòng code hiện ra.
 
 **Kết quả:** 1 dòng code, ví dụ `await expect(page.getByTestId('todo-title')).toBeVisible();`
 
 **Dùng để:** cho máy tự kiểm tra một dòng có hiện trên trang hay không.
 
 ::: warning * Có phím nhanh hơn: `Ctrl + Shift + Alt + L`, đang tắt sẵn.
-Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Chép locator của marker hoặc phần tử dưới con trỏ".
+Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Chép locator của marker hoặc phần tử".
 :::
 
 [Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
@@ -33,13 +34,13 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Chép locator của mark
 
 | Phím | Làm gì |
 | --- | --- |
-| `Ctrl + Shift + Alt + L` * | chép locator của marker hoặc phần tử dưới con trỏ |
+| `Ctrl + Shift + Alt + L` * | chép locator của marker hoặc phần tử bạn click |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/copy-locator.vi.png)
 
-Cần Smart Mark 1.1.0 trở lên.
+Cần Smart Mark 1.2.0 trở lên.
 
 ### Trước khi bắt đầu
 
@@ -48,16 +49,16 @@ Cần Smart Mark 1.1.0 trở lên.
 
 ### Từng bước
 
-1. Rê chuột lên một marker hoặc một phần tử trên trang.
-2. Nhấn `Ctrl + Shift + Alt + L`.
-3. Một dòng được chép vào clipboard và một toast hiện nó (cắt ở 80 ký tự).
+1. Nhấn `Ctrl + Shift + Alt + L`.
+2. Trỏ vào một marker hoặc một phần tử trên trang, nó sáng lên. Click vào nó.
+3. Một dòng được chép vào clipboard và toast báo Đã chép locator.
 4. Dán vào bài test của bạn.
 
 ### Nó trỏ vào đâu
 
-- Marker nhỏ nhất dưới con trỏ được tạo bằng chế độ Element, dùng các locator đã lưu lúc marker được tạo.
-- Nếu không, là phần tử trang đang nằm dưới con trỏ.
-- Không có gì để trỏ: một toast báo không tìm thấy locator.
+- Marker nhỏ nhất ở chỗ bạn click, nếu nó được tạo bằng chế độ Element, dùng các locator đã lưu lúc marker được tạo.
+- Nếu không, là phần tử trang ở chỗ bạn click.
+- Không tìm được cách nào chỉ đúng nó: toast báo Không có locator.
 
 ### Chọn định dạng
 
@@ -69,8 +70,8 @@ Cần Smart Mark 1.1.0 trở lên.
 ### Giới hạn
 
 - CSS selector không có dạng cho vai trò hay label, và XPath không có dạng cho vai trò. Dạng chữ của CSS `tag:text-is("x")` chỉ chạy trong Playwright.
-- Phần tử nằm trong shadow root không có XPath: một toast báo vậy và không chép gì.
-- Nếu trang hoặc trình duyệt từ chối clipboard, toast hiện dòng đó (cắt ở 240 ký tự) để bạn tự bôi đen và chép.
-- Dòng nào có chứa ký tự xuống dòng hoặc ký tự điều khiển khác thì không bao giờ được chép: Smart Mark dùng dạng kế tiếp mà nó viết được, và khi không còn dạng nào thì toast báo không tìm thấy locator.
+- Phần tử nằm trong shadow root không có XPath: toast báo Không dùng được XPath và không chép gì.
+- Nếu trang hoặc trình duyệt từ chối clipboard, toast báo Không chép được.
+- Dòng nào có chứa ký tự xuống dòng hoặc ký tự điều khiển khác thì không bao giờ được chép: Smart Mark dùng dạng kế tiếp mà nó viết được, và khi không còn dạng nào thì toast báo Không có locator.
 
 :::

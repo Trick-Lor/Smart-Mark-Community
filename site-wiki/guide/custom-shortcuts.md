@@ -9,6 +9,7 @@ Change a key to one that is easier, or switch on a key that is off.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/custom-shortcuts.en.mp4" poster="/media/custom-shortcuts-before.en.jpg" width="1280" height="720" aria-label="Shortcuts" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1291s" data-video="qp7PZN3tBr0?start=1291&amp;end=1355">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -32,7 +33,7 @@ Change a key to one that is easier, or switch on a key that is off.
 | `Ctrl + ,` | open the popup |
 | `Ctrl + Alt + ,` | open the Options page |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 
@@ -48,7 +49,7 @@ The combos above are the defaults; all except `Esc` can be rebound on the Option
 ### Tips
 
 - `Esc` cannot be rebound. The popup shortcut `Ctrl + ,` belongs to Chrome: change it at chrome://extensions/shortcuts.
-- Some actions ship without a key (for example Toggle combo display); `Edit` gives them one.
+- Some actions ship without a key (for example `Key combo in the toast on / off`); `Edit` gives them one.
 - Untick a row's checkbox to switch that shortcut off; its combo is kept and shown struck through.
 - `Turn all on` above the list switches on every shortcut that is off, in one click; the number on it says how many are off.
 - The popup and options shortcut lists always show your live combos.

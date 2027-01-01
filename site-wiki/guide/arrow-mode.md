@@ -9,6 +9,7 @@ Drag to draw an arrow that points at the right place on a page.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/arrow-mode.en.mp4" poster="/media/arrow-mode-before.en.jpg" width="1280" height="720" aria-label="Arrow Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=214s" data-video="qp7PZN3tBr0?start=214&amp;end=233">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -37,7 +38,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Arrow mode on / off".
 | `Ctrl + Shift + X` | click to remove an arrow |
 | `Esc` | drop the drag in progress and leave the mode |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/arrow-mode.en.png)
 

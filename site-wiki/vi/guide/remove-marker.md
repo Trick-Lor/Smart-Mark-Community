@@ -9,6 +9,7 @@ Marker là khung bạn khoanh. Bấm vào khung nào thì chỉ khung đó mất
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/remove-marker.vi.mp4" poster="/media/remove-marker-before.vi.jpg" width="1280" height="720" aria-label="Xóa marker" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=940s" data-video="q6xBF7BEt8I?start=940&amp;end=960">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -32,7 +33,7 @@ Marker là khung bạn khoanh. Bấm vào khung nào thì chỉ khung đó mất
 | `Ctrl + Shift + D` | bấm để xóa một marker bất kỳ |
 | `Esc` | thoát chế độ xóa |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 

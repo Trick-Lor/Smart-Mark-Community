@@ -9,6 +9,7 @@ A red box is a bit off? Drag it into place, no need to draw it again.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/edit-mode.en.mp4" poster="/media/edit-mode-before.en.jpg" width="1280" height="720" aria-label="Edit Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=255s" data-video="qp7PZN3tBr0?start=255&amp;end=275">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -37,7 +38,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Edit mode on / off".
 | `Ctrl + Z` | undo the last move or resize |
 | `Esc` | leave Edit mode |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/edit-mode.en.png)
 

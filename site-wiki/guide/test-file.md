@@ -9,6 +9,7 @@ Turn the steps you recorded into a file for Playwright, a tool that clicks throu
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/test-file.en.mp4" poster="/media/test-file-before.en.jpg" width="1280" height="720" aria-label="Export the recorded steps as test files" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=745s" data-video="qp7PZN3tBr0?start=745&amp;end=801">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -35,7 +36,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Export the recorded s
 | --- | --- |
 | `Ctrl + Shift + Alt + R` * | export the recording as a ZIP (recording.json and recording.spec.ts) |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/record-mode.en.png)
 
@@ -58,7 +59,7 @@ Needs Smart Mark 1.1.0 or later.
 
 - Password fields, and fields marked as a card number, a one-time code or a current or new password, or whose name, id, label or placeholder reads like a secret, or whose text is drawn as bullets, are never recorded: the step says `<secret>` instead.
 - Other typed text is written as `<value>` unless you switch `Record typed values` on in Options > `Capture & Export` (off by default). Choices in a list and checkbox states are kept as they are.
-- Without `Record typed values`, the typed text is also kept out of the element descriptions and page addresses of the later steps. A step whose every way of finding its element quotes the typed text is skipped, and a toast says Step not recorded - no way to find that element again.
+- Without `Record typed values`, the typed text is also kept out of the element descriptions and page addresses of the later steps. A step whose every way of finding its element quotes the typed text is skipped, and a toast says Step not recorded.
 - File fields and hidden fields are never recorded. Addresses are kept as site and path only.
 - Steps live in memory for this page load only. A full page navigation ends the recording and it is lost, so export first.
 

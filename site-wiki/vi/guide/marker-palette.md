@@ -9,6 +9,7 @@ Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-palette.vi.mp4" poster="/media/marker-palette-before.vi.jpg" width="1280" height="720" aria-label="Màu marker" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=370s" data-video="q6xBF7BEt8I?start=370&amp;end=395">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -35,7 +36,7 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Màu marker kế tiếp"
 | --- | --- |
 | `Alt + P` * | đổi sang màu marker có sẵn kế tiếp |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/marker-palette.vi.png)
 

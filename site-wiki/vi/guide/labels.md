@@ -9,13 +9,14 @@ Viết vài chữ ngay trên khung đỏ, để nói chỗ đó là gì.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/labels.vi.mp4" poster="/media/labels-before.vi.jpg" width="1280" height="720" aria-label="Nhãn" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=303s" data-video="q6xBF7BEt8I?start=303&amp;end=334">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
 
-1. Bấm `Alt + Z`, bấm vào chỗ cần chỉ, bấm `Esc`. Để chuột trên khung đỏ.
+1. Bấm `Alt + Z`, bấm vào chỗ cần chỉ, khung đỏ hiện ra. Bấm `Esc`.
 2. Bấm `Alt + Y`. Ô tìm lệnh hiện ra. Gõ "viết nhãn", bấm `Enter`.
-3. Gõ chữ của bạn, bấm `Enter`. Chữ hiện trên khung.
+3. Bấm vào khung đỏ, gõ chữ của bạn, bấm `Enter`. Chữ hiện trên khung. Bấm `Esc` để dừng.
 
 **Kết quả:** Khung đỏ có chữ của bạn.
 
@@ -33,16 +34,16 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Viết nhãn lên marker
 
 | Phím | Làm gì |
 | --- | --- |
-| `Alt + L` * | viết nhãn lên marker đang trỏ (hoặc marker mới nhất) |
+| `Alt + L` * | viết nhãn lên marker bạn click |
 | `Esc` | bỏ nhãn hoặc ghi chú đang sửa |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/labels-notes-steps.vi.png)
 
 Smart Mark đang để tiếng Anh thì gõ: "a label".
 
-Cần Smart Mark 1.1.0 trở lên.
+Cần Smart Mark 1.2.0 trở lên.
 
 ### Trước khi bắt đầu
 
@@ -51,9 +52,9 @@ Cần Smart Mark 1.1.0 trở lên.
 
 ### Viết nhãn
 
-1. Rê chuột lên một marker rồi nhấn `Alt + L`. Nếu con trỏ không nằm trên marker nào, Smart Mark dùng marker mới nhất. Một ô nhập một dòng hiện ra ở chỗ nhãn sẽ nằm.
-2. Gõ tối đa 80 ký tự.
-3. Nhấn `Enter` hoặc click ra ngoài trang, kể cả khi một chế độ đánh dấu đang bật, để giữ chữ. `Esc` bỏ phần đang sửa. Giữ lại một nhãn rỗng thì nhãn bị xóa.
+1. Nhấn `Alt + L`, rồi trỏ vào một marker. Marker đó sáng lên. Click vào nó, một ô nhập hiện ra ở chỗ nhãn sẽ nằm.
+2. Gõ tối đa 80 ký tự. `Shift + Enter` hoặc `Alt + Enter` xuống dòng.
+3. Nhấn `Enter`, `Ctrl + Enter` hoặc click ra ngoài để giữ chữ. `Esc` bỏ phần đang sửa. Giữ lại một nhãn rỗng thì nhãn bị xóa. Click marker khác để viết tiếp, `Esc` để dừng.
 4. Khi ô nhập đang có focus, không phím tắt Smart Mark nào chạy và trang không nhận phím nào của bạn.
 5. Khi trên trang chưa có marker nào, `Alt + L` vẫn dành cho trang như bình thường.
 

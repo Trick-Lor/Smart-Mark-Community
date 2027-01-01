@@ -9,6 +9,7 @@ Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/element-merge.vi.mp4" poster="/media/element-merge-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Merge" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=55s" data-video="q6xBF7BEt8I?start=55&amp;end=78">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -34,7 +35,7 @@ Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm.
 | `Ctrl + Shift + Alt + D` | xóa mọi marker trên trang |
 | `Esc` | thoát chế độ |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 

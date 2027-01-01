@@ -9,6 +9,7 @@ Smart Mark records each click you make on a page and numbers it 1, 2, 3.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/record-mode.en.mp4" poster="/media/record-mode-before.en.jpg" width="1280" height="720" aria-label="Record Mode" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=722s" data-video="qp7PZN3tBr0?start=722&amp;end=744">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -36,7 +37,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Record mode on / off"
 | `Alt + U` * | turn Record mode on or off |
 | `Esc` | stop recording |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/record-mode.en.png)
 
@@ -49,7 +50,7 @@ Needs Smart Mark 1.1.0 or later.
 
 ### Record
 
-1. Press `Alt + U` to turn on Record mode. A toast warns that loading a new page ends the recording, and a badge Recording - steps: N with a red dot stays in the top-right corner. The badge is not in screenshots and clicks pass through it.
+1. Press `Alt + U` to turn on Record mode. Loading a new page ends the recording, so export it before you leave. A badge Recording - steps: N with a red dot stays in the top-right corner. The badge is not in screenshots and clicks pass through it.
 2. Use the page as usual. Smart Mark only watches; the page gets every event untouched.
 3. It records what you really do: clicks, the text in a field once it settles, list choices, checkboxes and radios, `Enter` in a one-line field (holding it down records one step), and address changes made in place (including back and forward).
 4. Each step gets a numbered Element marker on its element. Several steps in a row on one element share a marker. Remove a marker and its step leaves the export; undo brings it back.
@@ -59,7 +60,7 @@ Needs Smart Mark 1.1.0 or later.
 
 - Password fields, and fields marked as a card number, a one-time code or a current or new password, or whose name, id, label or placeholder reads like a secret, or whose text is drawn as bullets, are never recorded: the step says `<secret>` instead.
 - Other typed text is written as `<value>` unless you switch `Record typed values` on in Options > `Capture & Export` (off by default). Choices in a list and checkbox states are kept as they are.
-- Without `Record typed values`, the typed text is also kept out of the element descriptions and page addresses of the later steps. A step whose every way of finding its element quotes the typed text is skipped, and a toast says Step not recorded - no way to find that element again.
+- Without `Record typed values`, the typed text is also kept out of the element descriptions and page addresses of the later steps. A step whose every way of finding its element quotes the typed text is skipped, and a toast says Step not recorded.
 - File fields and hidden fields are never recorded. Addresses are kept as site and path only.
 - Steps live in memory for this page load only. A full page navigation ends the recording and it is lost, so export first.
 

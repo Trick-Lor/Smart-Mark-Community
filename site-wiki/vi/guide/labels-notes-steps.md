@@ -11,4 +11,4 @@ head:
 
 - [Số bước](/vi/guide/step-numbers): Khoanh đến đâu, khung đỏ tự có số 1, 2, 3 đến đó.
 - [Nhãn](/vi/guide/labels): Viết vài chữ ngay trên khung đỏ, để nói chỗ đó là gì.
-- [Ghi chú](/vi/guide/notes): Gắn lời giải thích dài vào khung đỏ, bấm vào là mở ra đọc.
+- [Ghi chú](/vi/guide/notes): Gắn lời giải thích dài vào khung đỏ, bấm ô nhỏ ở góc khung là mở ra đọc.

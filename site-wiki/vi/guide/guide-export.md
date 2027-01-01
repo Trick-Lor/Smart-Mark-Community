@@ -9,6 +9,7 @@ Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/guide-export.vi.mp4" poster="/media/guide-export-before.vi.jpg" width="1280" height="720" aria-label="Xuất hướng dẫn từng bước" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=638s" data-video="q6xBF7BEt8I?start=638&amp;end=670">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -36,7 +37,7 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Xuất hướng dẫn t�
 | `Ctrl + Shift + Alt + G` * | tải hướng dẫn từng bước về thành file ZIP |
 | `Alt + N` * | bật / tắt đánh số bước |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/guide-export.vi.png)
 
@@ -65,9 +66,9 @@ Cần Smart Mark 1.1.0 trở lên.
 
 ### Mẹo
 
-- Khi trên trang chẳng có gì để viết (không số, không nhãn, không ghi chú), một toast báo cho bạn và không tải gì về.
+- Khi trên trang chẳng có gì để viết (không số, không nhãn, không ghi chú), một toast báo Chưa có gì để xuất và không tải gì về.
 - File ZIP được tạo ngay trong trình duyệt của bạn. Không có gì được tải lên.
-- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast xuất ảnh chụp thất bại. Vùng Redact luôn được che trong các ảnh.
+- Trang có kích thước dựng ảnh quá 30 000 px ở một cạnh, hoặc quá khoảng 67 triệu điểm ảnh, bị từ chối với toast Không chụp được. Vùng Redact luôn được che trong các ảnh.
 - Độ trễ khi chụp và chế độ Crop không áp dụng cho việc xuất hướng dẫn.
 
 :::

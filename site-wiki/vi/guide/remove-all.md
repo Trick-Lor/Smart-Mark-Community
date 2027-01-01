@@ -1,14 +1,15 @@
 ---
-title: "Xóa mọi marker trên trang web"
+title: "Xóa tất cả marker trên trang web"
 description: "Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
-# Xóa mọi marker trên trang
+# Xóa tất cả marker
 
 Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết.
 
 <div class="sm-media">
-<video class="sm-demo" src="/media/remove-all.vi.mp4" poster="/media/remove-all-before.vi.jpg" width="1280" height="720" aria-label="Xóa mọi marker trên trang" muted loop playsinline controls preload="none"></video>
+<video class="sm-demo" src="/media/remove-all.vi.mp4" poster="/media/remove-all-before.vi.jpg" width="1280" height="720" aria-label="Xóa tất cả marker" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=961s" data-video="q6xBF7BEt8I?start=961&amp;end=983">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -31,7 +32,7 @@ Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hế
 | --- | --- |
 | `Ctrl + Shift + Alt + D` | xóa mọi marker trên trang |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 

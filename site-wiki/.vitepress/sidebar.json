@@ -17,7 +17,7 @@
           "link": "/guide/element-merge"
         },
         {
-          "text": "Image Mode",
+          "text": "Scan Image Mode",
           "link": "/guide/image-marking"
         },
         {
@@ -125,10 +125,6 @@
           "link": "/guide/import-recording"
         },
         {
-          "text": "Save a baseline",
-          "link": "/guide/save-baseline"
-        },
-        {
           "text": "Visual Compare",
           "link": "/guide/visual-compare"
         }
@@ -151,7 +147,7 @@
           "link": "/guide/remove-marker"
         },
         {
-          "text": "Remove every marker",
+          "text": "Remove all markers",
           "link": "/guide/remove-all"
         },
         {
@@ -217,7 +213,7 @@
           "link": "/vi/guide/element-merge"
         },
         {
-          "text": "Chế độ Image",
+          "text": "Chế độ Scan Image",
           "link": "/vi/guide/image-marking"
         },
         {
@@ -325,10 +321,6 @@
           "link": "/vi/guide/import-recording"
         },
         {
-          "text": "Lưu ảnh chuẩn",
-          "link": "/vi/guide/save-baseline"
-        },
-        {
           "text": "So sánh trực quan",
           "link": "/vi/guide/visual-compare"
         }
@@ -351,7 +343,7 @@
           "link": "/vi/guide/remove-marker"
         },
         {
-          "text": "Xóa mọi marker",
+          "text": "Xóa tất cả marker",
           "link": "/vi/guide/remove-all"
         },
         {

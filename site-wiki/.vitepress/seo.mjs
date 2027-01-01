@@ -1,7 +1,14 @@
 // What search engines and AI assistants read besides the pages: schema.org data for each page,
 // and the files written next to the built site (Markdown twin of every page, llms.txt, feed.xml).
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import {
+    mkdirSync
+  , readFileSync
+  , writeFileSync
+} from "node:fs";
+import {
+    dirname
+  , join
+} from "node:path";
 
 const VI_PREFIX = "vi/";
 const LANGUAGES = { en: "English", vi: "Tiếng Việt" };

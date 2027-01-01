@@ -9,6 +9,7 @@ Thứ gì che mất trang web thì bấm 1 cái là ẩn.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/hide-layer.vi.mp4" poster="/media/hide-layer-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Hide Layer" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=127s" data-video="q6xBF7BEt8I?start=127&amp;end=147">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -34,7 +35,7 @@ Thứ gì che mất trang web thì bấm 1 cái là ẩn.
 | `Ctrl + Z` | hoàn tác bước vừa rồi, kể cả một lần ẩn |
 | `Esc` | rời chế độ Hide Layer |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 Cần Smart Mark 1.1.0 trở lên.
 
@@ -46,7 +47,7 @@ Cần Smart Mark 1.1.0 trở lên.
 ### Từng bước
 
 1. Nhấn `Alt + A` để bật chế độ Hide Layer. Phần tử dưới con trỏ có một khung đỏ với dấu X lớn.
-2. Bấm để ẩn nó. Một toast cho biết đang ẩn bao nhiêu lớp, và con số đó cũng hiện trên biểu tượng thanh công cụ.
+2. Bấm để ẩn nó. Toast báo Số lớp đang ẩn: 1, và biểu tượng trên thanh công cụ hiện số lớp đang ẩn.
 3. Đánh dấu phần bên dưới bằng chế độ đánh dấu bất kỳ.
 4. Nhấn `Alt + A` lần nữa hoặc `Esc` để rời chế độ Hide Layer. Các lớp đã ẩn vẫn ẩn.
 5. `Ctrl + Z` hoàn tác một lần ẩn như mọi bước marker khác, `Ctrl + Y` làm lại. `Ctrl + Shift + Alt + A` cho mọi lớp đã ẩn hiện lại cùng lúc.
@@ -65,7 +66,7 @@ Cần Smart Mark 1.1.0 trở lên.
 ### Mẹo
 
 - Phần tử vẫn nằm trong trang và giữ chỗ của nó, nên bố cục và marker của bạn không dịch đi.
-- Lớp đã ẩn vẫn ẩn ở chế độ Image (`Alt + S`) và khi chụp ảnh trang.
+- Lớp đã ẩn vẫn ẩn ở chế độ Scan Image (`Alt + S`) và khi chụp ảnh trang.
 - Xóa marker không làm lớp đã ẩn hiện lại. Tải lại trang thì mọi thứ hiện lại.
 
 :::

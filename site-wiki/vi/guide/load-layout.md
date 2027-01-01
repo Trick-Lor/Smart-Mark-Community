@@ -9,6 +9,7 @@ Lấy lại các khung đỏ đã lưu, không phải khoanh lại.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/load-layout.vi.mp4" poster="/media/load-layout-before.vi.jpg" width="1280" height="720" aria-label="Nạp bố cục" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1021s" data-video="q6xBF7BEt8I?start=1021&amp;end=1037">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -31,7 +32,7 @@ Lấy lại các khung đỏ đã lưu, không phải khoanh lại.
 | --- | --- |
 | `Alt + 0-9` | nạp marker từ ô N (thay thế hiện tại) |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 
@@ -46,7 +47,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 
 - Marker chưa lưu sẽ mất khi bạn tải lại trang hoặc rời trang. Hãy lưu vào ô trước.
 - Cuộn trang hay trang thay đổi không làm marker dịch đi hay mất; chỉ Clear, hoàn tác hoặc tải lại mới xóa nó.
-- Một ô nạp được trên mọi trang. Nếu ô được lưu ở trang khác, một toast cho biết trang đó.
+- Một ô nạp được trên mọi trang. Nếu ô được lưu ở trang khác, toast báo như vậy (Ô 3: trang khác).
 
 ### Mẹo
 

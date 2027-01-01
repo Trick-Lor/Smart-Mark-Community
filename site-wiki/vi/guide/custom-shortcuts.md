@@ -9,6 +9,7 @@ description: "Đổi phím cho dễ bấm, hoặc bật phím đang tắt. Smart
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/custom-shortcuts.vi.mp4" poster="/media/custom-shortcuts-before.vi.jpg" width="1280" height="720" aria-label="Phím tắt" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1280s" data-video="q6xBF7BEt8I?start=1280&amp;end=1343">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -32,7 +33,7 @@ description: "Đổi phím cho dễ bấm, hoặc bật phím đang tắt. Smart
 | `Ctrl + ,` | mở popup |
 | `Ctrl + Alt + ,` | mở trang Options |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 
@@ -48,7 +49,7 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Mẹo
 
 - `Esc` không đổi được. Phím mở popup `Ctrl + ,` thuộc về Chrome: đổi nó tại chrome://extensions/shortcuts.
-- Vài hành động không có phím mặc định (ví dụ Toggle combo display); bấm `Sửa` (Edit) để gán phím.
+- Vài hành động không có phím mặc định (ví dụ `Bật / tắt tổ hợp phím trong toast` (Key combo in the toast on / off)); bấm `Sửa` (Edit) để gán phím.
 - Bỏ chọn ô ở đầu một dòng để tắt riêng phím tắt đó; tổ hợp phím vẫn được giữ và hiện bị gạch ngang.
 - `Bật tất cả` (Turn all on) ở trên danh sách bật cùng lúc mọi phím tắt đang tắt; con số trên nút cho biết còn bao nhiêu phím đang tắt.
 - Danh sách phím tắt trong popup và Options luôn hiện tổ hợp bạn đang dùng.

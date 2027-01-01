@@ -9,6 +9,7 @@ Round the corners of the box, to match a round button or field.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/corner-radius.en.mp4" poster="/media/corner-radius-before.en.jpg" width="1280" height="720" aria-label="Corner radius" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=471s" data-video="qp7PZN3tBr0?start=471&amp;end=499">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -32,7 +33,7 @@ Round the corners of the box, to match a round button or field.
 | `Alt + ]` | corner radius +1 px |
 | `Alt + [` | corner radius -1 px |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 

@@ -9,6 +9,7 @@ A marker is the box you put around something. Make it a bit larger, so that it d
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-margin.en.mp4" poster="/media/marker-margin-before.en.jpg" width="1280" height="720" aria-label="Marker offset" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=446s" data-video="qp7PZN3tBr0?start=446&amp;end=470">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -34,7 +35,7 @@ A marker is the box you put around something. Make it a bit larger, so that it d
 | `Ctrl + Alt + =` | offset +1 px (fine) |
 | `Ctrl + Alt + -` | offset -1 px (fine) |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ### Before you start
 

@@ -21,7 +21,7 @@ Press Alt+Z, point at anything, click. Done.
 3. Hover an element and press `Shift + Z` - that is your first marker. Press `Esc` to exit.
 
 <div class="sm-video">
-  <iframe src="https://www.youtube-nocookie.com/embed/GYL93BwKc4g" title="Smart Mark demo" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+  <iframe src="https://www.youtube-nocookie.com/embed/xWevY-sP9xk" title="Smart Mark demo" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
 </div>
 
 ## Mark {#mark}
@@ -73,18 +73,18 @@ Click 2 things, and 1 red box goes around the whole group.
 
 [Full guide: Merge Mode](/guide/element-merge)
 
-### Image Mode {#image-marking}
+### Scan Image Mode {#image-marking}
 
-Smart Mark finds the boxes in a picture, you only pick one.
+Smart Mark finds the boxes in a picture. You just pick one.
 
-<video class="sm-demo" src="/media/image-marking.en.mp4" poster="/media/image-marking-before.en.jpg" width="1280" height="720" aria-label="Image Mode" muted loop playsinline controls preload="none"></video>
+<video class="sm-demo" src="/media/image-marking.en.mp4" poster="/media/image-marking-before.en.jpg" width="1280" height="720" aria-label="Scan Image Mode" muted loop playsinline controls preload="none"></video>
 
 | Keys | What it does |
 | --- | --- |
 | `Alt + S` | scan the page and show the labeled blocks (press again to leave) |
 | `Esc` | leave the mode and remove the labeled boxes |
 
-[Full guide: Image Mode](/guide/image-marking)
+[Full guide: Scan Image Mode](/guide/image-marking)
 
 ### Hide Layer Mode {#hide-layer}
 
@@ -135,7 +135,7 @@ Drag to draw an arrow that points at the right place on a page.
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + R` | turn Arrow mode on or off (drag to draw) |
+| `Alt + R` * | turn Arrow mode on or off (drag to draw) |
 | `Ctrl + Shift + X` | click to remove an arrow |
 | `Esc` | drop the drag in progress and leave the mode |
 
@@ -151,7 +151,7 @@ Drag over private details, and that part is blurred.
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + B` | turn Redact mode on or off (drag to cover) |
+| `Alt + B` * | turn Redact mode on or off (drag to cover) |
 | `Ctrl + Shift + X` | click to remove a redaction |
 | `Esc` | drop the drag in progress and leave the mode |
 
@@ -167,7 +167,7 @@ A red box is a bit off? Drag it into place, no need to draw it again.
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + J` | turn Edit mode on or off |
+| `Alt + J` * | turn Edit mode on or off |
 | `Ctrl + Z` | undo the last move or resize |
 | `Esc` | leave Edit mode |
 
@@ -185,7 +185,7 @@ Each red box you make gets its number: 1, 2, 3.
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + N` | step numbers on or off |
+| `Alt + N` * | step numbers on or off |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
@@ -193,13 +193,13 @@ _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
 ### Labels {#labels}
 
-Write a few words right on a red box, to say what it is.
+Write a few words on a red box, to say what it is.
 
 <video class="sm-demo" src="/media/labels.en.mp4" poster="/media/labels-before.en.jpg" width="1280" height="720" aria-label="Labels" muted loop playsinline controls preload="none"></video>
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + L` | write a label on the marker under the pointer (or the newest marker) |
+| `Alt + L` * | write a label on the marker you click |
 | `Esc` | drop the label or note you are editing |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
@@ -208,13 +208,13 @@ _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
 ### Notes {#notes}
 
-Pin a longer explanation to a red box. A click opens it.
+Pin a longer explanation to a red box. Click the small box at its corner to read it.
 
 <video class="sm-demo" src="/media/notes.en.mp4" poster="/media/notes-before.en.jpg" width="1280" height="720" aria-label="Notes" muted loop playsinline controls preload="none"></video>
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + M` | write a note on the marker under the pointer (or the newest marker) |
+| `Alt + M` * | write a note on the marker you click |
 | `Esc` | drop the label or note you are editing |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
@@ -229,7 +229,7 @@ A marker is the box you put around something. Change its color, so that each col
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + P` | next marker color preset |
+| `Alt + P` * | next marker color preset |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
@@ -297,7 +297,7 @@ Put a red box around what matters on a web page, then save the page as a picture
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + S` | download a PNG of the page with its markers |
+| `Ctrl + Shift + Alt + S` * | download a PNG of the page with its markers |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
@@ -311,7 +311,7 @@ Wait a few seconds before the picture, so you have time to open a menu.
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + S` | download the picture as a PNG file |
+| `Ctrl + Shift + Alt + S` * | download the picture as a PNG file |
 | `Esc` | cancel a countdown |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
@@ -326,7 +326,7 @@ Take a picture of the page with its red box, and paste it right into a chat, a d
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + C` | copy a picture of the page with its markers to the clipboard |
+| `Ctrl + Shift + Alt + C` * | copy a picture of the page with its markers to the clipboard |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
@@ -340,7 +340,7 @@ Drag a box, and only what is inside it becomes a picture.
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + C` | turn Crop mode on or off (drag a box to capture it) |
+| `Alt + C` * | turn Crop mode on or off (drag a box to capture it) |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
@@ -354,8 +354,8 @@ Mark each step, and Smart Mark makes a guide with pictures.
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + G` | download the step-by-step guide as a ZIP |
-| `Alt + N` | step numbers on or off |
+| `Ctrl + Shift + Alt + G` * | download the step-by-step guide as a ZIP |
+| `Alt + N` * | step numbers on or off |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
@@ -363,13 +363,13 @@ _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
 ### Copy Locator {#copy-locator}
 
-A locator is the line of code that finds one place on a page. Copy it here, paste it into an automatic test.
+For people who write tests: a locator is the line of code that finds one thing on a page. Click the thing to copy its line.
 
 <video class="sm-demo" src="/media/copy-locator.en.mp4" poster="/media/copy-locator-before.en.jpg" width="1280" height="720" aria-label="Copy Locator" muted loop playsinline controls preload="none"></video>
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + L` | copy a locator for the marker or element under the pointer |
+| `Ctrl + Shift + Alt + L` * | copy a locator of the marker or element you click |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
@@ -383,7 +383,7 @@ Smart Mark records each click you make on a page and numbers it 1, 2, 3.
 
 | Keys | What it does |
 | --- | --- |
-| `Alt + U` | turn Record mode on or off |
+| `Alt + U` * | turn Record mode on or off |
 | `Esc` | stop recording |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
@@ -398,7 +398,7 @@ Turn the steps you recorded into a file for Playwright, a tool that clicks throu
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + R` | export the recording as a ZIP (recording.json and recording.spec.ts) |
+| `Ctrl + Shift + Alt + R` * | export the recording as a ZIP (recording.json and recording.spec.ts) |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
@@ -412,35 +412,22 @@ A coworker recorded the steps on a web page and sent you the file. Open it, and 
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + I` | import a recording file; its steps become numbered markers |
+| `Ctrl + Shift + Alt + I` * | import a recording file; its steps become numbered markers |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
 
 [Full guide: Import a recording file](/guide/import-recording)
 
-### Save a baseline picture of a marker's region {#save-baseline}
-
-A marker is the box you put around something. A baseline is a picture of that place taken while it is right, to see later what changed.
-
-<video class="sm-demo" src="/media/save-baseline.en.mp4" poster="/media/save-baseline-before.en.jpg" width="1280" height="720" aria-label="Save a baseline picture of a marker's region" muted loop playsinline controls preload="none"></video>
-
-| Keys | What it does |
-| --- | --- |
-| `Ctrl + Shift + Alt + B` | save a baseline picture of the marker's region |
-
-_* Off by default: switch on in Options > `Keyboard Shortcuts`._
-
-[Full guide: Save a baseline picture of a marker's region](/guide/save-baseline)
-
 ### Visual Compare {#visual-compare}
 
-Compare the page with the picture you saved, and what changed turns pink.
+Save a picture of one place on a web page, and check later what changed. Changes turn pink.
 
 <video class="sm-demo" src="/media/visual-compare.en.mp4" poster="/media/visual-compare-before.en.jpg" width="1280" height="720" aria-label="Visual Compare" muted loop playsinline controls preload="none"></video>
 
 | Keys | What it does |
 | --- | --- |
-| `Ctrl + Shift + Alt + V` | compare the region with its baseline |
+| `Ctrl + Shift + Alt + B` * | save a baseline picture of the marker's region |
+| `Ctrl + Shift + Alt + V` * | compare the region with its baseline |
 | `Esc` | remove the tint of a comparison |
 
 _* Off by default: switch on in Options > `Keyboard Shortcuts`._
@@ -486,17 +473,17 @@ A marker is the box you put around something. Click a box, and only that box goe
 
 [Full guide: Remove Markers](/guide/remove-marker)
 
-### Remove every marker on the page {#remove-all}
+### Remove All Markers {#remove-all}
 
 A marker is the box you put around something. Press once, and every box on the page is gone.
 
-<video class="sm-demo" src="/media/remove-all.en.mp4" poster="/media/remove-all-before.en.jpg" width="1280" height="720" aria-label="Remove every marker on the page" muted loop playsinline controls preload="none"></video>
+<video class="sm-demo" src="/media/remove-all.en.mp4" poster="/media/remove-all-before.en.jpg" width="1280" height="720" aria-label="Remove All Markers" muted loop playsinline controls preload="none"></video>
 
 | Keys | What it does |
 | --- | --- |
 | `Ctrl + Shift + Alt + D` | remove all markers on the page |
 
-[Full guide: Remove every marker on the page](/guide/remove-all)
+[Full guide: Remove All Markers](/guide/remove-all)
 
 ### Save Layouts {#save-layout}
 
@@ -590,7 +577,7 @@ Change a key to one that is easier, or switch on a key that is off.
 
 ### Site Access {#site-control}
 
-A web page needs the same keys? Turn Smart Mark off on that site only.
+Some websites use the same keys as Smart Mark, and then the website gets them. Here you change that for each site, or turn Smart Mark off there.
 
 <video class="sm-demo" src="/media/site-control.en.mp4" poster="/media/site-control-before.en.jpg" width="1280" height="720" aria-label="Site Access" muted loop playsinline controls preload="none"></video>
 

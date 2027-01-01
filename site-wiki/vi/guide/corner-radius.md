@@ -9,6 +9,7 @@ Bo tròn góc khung, cho hợp với nút hoặc ô có góc tròn.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/corner-radius.vi.mp4" poster="/media/corner-radius-before.vi.jpg" width="1280" height="720" aria-label="Bo góc" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=468s" data-video="q6xBF7BEt8I?start=468&amp;end=495">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -32,7 +33,7 @@ Bo tròn góc khung, cho hợp với nút hoặc ô có góc tròn.
 | `Alt + ]` | bo góc +1 px |
 | `Alt + [` | bo góc -1 px |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 

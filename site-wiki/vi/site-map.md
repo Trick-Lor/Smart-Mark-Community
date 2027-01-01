@@ -6,6 +6,7 @@ description: "Sơ đồ trang. Smart Mark là extension Chrome miễn phí để
 # Sơ đồ trang
 
 - [Hướng dẫn](/vi/)
+- [Changelog](/vi/changelog)
 - [Giới thiệu](/vi/about)
 
 ## Đánh dấu
@@ -13,7 +14,7 @@ description: "Sơ đồ trang. Smart Mark là extension Chrome miễn phí để
 - [Chế độ Element](/vi/guide/element-marking): Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện quanh nó.
 - [Chế độ Free Draw](/vi/guide/free-draw): Kéo chuột để vẽ khung đỏ ở bất kỳ đâu, kể cả bên trong một tấm ảnh.
 - [Chế độ Merge](/vi/guide/element-merge): Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm.
-- [Chế độ Image](/vi/guide/image-marking): Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn.
+- [Chế độ Scan Image](/vi/guide/image-marking): Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn.
 - [Chế độ Hide Layer](/vi/guide/hide-layer): Thứ gì che mất trang web thì bấm 1 cái là ẩn.
 - [Đánh dấu chữ: khung bao](/vi/guide/mark-text): Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó.
 - [Đánh dấu chữ: tô từng dòng](/vi/guide/highlight-text): Bôi đen một đoạn chữ, từng dòng được tô vàng như dùng bút highlight.
@@ -25,7 +26,7 @@ description: "Sơ đồ trang. Smart Mark là extension Chrome miễn phí để
 
 - [Số bước](/vi/guide/step-numbers): Khoanh đến đâu, khung đỏ tự có số 1, 2, 3 đến đó.
 - [Nhãn](/vi/guide/labels): Viết vài chữ ngay trên khung đỏ, để nói chỗ đó là gì.
-- [Ghi chú](/vi/guide/notes): Gắn lời giải thích dài vào khung đỏ, bấm vào là mở ra đọc.
+- [Ghi chú](/vi/guide/notes): Gắn lời giải thích dài vào khung đỏ, bấm ô nhỏ ở góc khung là mở ra đọc.
 - [Màu marker](/vi/guide/marker-palette): Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý.
 - [Hình dạng](/vi/guide/marker-shape): Đổi khung chữ nhật thành hình oval hoặc hình thoi.
 - [Kiểu ôm](/vi/guide/marker-fit): Chọn khung oval ôm sát hay chừa rộng quanh thứ bạn khoanh.
@@ -39,19 +40,18 @@ description: "Sơ đồ trang. Smart Mark là extension Chrome miễn phí để
 - [Chép ảnh chụp kèm marker](/vi/guide/copy-screenshot): Chụp trang có khung đỏ, rồi dán thẳng vào chat, tài liệu hay bảng vẽ.
 - [Chế độ Crop](/vi/guide/crop-mode): Kéo một khung, chỉ phần trong khung được chụp.
 - [Xuất hướng dẫn từng bước](/vi/guide/guide-export): Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình.
-- [Chép locator](/vi/guide/copy-locator): Locator là dòng code chỉ đúng một chỗ trên trang. Lấy nó ở đây, dán vào bài test tự động.
+- [Chép locator](/vi/guide/copy-locator): Locator là dòng code chỉ đúng một chỗ trên trang. Bấm vào chỗ đó là chép được, để dán vào bài test tự động.
 - [Chế độ Record](/vi/guide/record-mode): Smart Mark ghi lại từng lần bạn bấm trên trang, đánh số 1, 2, 3.
 - [Xuất các bước đã ghi thành file test](/vi/guide/test-file): Biến các bước vừa ghi thành file cho Playwright, công cụ tự bấm trên trang web thay bạn.
 - [Nhập tệp bản ghi](/vi/guide/import-recording): Đồng nghiệp ghi lại các bước trên một trang web rồi gửi file cho bạn. Mở file đó, trang hiện số ở từng chỗ cần bấm.
-- [Lưu ảnh chuẩn cho vùng của một marker](/vi/guide/save-baseline): Marker là khung bạn khoanh. Ảnh chuẩn là ảnh chụp chỗ đó khi nó còn đúng, để sau này xem có gì đổi.
-- [So sánh trực quan](/vi/guide/visual-compare): So trang bây giờ với ảnh đã lưu, chỗ nào đổi thì được tô hồng.
+- [So sánh trực quan](/vi/guide/visual-compare): Chụp lại một chỗ trên trang web, sau này so xem có gì đổi. Chỗ đổi hiện màu hồng.
 
 ## Quản lý marker
 
 - [Hoàn tác](/vi/guide/undo): Khoanh nhầm thì bấm `Ctrl + Z` là khung mất.
 - [Làm lại](/vi/guide/redo): Lỡ hoàn tác quá tay thì lấy lại khung vừa mất.
 - [Xóa marker](/vi/guide/remove-marker): Marker là khung bạn khoanh. Bấm vào khung nào thì chỉ khung đó mất.
-- [Xóa mọi marker trên trang](/vi/guide/remove-all): Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết.
+- [Xóa tất cả marker](/vi/guide/remove-all): Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hết.
 - [Lưu bố cục](/vi/guide/save-layout): Lưu các khung đỏ đang có trên trang, lần sau mở ra dùng tiếp.
 - [Nạp bố cục](/vi/guide/load-layout): Lấy lại các khung đỏ đã lưu, không phải khoanh lại.
 - [Bám theo phần tử](/vi/guide/follow-element): Trang thay đổi thì khung đỏ chạy theo, không bị lệch.
@@ -62,4 +62,4 @@ description: "Sơ đồ trang. Smart Mark là extension Chrome miễn phí để
 
 - [Tìm lệnh](/vi/guide/command-palette): Quên phím thì gõ tên lệnh, Smart Mark làm ngay.
 - [Phím tắt](/vi/guide/custom-shortcuts): Đổi phím cho dễ bấm, hoặc bật phím đang tắt.
-- [Quyền theo trang](/vi/guide/site-control): Trang web nào có phím trùng thì tắt Smart Mark ở riêng trang đó.
+- [Quyền theo trang](/vi/guide/site-control): Có trang web dùng cùng phím tắt với Smart Mark, nên bấm phím thì trang web chạy, Smart Mark không chạy. Ở đây bạn chọn lại cho từng trang, hoặc tắt Smart Mark ở trang đó.

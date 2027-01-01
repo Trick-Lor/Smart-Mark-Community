@@ -3,23 +3,24 @@ title: "Tự tìm và đánh dấu các khối trên trang web"
 description: "Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn. Smart Mark là extension Chrome miễn phí để mark và highlight trang web bằng phím tắt."
 ---
 
-# Chế độ Image
+# Chế độ Scan Image
 
 Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn.
 
 <div class="sm-media">
-<video class="sm-demo" src="/media/image-marking.vi.mp4" poster="/media/image-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Image" muted loop playsinline controls preload="none"></video>
+<video class="sm-demo" src="/media/image-marking.vi.mp4" poster="/media/image-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Scan Image" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=79s" data-video="q6xBF7BEt8I?start=79&amp;end=126">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
 
-1. Bấm `Alt + S`. Trang tự cuộn vài giây để quét, rồi khung hiện quanh các ô.
+1. Bấm `Alt + S`. Smart Mark quét vài giây, trang dài thì tự cuộn, rồi khung hiện quanh các ô.
 2. Bấm vào ô bạn muốn, hoặc gõ phím mà Smart Mark ghi ở góc ô đó.
 3. Bấm `Esc` để dừng. Chỉ ô bạn chọn còn khung đỏ.
 
 **Kết quả:** Khung đỏ ôm đúng ô, không cần kéo chuột.
 
-**Dùng để:** khoanh 1 phím trong ảnh bàn phím điện thoại.
+**Dùng để:** cho người khác biết phải bấm nút nào trong ảnh chiếc remote.
 
 [Thêm Smart Mark vào Chrome](https://chromewebstore.google.com/detail/smart-mark/hpoalckkedhkjeanpkgjimcnljbddogl), miễn phí.
 
@@ -32,7 +33,7 @@ Smart Mark tự tìm các ô trong ảnh, bạn chỉ cần bấm chọn.
 | `Alt + S` | quét trang và hiện các khối có nhãn (nhấn lần nữa để thoát) |
 | `Esc` | thoát chế độ và bỏ các khung nhãn |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 Cần Smart Mark 1.1.0 trở lên.
 
@@ -43,8 +44,8 @@ Cần Smart Mark 1.1.0 trở lên.
 
 ### Từng bước
 
-1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Đang chụp trang 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.
-2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. Nếu toast báo Không thấy khối nào hoặc Phân tích trang thất bại thì không có gì để chọn; hãy thử đổi thiết lập nhận diện.
+1. Nhấn `Alt + S`. Với cách chụp Screenshot, một toast hiện Đang chụp 1/N trong lúc Smart Mark cuộn qua trang dài; sau đó trang mờ đi và một vạch quét chạy qua màn hình trong lúc phân tích.
+2. Mỗi khối tìm được có một khung tím kèm nhãn, và một toast báo tìm được bao nhiêu khối. Nếu toast báo Không thấy khối nào hoặc Không quét được thì không có gì để chọn; hãy thử đổi thiết lập nhận diện.
 3. Bấm chuột vào một khối, hoặc nhấn phím nhãn của nó, để đặt marker lên khối đó. Chọn bao nhiêu khối cũng được; bấm lại một khối đã đánh dấu để bỏ marker của nó.
 4. Nhấn `Esc` để thoát chế độ. Các khung nhãn biến mất, marker của bạn vẫn còn.
 
@@ -67,6 +68,6 @@ Cần Smart Mark 1.1.0 trở lên.
 - Marker tạo ở đây là marker bình thường: hoàn tác, làm lại, ô lưu và xóa tất cả đều dùng được.
 - Lớp bạn đã ẩn vẫn ẩn khi quét, nên hãy ẩn banner trước nếu nó che chỗ bạn cần (xem Chế độ Hide Layer).
 - Việc phân tích chạy ngay trong trình duyệt của bạn. Ảnh của trang không bao giờ được tải lên đâu cả.
-- Rời chế độ Image quá 60 giây thì lần `Alt + S` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn.
+- Rời chế độ Scan Image quá 60 giây thì lần `Alt + S` kế tiếp nạp lại OpenCV, nên lần quét đầu sau một quãng nghỉ sẽ chậm hơn.
 
 :::

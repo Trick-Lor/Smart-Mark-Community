@@ -9,6 +9,7 @@ Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện 
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/element-marking.vi.mp4" poster="/media/element-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Element" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=3s" data-video="q6xBF7BEt8I?start=3&amp;end=34">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -35,7 +36,7 @@ Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện 
 | `Ctrl + Shift + Alt + Z` | xóa mọi marker Element |
 | `Esc` | thoát chế độ |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 
@@ -83,6 +84,6 @@ Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đ�
 ### Mẹo
 
 - Viền xanh dương cho thấy hộp thật của phần tử, nên bạn biết chính xác cái gì được đánh dấu dù marker đã nới lề hay đổi dạng. Viền tự ẩn khi bản xem trước xanh lá đã trùng đúng hộp đó (Chữ nhật, lề bằng 0).
-- Marker nằm yên chỗ bạn đặt: cuộn trang hay trang thay đổi đều không làm nó dịch đi. Tải lại trang thì marker mất, trừ khi bạn đã lưu vào ô.
+- Marker nằm yên chỗ bạn đặt, trừ khi bật `Bám theo phần tử` (Follow the element). Tải lại trang thì marker mất, trừ khi bạn đã lưu vào ô hoặc bật `Giữ marker theo trang` (Keep markers per page).
 
 :::

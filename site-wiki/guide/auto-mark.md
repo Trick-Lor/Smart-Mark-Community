@@ -9,6 +9,7 @@ Mark once, and the box is there each time the page opens.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/auto-mark.en.mp4" poster="/media/auto-mark-before.en.jpg" width="1280" height="720" aria-label="Auto-mark rules" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1143s" data-video="qp7PZN3tBr0?start=1143&amp;end=1180">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -32,7 +33,7 @@ Mark once, and the box is there each time the page opens.
 | `Alt + Z` | Element mode, where the markers that follow their element, are kept per page or become a rule are made |
 | `Alt + Y` | open the command palette to run Forget the saved markers of this page or Save as auto-mark rule (neither has a default key) |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 Needs Smart Mark 1.1.0 or later.
 
@@ -45,8 +46,8 @@ Needs Smart Mark 1.1.0 or later.
 
 1. Mark the elements you want in Element mode.
 2. Run the action Save the Element markers as an auto-mark rule. It has no default key: bind one in Options > `Keyboard Shortcuts`, or run it from the command palette (`Alt + Y`).
-3. A toast says how many markers went into the rule and how many were left out. Drawn boxes, arrows, redactions, text highlights, Merge and Image markers belong to no element, so they are left out. A rule holds 30 markers at most.
-4. From now on a page whose address matches the rule gets those markers on those elements without a key press, with a toast Auto-mark rule markers placed. An element that shows up later is marked when it appears (Smart Mark watches for about 30 seconds).
+3. A toast says Rule saved and the number of markers in it. Drawn boxes, arrows, redactions, text highlights, Merge and Scan Image markers belong to no element, so they are left out. A rule holds 30 markers at most.
+4. From now on a page whose address matches the rule gets those markers on those elements without a key press, with a toast Rule applied. An element that shows up later is marked when it appears (Smart Mark watches for about 30 seconds).
 5. Placing a rule's markers adds no undo steps. A marker you remove stays removed until the page is reloaded.
 6. Manage the rules in Options > `Site Access` > `Auto-mark rules`: one row per rule with its name, address pattern and marker count, a switch (`On`), `Edit` and `Delete`, plus `Delete all rules`, which also removes rule items this version cannot read (they are otherwise kept untouched).
 

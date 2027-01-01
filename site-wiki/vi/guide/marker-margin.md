@@ -9,6 +9,7 @@ Marker là khung bạn khoanh. Nới khung rộng ra một chút, để không d
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-margin.vi.mp4" poster="/media/marker-margin-before.vi.jpg" width="1280" height="720" aria-label="Lề marker" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=444s" data-video="q6xBF7BEt8I?start=444&amp;end=467">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -34,7 +35,7 @@ Marker là khung bạn khoanh. Nới khung rộng ra một chút, để không d
 | `Ctrl + Alt + =` | lề +1 px (tinh) |
 | `Ctrl + Alt + -` | lề -1 px (tinh) |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ### Trước khi bắt đầu
 

@@ -9,6 +9,7 @@ Khoanh đến đâu, khung đỏ tự có số 1, 2, 3 đến đó.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/step-numbers.vi.mp4" poster="/media/step-numbers-before.vi.jpg" width="1280" height="720" aria-label="Số bước" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=278s" data-video="q6xBF7BEt8I?start=278&amp;end=302">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
@@ -35,7 +36,7 @@ Bật lên: `Ctrl + Alt + ,` > `Phím tắt` > tick ô "Bật / tắt số bư�
 | --- | --- |
 | `Alt + N` * | bật / tắt đánh số bước |
 
-Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + ,` đổi ở chrome://extensions/shortcuts).
+Các tổ hợp phím trên là mặc định; trừ `Esc`, phím nào cũng đổi được trong trang Options (`Ctrl + Alt + ,`). Phím mở popup `Ctrl + ,` đổi ở chrome://extensions/shortcuts.
 
 ![Các dòng cần tick trong Options, mục Phím tắt](/media/keys-on/labels-notes-steps.vi.png)
 

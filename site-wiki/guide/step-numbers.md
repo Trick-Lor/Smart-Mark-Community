@@ -9,6 +9,7 @@ Each red box you make gets its number: 1, 2, 3.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/step-numbers.en.mp4" poster="/media/step-numbers-before.en.jpg" width="1280" height="720" aria-label="Step numbers" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=276s" data-video="qp7PZN3tBr0?start=276&amp;end=301">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -35,7 +36,7 @@ Switch on: `Ctrl + Alt + ,` > `Keyboard Shortcuts` > tick "Step numbers on / off
 | --- | --- |
 | `Alt + N` * | step numbers on or off |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 ![The rows to tick in Options, section Keyboard Shortcuts](/media/keys-on/labels-notes-steps.en.png)
 

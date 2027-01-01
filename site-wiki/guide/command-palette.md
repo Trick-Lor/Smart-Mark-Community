@@ -9,6 +9,7 @@ Forgot a key? Type the name of the command, and Smart Mark does it.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/command-palette.en.mp4" poster="/media/command-palette-before.en.jpg" width="1280" height="720" aria-label="Search commands" muted loop playsinline controls preload="none"></video>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1268s" data-video="qp7PZN3tBr0?start=1268&amp;end=1290">&#9654; Guide video</a>
 </div>
 
 ## How to use
@@ -33,7 +34,7 @@ Forgot a key? Type the name of the command, and Smart Mark does it.
 | `Enter` | run the chosen action |
 | `Esc` | close the palette without running |
 
-The combos above are the defaults; all except `Esc` can be rebound on the Options page (`Ctrl + ,` at chrome://extensions/shortcuts).
+The combos above are the defaults; all except `Esc` can be changed on the Options page (`Ctrl + Alt + ,`). The popup key `Ctrl + ,` is changed at chrome://extensions/shortcuts.
 
 Needs Smart Mark 1.1.0 or later.
 
@@ -53,7 +54,7 @@ Needs Smart Mark 1.1.0 or later.
 
 - Every action that works on a page, with its group and its current key. Actions with no key are in the list too; this is the easy way to run Save as auto-mark rule, Forget saved markers and Discard recording.
 - With an empty box, the five actions you last ran from the palette come first under `Recently used`, the rest under `Other commands`. The newest one is selected, so `Alt + Y` then `Enter` repeats it. An action you run by its key is not added.
-- An action that cannot run right now is greyed out with the reason (Nothing to undo, No markers on this page, No recorded steps, and similar). The arrow keys skip it.
+- An action that cannot run right now is greyed out with the reason (Nothing to undo, No markers yet, No recorded steps, and similar). The arrow keys skip it.
 - The 20 slot rows appear only when your words match them.
 - Left out: the popup key (it belongs to Chrome), `Esc`, the palette itself, and actions that need the pointer position to aim, such as marking the hovered element.
 
