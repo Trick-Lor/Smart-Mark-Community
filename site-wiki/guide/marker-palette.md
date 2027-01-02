@@ -9,7 +9,7 @@ A marker is the box you put around something. Change its color, so that each col
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-palette.en.mp4" poster="/media/marker-palette-before.en.jpg" width="1280" height="720" aria-label="Marker color" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=371s" data-video="qp7PZN3tBr0?start=371&amp;end=397">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=371s" data-video="zNSFNo7qDgM?start=371&amp;end=397">&#9654; Guide video</a>
 </div>
 
 ## How to use

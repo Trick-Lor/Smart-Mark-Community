@@ -9,7 +9,7 @@ Forgot a key? Type the name of the command, and Smart Mark does it.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/command-palette.en.mp4" poster="/media/command-palette-before.en.jpg" width="1280" height="720" aria-label="Search commands" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1268s" data-video="qp7PZN3tBr0?start=1268&amp;end=1290">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=1269s" data-video="zNSFNo7qDgM?start=1269&amp;end=1291">&#9654; Guide video</a>
 </div>
 
 ## How to use

@@ -9,7 +9,7 @@ Save the red boxes on a page, and use them again next time.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/save-layout.en.mp4" poster="/media/save-layout-before.en.jpg" width="1280" height="720" aria-label="Save Layouts" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=994s" data-video="qp7PZN3tBr0?start=994&amp;end=1030">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=994s" data-video="zNSFNo7qDgM?start=994&amp;end=1030">&#9654; Guide video</a>
 </div>
 
 ## How to use

@@ -9,7 +9,7 @@ Mark each step, and Smart Mark makes a guide with pictures.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/guide-export.en.mp4" poster="/media/guide-export-before.en.jpg" width="1280" height="720" aria-label="Step-by-step Guide Export" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=645s" data-video="qp7PZN3tBr0?start=645&amp;end=677">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=645s" data-video="zNSFNo7qDgM?start=645&amp;end=677">&#9654; Guide video</a>
 </div>
 
 ## How to use

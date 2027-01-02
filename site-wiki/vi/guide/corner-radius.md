@@ -9,7 +9,7 @@ Bo tròn góc khung, cho hợp với nút hoặc ô có góc tròn.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/corner-radius.vi.mp4" poster="/media/corner-radius-before.vi.jpg" width="1280" height="720" aria-label="Bo góc" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=468s" data-video="q6xBF7BEt8I?start=468&amp;end=495">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=468s" data-video="GyLLji8nedw?start=468&amp;end=495">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

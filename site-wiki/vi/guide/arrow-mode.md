@@ -9,7 +9,7 @@ Kéo chuột để vẽ mũi tên chỉ vào đúng chỗ trên trang web.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/arrow-mode.vi.mp4" poster="/media/arrow-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Arrow" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=215s" data-video="q6xBF7BEt8I?start=215&amp;end=234">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=215s" data-video="GyLLji8nedw?start=215&amp;end=234">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

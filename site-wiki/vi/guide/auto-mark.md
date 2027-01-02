@@ -9,7 +9,7 @@ Khoanh 1 lần, lần sau mở trang là khung tự hiện.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/auto-mark.vi.mp4" poster="/media/auto-mark-before.vi.jpg" width="1280" height="720" aria-label="Quy tắc tự đánh dấu" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1132s" data-video="q6xBF7BEt8I?start=1132&amp;end=1168">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=1132s" data-video="GyLLji8nedw?start=1132&amp;end=1168">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

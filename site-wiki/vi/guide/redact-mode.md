@@ -9,7 +9,7 @@ Kéo chuột lên thông tin riêng tư, chỗ đó bị làm mờ.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/redact-mode.vi.mp4" poster="/media/redact-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Redact" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=235s" data-video="q6xBF7BEt8I?start=235&amp;end=255">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=235s" data-video="GyLLji8nedw?start=235&amp;end=255">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

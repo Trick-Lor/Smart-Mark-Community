@@ -9,7 +9,7 @@ Marker là khung bạn khoanh. Bấm 1 lần, mọi khung trên trang mất hế
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/remove-all.vi.mp4" poster="/media/remove-all-before.vi.jpg" width="1280" height="720" aria-label="Xóa tất cả marker" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=961s" data-video="q6xBF7BEt8I?start=961&amp;end=983">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=961s" data-video="GyLLji8nedw?start=961&amp;end=983">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

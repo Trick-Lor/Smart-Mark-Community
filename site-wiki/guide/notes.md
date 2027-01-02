@@ -9,7 +9,7 @@ Pin a longer explanation to a red box. Click the small box at its corner to read
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/notes.en.mp4" poster="/media/notes-before.en.jpg" width="1280" height="720" aria-label="Notes" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=336s" data-video="qp7PZN3tBr0?start=336&amp;end=370">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=336s" data-video="zNSFNo7qDgM?start=336&amp;end=370">&#9654; Guide video</a>
 </div>
 
 ## How to use

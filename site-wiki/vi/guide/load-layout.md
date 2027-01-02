@@ -9,7 +9,7 @@ Lấy lại các khung đỏ đã lưu, không phải khoanh lại.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/load-layout.vi.mp4" poster="/media/load-layout-before.vi.jpg" width="1280" height="720" aria-label="Nạp bố cục" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1021s" data-video="q6xBF7BEt8I?start=1021&amp;end=1037">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=1021s" data-video="GyLLji8nedw?start=1021&amp;end=1037">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

@@ -9,7 +9,7 @@ Trang thay đổi thì khung đỏ chạy theo, không bị lệch.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/follow-element.vi.mp4" poster="/media/follow-element-before.vi.jpg" width="1280" height="720" aria-label="Bám theo phần tử" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1038s" data-video="q6xBF7BEt8I?start=1038&amp;end=1086">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=1038s" data-video="GyLLji8nedw?start=1038&amp;end=1086">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

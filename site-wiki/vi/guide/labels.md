@@ -9,7 +9,7 @@ Viết vài chữ ngay trên khung đỏ, để nói chỗ đó là gì.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/labels.vi.mp4" poster="/media/labels-before.vi.jpg" width="1280" height="720" aria-label="Nhãn" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=303s" data-video="q6xBF7BEt8I?start=303&amp;end=334">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=303s" data-video="GyLLji8nedw?start=303&amp;end=334">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

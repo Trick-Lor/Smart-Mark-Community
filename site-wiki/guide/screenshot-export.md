@@ -9,7 +9,7 @@ Put a red box around what matters on a web page, then save the page as a picture
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/screenshot-export.en.mp4" poster="/media/screenshot-export-before.en.jpg" width="1280" height="720" aria-label="Screenshot with Markers" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=500s" data-video="qp7PZN3tBr0?start=500&amp;end=529">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=500s" data-video="zNSFNo7qDgM?start=500&amp;end=529">&#9654; Guide video</a>
 </div>
 
 ## How to use

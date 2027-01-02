@@ -9,7 +9,7 @@ Trỏ vào thứ cần chỉ trên trang web, bấm chuột, khung đỏ hiện 
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/element-marking.vi.mp4" poster="/media/element-marking-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Element" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=3s" data-video="q6xBF7BEt8I?start=3&amp;end=34">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=3s" data-video="GyLLji8nedw?start=3&amp;end=34">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

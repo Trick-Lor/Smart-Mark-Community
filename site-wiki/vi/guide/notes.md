@@ -9,7 +9,7 @@ Gắn lời giải thích dài vào khung đỏ, bấm ô nhỏ ở góc khung l
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/notes.vi.mp4" poster="/media/notes-before.vi.jpg" width="1280" height="720" aria-label="Ghi chú" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=335s" data-video="q6xBF7BEt8I?start=335&amp;end=369">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=335s" data-video="GyLLji8nedw?start=335&amp;end=369">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

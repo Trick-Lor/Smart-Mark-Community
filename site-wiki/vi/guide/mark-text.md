@@ -9,7 +9,7 @@ Bôi đen một đoạn chữ, khung đỏ bao quanh đoạn đó.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/mark-text.vi.mp4" poster="/media/mark-text-before.vi.jpg" width="1280" height="720" aria-label="Đánh dấu chữ: khung bao" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=148s" data-video="q6xBF7BEt8I?start=148&amp;end=175">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=148s" data-video="GyLLji8nedw?start=148&amp;end=175">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

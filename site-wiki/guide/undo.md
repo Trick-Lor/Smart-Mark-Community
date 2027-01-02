@@ -9,7 +9,7 @@ Marked the wrong thing? `Ctrl + Z` takes the box away.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/undo.en.mp4" poster="/media/undo-before.en.jpg" width="1280" height="720" aria-label="Undo" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=898s" data-video="qp7PZN3tBr0?start=898&amp;end=924">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=898s" data-video="zNSFNo7qDgM?start=898&amp;end=924">&#9654; Guide video</a>
 </div>
 
 ## How to use

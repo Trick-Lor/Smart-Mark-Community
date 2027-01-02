@@ -9,7 +9,7 @@ Bôi đen một đoạn chữ, từng dòng được tô vàng như dùng bút h
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/highlight-text.vi.mp4" poster="/media/highlight-text-before.vi.jpg" width="1280" height="720" aria-label="Đánh dấu chữ: tô từng dòng" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=176s" data-video="q6xBF7BEt8I?start=176&amp;end=214">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=176s" data-video="GyLLji8nedw?start=176&amp;end=214">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

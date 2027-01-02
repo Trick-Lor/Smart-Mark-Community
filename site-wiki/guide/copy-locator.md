@@ -9,7 +9,7 @@ For people who write tests: a locator is the line of code that finds one thing o
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/copy-locator.en.mp4" poster="/media/copy-locator-before.en.jpg" width="1280" height="720" aria-label="Copy Locator" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=678s" data-video="qp7PZN3tBr0?start=678&amp;end=721">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=678s" data-video="zNSFNo7qDgM?start=678&amp;end=721">&#9654; Guide video</a>
 </div>
 
 ## How to use

@@ -9,7 +9,7 @@ A marker is the box you put around something. Make it a bit larger, so that it d
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-margin.en.mp4" poster="/media/marker-margin-before.en.jpg" width="1280" height="720" aria-label="Marker offset" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=446s" data-video="qp7PZN3tBr0?start=446&amp;end=470">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=446s" data-video="zNSFNo7qDgM?start=446&amp;end=470">&#9654; Guide video</a>
 </div>
 
 ## How to use

@@ -9,7 +9,7 @@ Lưu các khung đỏ đang có trên trang, lần sau mở ra dùng tiếp.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/save-layout.vi.mp4" poster="/media/save-layout-before.vi.jpg" width="1280" height="720" aria-label="Lưu bố cục" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=984s" data-video="q6xBF7BEt8I?start=984&amp;end=1020">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=984s" data-video="GyLLji8nedw?start=984&amp;end=1020">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

@@ -9,14 +9,14 @@ Có trang web dùng cùng phím tắt với Smart Mark, nên bấm phím thì tr
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/site-control.vi.mp4" poster="/media/site-control-before.vi.jpg" width="1280" height="720" aria-label="Quyền theo trang" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1169s" data-video="q6xBF7BEt8I?start=1169&amp;end=1255">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=1169s" data-video="GyLLji8nedw?start=1169&amp;end=1255">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
 
 1. Bấm `Ctrl + Alt + ,` để mở Options, mở mục `Quyền theo trang`.
-2. Gõ địa chỉ của trang, chỉ cần như `excalidraw.com`, bấm `Thêm`. Trang mới thêm là `Tắt`: Smart Mark không nhận phím nào ở đó. Chỉ cần tắt thì xong.
-3. Vẫn muốn dùng Smart Mark ở đó thì đổi `Tắt` thành `Smart Mark trước`. Quay lại trang, bấm `Alt + Z`, bấm vào chỗ cần khoanh, bấm `Esc`.
+2. Gõ địa chỉ của trang, chỉ cần như `excalidraw.com`, bấm `Thêm`. Trang mới thêm là `Tắt phím tắt ở đây`: Smart Mark không nhận phím nào ở đó. Chỉ cần tắt thì xong.
+3. Vẫn muốn dùng Smart Mark ở đó thì đổi `Tắt phím tắt ở đây` thành `Trùng phím: Smart Mark thắng`. Quay lại trang, bấm `Alt + Z`, bấm vào chỗ cần khoanh, bấm `Esc`.
 
 **Kết quả:** Trang đó theo lựa chọn của bạn, trang khác vẫn như cũ.
 
@@ -55,9 +55,9 @@ Cần Smart Mark 1.2.0 trở lên.
 
 ### Phím trùng với trang web, và tắt trên một site
 
-- Options > `Quyền theo trang` (Site Access) > `Phím trùng` (Shared keys) áp dụng cho mọi trang. `Trang web trước` (Website first) (mặc định): phím nào trang web có dùng thì của trang web, phím khác chạy Smart Mark. `Smart Mark trước` (Smart Mark first): trang web không nhận phím đó. `Cả hai` (Both): trang web trước, rồi tới Smart Mark, nên `Ctrl + Z` có thể hoàn tác ở cả hai.
-- Lựa chọn riêng cho một site: gõ tên miền rồi nhấn `Thêm` (Add), sau đó chọn trong danh sách ở dòng của nó: `Tắt` (Off) hoặc một trong ba lựa chọn trên. Lựa chọn có hiệu lực cho cả các tên miền con.
-- `Tắt` (Off): mọi phím tắt đều tắt trên site đó. `Tắt trên trang này` (Disable on this site) ở chân popup cũng làm việc này.
+- Options > `Quyền theo trang` (Site Access) > `Phím trùng với trang web` (Keys a website also uses) áp dụng cho mọi trang. `Trùng phím: trang web thắng` (Same key: website wins) (mặc định): phím nào trang web có dùng thì của trang web, phím khác chạy Smart Mark. `Trùng phím: Smart Mark thắng` (Same key: Smart Mark wins): trang web không nhận phím đó. `Trùng phím: cả hai cùng chạy` (Same key: both run): trang web trước, rồi tới Smart Mark, nên `Ctrl + Z` có thể hoàn tác ở cả hai.
+- Lựa chọn riêng cho một site: gõ tên miền rồi nhấn `Thêm` (Add), sau đó chọn trong danh sách ở dòng của nó: `Tắt phím tắt ở đây` (Shortcuts off here) hoặc một trong ba lựa chọn trên. Lựa chọn có hiệu lực cho cả các tên miền con.
+- `Tắt phím tắt ở đây` (Shortcuts off here): mọi phím tắt đều tắt trên site đó. `Tắt trên trang này` (Disable on this site) ở chân popup cũng làm việc này.
 - Khi một chế độ của Smart Mark đang bật, phím của nó luôn là của Smart Mark, trừ chế độ Record.
 - Marker đã có trên trang vẫn hiển thị, và thay đổi áp dụng không cần tải lại. Một số trang dùng phím mà không báo cho trình duyệt: ở đó cả hai cùng chạy, hãy chọn riêng cho site đó.
 

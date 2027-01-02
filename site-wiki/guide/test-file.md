@@ -9,7 +9,7 @@ Turn the steps you recorded into a file for Playwright, a tool that clicks throu
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/test-file.en.mp4" poster="/media/test-file-before.en.jpg" width="1280" height="720" aria-label="Export the recorded steps as test files" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=745s" data-video="qp7PZN3tBr0?start=745&amp;end=801">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=745s" data-video="zNSFNo7qDgM?start=745&amp;end=801">&#9654; Guide video</a>
 </div>
 
 ## How to use

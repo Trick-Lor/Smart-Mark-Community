@@ -9,7 +9,7 @@ Change a key to one that is easier, or switch on a key that is off.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/custom-shortcuts.en.mp4" poster="/media/custom-shortcuts-before.en.jpg" width="1280" height="720" aria-label="Shortcuts" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1291s" data-video="qp7PZN3tBr0?start=1291&amp;end=1355">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=1292s" data-video="zNSFNo7qDgM?start=1292&amp;end=1353">&#9654; Guide video</a>
 </div>
 
 ## How to use

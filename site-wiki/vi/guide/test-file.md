@@ -9,7 +9,7 @@ Biến các bước vừa ghi thành file cho Playwright, công cụ tự bấm 
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/test-file.vi.mp4" poster="/media/test-file-before.vi.jpg" width="1280" height="720" aria-label="Xuất các bước đã ghi thành file test" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=739s" data-video="q6xBF7BEt8I?start=739&amp;end=792">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=739s" data-video="GyLLji8nedw?start=739&amp;end=792">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

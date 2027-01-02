@@ -9,7 +9,7 @@ Wait a few seconds before the picture, so you have time to open a menu.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/capture-delay.en.mp4" poster="/media/capture-delay-before.en.jpg" width="1280" height="720" aria-label="Capture delay" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=530s" data-video="qp7PZN3tBr0?start=530&amp;end=582">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=530s" data-video="zNSFNo7qDgM?start=530&amp;end=582">&#9654; Guide video</a>
 </div>
 
 ## How to use

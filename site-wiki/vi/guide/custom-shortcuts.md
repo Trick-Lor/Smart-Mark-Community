@@ -9,7 +9,7 @@ description: "Đổi phím cho dễ bấm, hoặc bật phím đang tắt. Smart
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/custom-shortcuts.vi.mp4" poster="/media/custom-shortcuts-before.vi.jpg" width="1280" height="720" aria-label="Phím tắt" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1280s" data-video="q6xBF7BEt8I?start=1280&amp;end=1343">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=1279s" data-video="GyLLji8nedw?start=1279&amp;end=1339">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

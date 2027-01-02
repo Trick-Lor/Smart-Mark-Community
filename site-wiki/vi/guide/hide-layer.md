@@ -9,7 +9,7 @@ Thứ gì che mất trang web thì bấm 1 cái là ẩn.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/hide-layer.vi.mp4" poster="/media/hide-layer-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Hide Layer" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=127s" data-video="q6xBF7BEt8I?start=127&amp;end=147">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=127s" data-video="GyLLji8nedw?start=127&amp;end=147">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

@@ -9,7 +9,7 @@ A coworker recorded the steps on a web page and sent you the file. Open it, and 
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/import-recording.en.mp4" poster="/media/import-recording-before.en.jpg" width="1280" height="720" aria-label="Import a recording file" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=802s" data-video="qp7PZN3tBr0?start=802&amp;end=834">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=802s" data-video="zNSFNo7qDgM?start=802&amp;end=834">&#9654; Guide video</a>
 </div>
 
 ## How to use

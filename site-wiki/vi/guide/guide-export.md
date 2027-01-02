@@ -9,7 +9,7 @@ Khoanh từng bước, Smart Mark ghép thành bài hướng dẫn có hình.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/guide-export.vi.mp4" poster="/media/guide-export-before.vi.jpg" width="1280" height="720" aria-label="Xuất hướng dẫn từng bước" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=638s" data-video="q6xBF7BEt8I?start=638&amp;end=670">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=638s" data-video="GyLLji8nedw?start=638&amp;end=670">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

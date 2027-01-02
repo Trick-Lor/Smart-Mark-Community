@@ -9,7 +9,7 @@ Bấm 2 thứ, 1 khung đỏ bao trọn cả nhóm.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/element-merge.vi.mp4" poster="/media/element-merge-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Merge" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=55s" data-video="q6xBF7BEt8I?start=55&amp;end=78">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=55s" data-video="GyLLji8nedw?start=55&amp;end=78">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

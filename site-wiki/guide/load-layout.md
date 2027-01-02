@@ -9,7 +9,7 @@ Get the red boxes you saved back, without marking again.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/load-layout.en.mp4" poster="/media/load-layout-before.en.jpg" width="1280" height="720" aria-label="Load Layouts" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1031s" data-video="qp7PZN3tBr0?start=1031&amp;end=1048">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=1031s" data-video="zNSFNo7qDgM?start=1031&amp;end=1048">&#9654; Guide video</a>
 </div>
 
 ## How to use

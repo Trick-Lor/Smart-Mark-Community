@@ -9,7 +9,7 @@ Kéo một khung, chỉ phần trong khung được chụp.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/crop-mode.vi.mp4" poster="/media/crop-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Crop" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=613s" data-video="q6xBF7BEt8I?start=613&amp;end=637">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=613s" data-video="GyLLji8nedw?start=613&amp;end=637">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

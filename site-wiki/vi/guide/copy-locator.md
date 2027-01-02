@@ -9,7 +9,7 @@ Locator là dòng code chỉ đúng một chỗ trên trang. Bấm vào chỗ đ
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/copy-locator.vi.mp4" poster="/media/copy-locator-before.vi.jpg" width="1280" height="720" aria-label="Chép locator" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=671s" data-video="q6xBF7BEt8I?start=671&amp;end=714">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=671s" data-video="GyLLji8nedw?start=671&amp;end=714">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

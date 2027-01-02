@@ -9,7 +9,7 @@ Kéo chuột để vẽ khung đỏ ở bất kỳ đâu, kể cả bên trong m
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/free-draw.vi.mp4" poster="/media/free-draw-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Free Draw" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=35s" data-video="q6xBF7BEt8I?start=35&amp;end=54">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=35s" data-video="GyLLji8nedw?start=35&amp;end=54">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

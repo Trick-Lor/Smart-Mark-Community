@@ -9,7 +9,7 @@ Chụp lại một chỗ trên trang web, sau này so xem có gì đổi. Chỗ 
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/visual-compare.vi.mp4" poster="/media/visual-compare-before.vi.jpg" width="1280" height="720" aria-label="So sánh trực quan" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=826s" data-video="q6xBF7BEt8I?start=826&amp;end=886">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=826s" data-video="GyLLji8nedw?start=826&amp;end=886">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

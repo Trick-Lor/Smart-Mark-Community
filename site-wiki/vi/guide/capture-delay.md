@@ -9,7 +9,7 @@ Chờ vài giây rồi mới chụp, để bạn kịp mở menu.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/capture-delay.vi.mp4" poster="/media/capture-delay-before.vi.jpg" width="1280" height="720" aria-label="Độ trễ khi chụp" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=523s" data-video="q6xBF7BEt8I?start=523&amp;end=575">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=523s" data-video="GyLLji8nedw?start=523&amp;end=575">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

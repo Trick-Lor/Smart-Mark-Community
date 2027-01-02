@@ -9,7 +9,7 @@ Marker là khung bạn khoanh. Đổi màu khung, để mỗi màu nói một ý
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-palette.vi.mp4" poster="/media/marker-palette-before.vi.jpg" width="1280" height="720" aria-label="Màu marker" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=370s" data-video="q6xBF7BEt8I?start=370&amp;end=395">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=370s" data-video="GyLLji8nedw?start=370&amp;end=395">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

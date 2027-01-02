@@ -9,7 +9,7 @@ Drag a box, and only what is inside it becomes a picture.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/crop-mode.en.mp4" poster="/media/crop-mode-before.en.jpg" width="1280" height="720" aria-label="Crop Mode" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=620s" data-video="qp7PZN3tBr0?start=620&amp;end=644">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=620s" data-video="zNSFNo7qDgM?start=620&amp;end=644">&#9654; Guide video</a>
 </div>
 
 ## How to use

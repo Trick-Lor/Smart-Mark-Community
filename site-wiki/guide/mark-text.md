@@ -9,7 +9,7 @@ Select some text, and a red box goes around it.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/mark-text.en.mp4" poster="/media/mark-text-before.en.jpg" width="1280" height="720" aria-label="Mark text: box" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=149s" data-video="qp7PZN3tBr0?start=149&amp;end=175">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=149s" data-video="zNSFNo7qDgM?start=149&amp;end=175">&#9654; Guide video</a>
 </div>
 
 ## How to use

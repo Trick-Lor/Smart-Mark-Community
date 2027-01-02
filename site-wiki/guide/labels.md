@@ -9,7 +9,7 @@ Write a few words on a red box, to say what it is.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/labels.en.mp4" poster="/media/labels-before.en.jpg" width="1280" height="720" aria-label="Labels" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=302s" data-video="qp7PZN3tBr0?start=302&amp;end=335">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=302s" data-video="zNSFNo7qDgM?start=302&amp;end=335">&#9654; Guide video</a>
 </div>
 
 ## How to use

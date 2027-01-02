@@ -9,7 +9,7 @@ The page changes, and the red box moves along with its place.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/follow-element.en.mp4" poster="/media/follow-element-before.en.jpg" width="1280" height="720" aria-label="Follow the element" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=qp7PZN3tBr0&amp;t=1049s" data-video="qp7PZN3tBr0?start=1049&amp;end=1098">&#9654; Guide video</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=zNSFNo7qDgM&amp;t=1049s" data-video="zNSFNo7qDgM?start=1049&amp;end=1098">&#9654; Guide video</a>
 </div>
 
 ## How to use

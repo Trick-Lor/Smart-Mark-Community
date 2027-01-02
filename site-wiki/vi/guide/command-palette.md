@@ -9,7 +9,7 @@ Quên phím thì gõ tên lệnh, Smart Mark làm ngay.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/command-palette.vi.mp4" poster="/media/command-palette-before.vi.jpg" width="1280" height="720" aria-label="Tìm lệnh" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1256s" data-video="q6xBF7BEt8I?start=1256&amp;end=1279">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=1256s" data-video="GyLLji8nedw?start=1256&amp;end=1278">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

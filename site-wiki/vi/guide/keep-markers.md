@@ -9,7 +9,7 @@ Marker là khung bạn khoanh. Tải lại trang, khung vẫn còn.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/keep-markers.vi.mp4" poster="/media/keep-markers-before.vi.jpg" width="1280" height="720" aria-label="Giữ marker theo trang" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=1087s" data-video="q6xBF7BEt8I?start=1087&amp;end=1131">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=1087s" data-video="GyLLji8nedw?start=1087&amp;end=1131">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

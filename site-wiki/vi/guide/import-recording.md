@@ -9,7 +9,7 @@ description: "Đồng nghiệp ghi lại các bước trên một trang web rồ
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/import-recording.vi.mp4" poster="/media/import-recording-before.vi.jpg" width="1280" height="720" aria-label="Nhập tệp bản ghi" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=793s" data-video="q6xBF7BEt8I?start=793&amp;end=825">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=793s" data-video="GyLLji8nedw?start=793&amp;end=825">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

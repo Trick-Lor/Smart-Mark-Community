@@ -9,7 +9,7 @@ Chọn khung oval ôm sát hay chừa rộng quanh thứ bạn khoanh.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/marker-fit.vi.mp4" poster="/media/marker-fit-before.vi.jpg" width="1280" height="720" aria-label="Kiểu ôm" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=419s" data-video="q6xBF7BEt8I?start=419&amp;end=443">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=419s" data-video="GyLLji8nedw?start=419&amp;end=443">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

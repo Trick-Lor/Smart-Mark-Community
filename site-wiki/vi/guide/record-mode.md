@@ -9,7 +9,7 @@ Smart Mark ghi lại từng lần bạn bấm trên trang, đánh số 1, 2, 3.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/record-mode.vi.mp4" poster="/media/record-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Record" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=715s" data-video="q6xBF7BEt8I?start=715&amp;end=738">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=715s" data-video="GyLLji8nedw?start=715&amp;end=738">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

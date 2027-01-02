@@ -9,7 +9,7 @@ Khoanh đỏ chỗ cần chỉ trên trang web, rồi lưu trang thành ảnh đ
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/screenshot-export.vi.mp4" poster="/media/screenshot-export-before.vi.jpg" width="1280" height="720" aria-label="Chụp màn hình kèm marker" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=496s" data-video="q6xBF7BEt8I?start=496&amp;end=522">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=496s" data-video="GyLLji8nedw?start=496&amp;end=522">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng

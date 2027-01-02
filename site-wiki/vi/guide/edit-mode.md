@@ -9,7 +9,7 @@ Khung đỏ bị lệch thì kéo lại cho đúng, không phải vẽ lại.
 
 <div class="sm-media">
 <video class="sm-demo" src="/media/edit-mode.vi.mp4" poster="/media/edit-mode-before.vi.jpg" width="1280" height="720" aria-label="Chế độ Edit" muted loop playsinline controls preload="none"></video>
-<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=q6xBF7BEt8I&amp;t=256s" data-video="q6xBF7BEt8I?start=256&amp;end=277">&#9654; Video hướng dẫn</a>
+<a class="sm-button sm-button--brand sm-watch" href="https://www.youtube.com/watch?v=GyLLji8nedw&amp;t=256s" data-video="GyLLji8nedw?start=256&amp;end=277">&#9654; Video hướng dẫn</a>
 </div>
 
 ## Cách dùng
